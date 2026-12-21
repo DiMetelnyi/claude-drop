@@ -1,0 +1,4766 @@
+{
+ "main_pool": {
+  "address": "0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+  "name": "QUADRA / ETH",
+  "dex": "uniswap-v4-base",
+  "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+  "quote_token": "base_0x0000000000000000000000000000000000000000",
+  "pool_created_at": "2026-11-25T05:35:10Z",
+  "reserve_in_usd": 290410.254,
+  "base_token_price_usd": "0.002876640893",
+  "quote_token_price_usd": "1492.53",
+  "fdv_usd": "2719554.12493862",
+  "market_cap_usd": "2719554.12493862",
+  "volume_usd_h24": "790520.134431677"
+ },
+ "first_post_pool_from_tracker": {
+  "address": "0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+  "found_in_gt_pools": true,
+  "same_as_main": true
+ },
+ "pools": [
+  {
+   "address": "0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+   "name": "QUADRA / ETH",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x0000000000000000000000000000000000000000",
+   "pool_created_at": "2026-11-25T05:35:10Z",
+   "reserve_in_usd": 290410.254,
+   "base_token_price_usd": "0.002876640893",
+   "quote_token_price_usd": "1492.53",
+   "fdv_usd": "2719554.12493862",
+   "market_cap_usd": "2719554.12493862",
+   "volume_usd_h24": "790520.134431677"
+  },
+  {
+   "address": "0x5ef72fe2ef2653851dfa75cecd9771a32876fd914624ad299c6e981f9c841f32",
+   "name": "IQG / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb2000000000000000000000df68955d55b805050",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-18T04:45:26Z",
+   "reserve_in_usd": 91865.4522,
+   "base_token_price_usd": "0.0001043933968",
+   "quote_token_price_usd": "0.00281034534200948",
+   "fdv_usd": "2656878.82208797",
+   "market_cap_usd": "2656878.82208797",
+   "volume_usd_h24": "32651.1133556737"
+  },
+  {
+   "address": "0x6e1276f43928252e7bfbdad07fcf280df2c48768903a2e9b58617092eba8d051",
+   "name": "IQGKEY / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000f216a3f9b5f950323f",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-18T10:21:15Z",
+   "reserve_in_usd": 47919.8551,
+   "base_token_price_usd": "0.00004793450519",
+   "quote_token_price_usd": "0.00343094782404173",
+   "fdv_usd": "3243591.62453228",
+   "market_cap_usd": "3243591.62453228",
+   "volume_usd_h24": "59.1601262343"
+  },
+  {
+   "address": "0x44fabf81e10cf37deda3ceb5fc0ccf983cdd2e3a1360f549966b426d46c9d818",
+   "name": "QCAT / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb20000000000000000000083778c9926a19a9c17",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-17T19:10:35Z",
+   "reserve_in_usd": 42372.6169,
+   "base_token_price_usd": "0.00004222558433",
+   "quote_token_price_usd": "0.00344010294031667",
+   "fdv_usd": "3252246.80088412",
+   "market_cap_usd": "3252246.80088412",
+   "volume_usd_h24": "2755.7291341226"
+  },
+  {
+   "address": "0x0ac9b835c43935c10ce567fa8599034f88ddeae134771157569b69ceb5018e5f",
+   "name": "HCAT / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0x51f44f7d3f12da52aa7d821ba95e6ef50664a22f",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-18T19:09:48Z",
+   "reserve_in_usd": 36853.6002,
+   "base_token_price_usd": "0.00003738722366",
+   "quote_token_price_usd": "0.00286874747612071",
+   "fdv_usd": "2712091.74946931",
+   "market_cap_usd": "2712091.74946931",
+   "volume_usd_h24": "4.967965811"
+  },
+  {
+   "address": "0xb931e5318deda3c76b16580814450e4d35a230854c8b918da1f959033e7fe45c",
+   "name": "Q-001 / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0x77a0e5e5ffeb50fc534a652533512489a1187eaf",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-18T19:44:36Z",
+   "reserve_in_usd": 30653.4683,
+   "base_token_price_usd": "0.00003265381021",
+   "quote_token_price_usd": "0.00283647027263683",
+   "fdv_usd": "2681577.13011252",
+   "market_cap_usd": "2681577.13011252",
+   "volume_usd_h24": "2173.5444150308"
+  },
+  {
+   "address": "0x7cbdc5e68b986ecd2b4f458b1003bef7af667872df16714a0e5e83e4965f837b",
+   "name": "Quadrillion / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000a0200ee541de0abbe5",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-18T17:09:15Z",
+   "reserve_in_usd": 29461.3581,
+   "base_token_price_usd": "0.00003027730658",
+   "quote_token_price_usd": "0.002796315062115",
+   "fdv_usd": "2643614.70363164",
+   "market_cap_usd": "2643614.70363164",
+   "volume_usd_h24": "378.888981687"
+  },
+  {
+   "address": "0xc0168797e5011523ea671dc7f89878598d30e899540a87ae84ba835b43913912",
+   "name": "worth / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xaa37d958e4719e9fd2e5e57a7c70293bf2964322",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-21T05:37:13Z",
+   "reserve_in_usd": 24238.1793,
+   "base_token_price_usd": "0.00002450587522",
+   "quote_token_price_usd": "0.00347056748351596",
+   "fdv_usd": "3281047.7451812",
+   "market_cap_usd": "3281047.7451812",
+   "volume_usd_h24": "233.5422888879"
+  },
+  {
+   "address": "0x192f573fb5655d30a8c0d72b34060228077b3a462c9fb88194ee9b3bbb17d61f",
+   "name": "BABYQUADRA / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000197f2ac739f0299782",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-21T00:46:24Z",
+   "reserve_in_usd": 22718.8371,
+   "base_token_price_usd": "0.0000229994562",
+   "quote_token_price_usd": "0.00354571423439539",
+   "fdv_usd": "3352090.90417514",
+   "market_cap_usd": "3352090.90417514",
+   "volume_usd_h24": "536.4824515008"
+  },
+  {
+   "address": "0x7e0e685b0aa0de8440cd67830f965ca62f19eb52708f2c32994343a61dae2da0",
+   "name": "Q6900 / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xdd49f5924f7e07e1fb1659f866a0076d47470e90",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-21T00:47:48Z",
+   "reserve_in_usd": 21721.872,
+   "base_token_price_usd": "0.00002130493442",
+   "quote_token_price_usd": "0.0029324869935799",
+   "fdv_usd": "2772350.59792327",
+   "market_cap_usd": "2772350.59792327",
+   "volume_usd_h24": "13201.1832282965"
+  },
+  {
+   "address": "0xe470c7839e56a2295c9a7eef45d62e5400ed4edf4c27bf30fb679f01cbc1a701",
+   "name": "qcorn / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xc1643a6d2cb021e35b7c9cbf35854a4af035242e",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-20T23:10:06Z",
+   "reserve_in_usd": 21250.6851,
+   "base_token_price_usd": "0.00001982878428",
+   "quote_token_price_usd": "0.00280525884373415",
+   "fdv_usd": "2652070.08582901",
+   "market_cap_usd": "2652070.08582901",
+   "volume_usd_h24": "12149.9650104866"
+  },
+  {
+   "address": "0xe2ad19e19079431d4bce95052775df7357a45b56cdedd22cba0f2c8511b0998c",
+   "name": "Q-001 / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000baa828499fb5e01d2d",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-17T19:14:51Z",
+   "reserve_in_usd": 17668.2957,
+   "base_token_price_usd": "0.00001847948426",
+   "quote_token_price_usd": "0.001466067676",
+   "fdv_usd": "1386009.07934217",
+   "market_cap_usd": "1386009.07934217",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "0xffe87965ea4ad0156bed67d39f168e6016a70bc976b02039dcc86a77bc4d34f4",
+   "name": "BASECITY / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0x6a6befc91c9831be76130052bdea000ca49d0392",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-20T13:18:29Z",
+   "reserve_in_usd": 15411.1659,
+   "base_token_price_usd": "0.00001613046524",
+   "quote_token_price_usd": "0.00239251136258985",
+   "fdv_usd": "2261861.79892206",
+   "market_cap_usd": "2261861.79892206",
+   "volume_usd_h24": "43.7485921163"
+  },
+  {
+   "address": "0xa906a9a882b0a9d0d774aeb1d7e78391e613d3e54c7e105e4680b6764ace69ac",
+   "name": "QuadraCat / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0x5176de4395f04aca250ad4589b45804d7f29a3f1",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-20T13:14:11Z",
+   "reserve_in_usd": 15048.13,
+   "base_token_price_usd": "0.00001525690762",
+   "quote_token_price_usd": "0.00303273982828367",
+   "fdv_usd": "2867128.85502824",
+   "market_cap_usd": "2867128.85502824",
+   "volume_usd_h24": "3686.2380866072"
+  },
+  {
+   "address": "0xa6c5ed5a96ac0491e9051d402e023c99a9fc6368a82219e917bf51707efa6e2b",
+   "name": "QUADRA / USDC 0.9%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+   "pool_created_at": "2026-12-18T18:08:06Z",
+   "reserve_in_usd": 14874.5092,
+   "base_token_price_usd": "0.002848947822",
+   "quote_token_price_usd": "1.00297486281233",
+   "fdv_usd": "2693373.30909416",
+   "market_cap_usd": "2693373.30909416",
+   "volume_usd_h24": "65937.0868489704"
+  },
+  {
+   "address": "0xd92053aaef24ee8865fbbf286a84e0a7793508c8b3ed758cf55a8a57b13331de",
+   "name": "PDOG / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000c91525e569ba6bd387",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-20T11:10:28Z",
+   "reserve_in_usd": 13655.1721,
+   "base_token_price_usd": "0.00001413415206",
+   "quote_token_price_usd": "0.00217594676226224",
+   "fdv_usd": "2057123.29521456",
+   "market_cap_usd": "2057123.29521456",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "0x5185e025386ce65e68facc6f77326df753fda76c96c789c78b6a061884e2b1f6",
+   "name": "BCAT / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb2000000000000000000009b502ae1947a599892",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-20T00:56:17Z",
+   "reserve_in_usd": 12730.6187,
+   "base_token_price_usd": "0.00001330821392",
+   "quote_token_price_usd": "0.002104876183",
+   "fdv_usd": "1989933.71744532",
+   "market_cap_usd": "1989933.71744532",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "0x0e288f902504ae644e002f78934890cf6d3f9eec58ff06b4bd8e3b289093fba5",
+   "name": "HYDRA / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb2000000000000000000003e0c053fc1d5ab199d",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-18T13:17:55Z",
+   "reserve_in_usd": 11152.78,
+   "base_token_price_usd": "0.0000117029298",
+   "quote_token_price_usd": "0.00244252696990865",
+   "fdv_usd": "2309146.16852347",
+   "market_cap_usd": "2309146.16852348",
+   "volume_usd_h24": "5.850518282"
+  },
+  {
+   "address": "0xe7c4571047962346ed61d76e3e235bd4fdfb1306848d66c5c8334e56c0928b8f",
+   "name": "HYDRA / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb20000000000000000000003350b912a8fedac09",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-18T13:20:35Z",
+   "reserve_in_usd": 10109.4068,
+   "base_token_price_usd": "0.00001062212245",
+   "quote_token_price_usd": "0.00244252696990865",
+   "fdv_usd": "2309146.16852347",
+   "market_cap_usd": "2309146.16852348",
+   "volume_usd_h24": "6.4156649054"
+  },
+  {
+   "address": "0x9a7aecdf912303fb57abdcec4dba8cba5cdfebbc4f87732625bfd69372986d8a",
+   "name": "01 / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000ccd38e343e956bfc3c",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-17T18:20:16Z",
+   "reserve_in_usd": 8465.4179,
+   "base_token_price_usd": "0.000008160607895",
+   "quote_token_price_usd": "0.0006158110231",
+   "fdv_usd": "582182.994105923",
+   "market_cap_usd": "582182.994105923",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "0xdc50f03d3fdca78be7428496dd6e31a7e7c3e6f30897e53435fbf69dae998eb3",
+   "name": "QI / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000f0147f4c7ab2b48d5f",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-17T19:14:02Z",
+   "reserve_in_usd": 8317.0452,
+   "base_token_price_usd": "0.000008004334638",
+   "quote_token_price_usd": "0.0005993870511",
+   "fdv_usd": "566655.897585407",
+   "market_cap_usd": "566655.897585407",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "0x7591f373d38eaa71284d71fb62b301126ce617f9e2bb1941fdc93eb2e4a95d20",
+   "name": "IQG / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000f2100137ec7d876382",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-18T04:30:47Z",
+   "reserve_in_usd": 8076.0836,
+   "base_token_price_usd": "0.000007455300072",
+   "quote_token_price_usd": "0.0005853740743",
+   "fdv_usd": "553408.137341212",
+   "market_cap_usd": "553408.137341212",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "0xeeda1c150ef61183bfac6b4c60655c9b2e67fa935a0562529e5c1c1518be8e64",
+   "name": "QUADRASTR / QUADRA",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb2000000000000000000009523aa82a740993f35",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-17T19:28:15Z",
+   "reserve_in_usd": 8065.938,
+   "base_token_price_usd": "0.000007384571752",
+   "quote_token_price_usd": "0.0005536848721",
+   "fdv_usd": "523449.409865449",
+   "market_cap_usd": "523449.409865449",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "0xc60d0ea5a7877e27e4629a2d2922e7b419e83bc1a55ab3cb38c741a7bf9e9b90",
+   "name": "QUADRA / USDC 3.45%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+   "pool_created_at": "2026-12-20T17:02:31Z",
+   "reserve_in_usd": 1095.133,
+   "base_token_price_usd": "0.002782460511",
+   "quote_token_price_usd": "1.00401428534246",
+   "fdv_usd": "2630516.71780878",
+   "market_cap_usd": "2630516.71780878",
+   "volume_usd_h24": "5200.807958508"
+  },
+  {
+   "address": "0x1db37af7a44a8480b2b5b6928506b4bdf196b33a1d8585e5d30ff49234514a7f",
+   "name": "QUADRA / USDC 0.8%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+   "pool_created_at": "2026-12-21T09:29:04Z",
+   "reserve_in_usd": 411.1447,
+   "base_token_price_usd": "0.00283188306",
+   "quote_token_price_usd": "1.00272628574807",
+   "fdv_usd": "2677240.41464734",
+   "market_cap_usd": "2677240.41464734",
+   "volume_usd_h24": "824.9461308153"
+  },
+  {
+   "address": "0x3314312af0d3c5ff06ea01b67feb344735d323e0d9fbd1f6fb8b394dfaddad5e",
+   "name": "QUADRA / ETH 0.9%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x0000000000000000000000000000000000000000",
+   "pool_created_at": "2026-12-17T03:00:17Z",
+   "reserve_in_usd": 184.0746,
+   "base_token_price_usd": "0.002863464851",
+   "quote_token_price_usd": "1492.9",
+   "fdv_usd": "2707097.59640262",
+   "market_cap_usd": "2707097.59640263",
+   "volume_usd_h24": "664.2803232622"
+  },
+  {
+   "address": "0xc5e3b770726a9623a5dc3765489a88891b5cea3216697cde663222a6a2c132c9",
+   "name": "QUADRA / USDC 65%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+   "pool_created_at": "2026-11-29T17:26:33Z",
+   "reserve_in_usd": 149.459,
+   "base_token_price_usd": "0.001428279956",
+   "quote_token_price_usd": "0.997696880599196",
+   "fdv_usd": "1350284.86015023",
+   "market_cap_usd": "1350284.86015023",
+   "volume_usd_h24": "14.7254543632"
+  },
+  {
+   "address": "0x1d1cee4734c60e3d1df72b9222bd74544d4fdfcb9079537c27424b3b01b90c4d",
+   "name": "QUADRA / ETH 83.197%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x0000000000000000000000000000000000000000",
+   "pool_created_at": "2026-11-29T17:11:30Z",
+   "reserve_in_usd": 74.6333,
+   "base_token_price_usd": "0.001468485904",
+   "quote_token_price_usd": "1431.56",
+   "fdv_usd": "1388461.62004852",
+   "market_cap_usd": "1388461.62004852",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "0x1d0785841589decbbf8b789a3652483c4bd5a9c4ddd72260c9c77dbaabd71f35",
+   "name": "QUADRA / ETH 80.917%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x0000000000000000000000000000000000000000",
+   "pool_created_at": "2026-12-01T05:01:42Z",
+   "reserve_in_usd": 45.7345,
+   "base_token_price_usd": "0.0007841596469",
+   "quote_token_price_usd": "1507.17",
+   "fdv_usd": "741338.485289101",
+   "market_cap_usd": "741338.485289101",
+   "volume_usd_h24": "4.4975975686"
+  },
+  {
+   "address": "0x8c1fddc7075502820c56148e50f7ee25598039a82dc760bca18318bec1f3ed10",
+   "name": "QUADRA / ETH 83.499%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x0000000000000000000000000000000000000000",
+   "pool_created_at": "2026-12-04T01:30:24Z",
+   "reserve_in_usd": 38.7099,
+   "base_token_price_usd": "0.0006754440012",
+   "quote_token_price_usd": "1507.17",
+   "fdv_usd": "638559.551905983",
+   "market_cap_usd": "638559.551905983",
+   "volume_usd_h24": "3.762107244"
+  },
+  {
+   "address": "0xd5e1953ecba54a54b6c4bc2fe8082959ea04879d79d6d14c1c2f3515418846c8",
+   "name": "QUADRA / cbBTC 0.25%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+   "pool_created_at": "2026-12-20T15:16:01Z",
+   "reserve_in_usd": 11.0434,
+   "base_token_price_usd": "0.002988882532",
+   "quote_token_price_usd": "45047.4896783516",
+   "fdv_usd": "2825666.50520656",
+   "market_cap_usd": "2825666.50520656",
+   "volume_usd_h24": "43.2625687524"
+  },
+  {
+   "address": "0xa4f906e7026d7c2022f771f806c4d385d8464eba48bd5497d6adcabd475749aa",
+   "name": "QUADRA / ETH 85.393%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x0000000000000000000000000000000000000000",
+   "pool_created_at": "2026-12-16T13:27:17Z",
+   "reserve_in_usd": 7.6224,
+   "base_token_price_usd": "0.0005956263071",
+   "quote_token_price_usd": "1507.17",
+   "fdv_usd": "563100.519198439",
+   "market_cap_usd": "563100.519198439",
+   "volume_usd_h24": "0.7667445471"
+  },
+  {
+   "address": "0x8b260e097d7a50bd4795c726b5da5621221d0b1dbaa1cfd0e302e5a1426bfe11",
+   "name": "QUADRA / ETH 83.413%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x0000000000000000000000000000000000000000",
+   "pool_created_at": "2026-12-16T17:54:35Z",
+   "reserve_in_usd": 7.174,
+   "base_token_price_usd": "0.0006768590119",
+   "quote_token_price_usd": "1507.17",
+   "fdv_usd": "639897.2921138",
+   "market_cap_usd": "639897.2921138",
+   "volume_usd_h24": "0.7302989798"
+  },
+  {
+   "address": "0xddb82411e909c1db251f19b861974e0c49fab8ed78a914a686f07af95b50f8f4",
+   "name": "QUADRA / ETH 81.1%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x0000000000000000000000000000000000000000",
+   "pool_created_at": "2026-12-16T14:02:18Z",
+   "reserve_in_usd": 5.8653,
+   "base_token_price_usd": "0.001024301416",
+   "quote_token_price_usd": "1358.53",
+   "fdv_usd": "968572.242981475",
+   "market_cap_usd": "968598.932202737",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "0xe2d1994751b88fe936dab2378b9f0cad468583eed1053bfac25304f9cbab236b",
+   "name": "QUADRA / USDC 77%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+   "pool_created_at": "2026-11-29T17:23:54Z",
+   "reserve_in_usd": 4.4838,
+   "base_token_price_usd": "0.0009447568715",
+   "quote_token_price_usd": "0.997902132602027",
+   "fdv_usd": "893165.863422192",
+   "market_cap_usd": "893165.863422192",
+   "volume_usd_h24": "0.4262510448"
+  },
+  {
+   "address": "0xcef25c66f25b8cc2c41e2a2070a6dba5ddbe66a9fd71d473b2d406f2bf78353d",
+   "name": "QUADRA / ETH 84.037%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x0000000000000000000000000000000000000000",
+   "pool_created_at": "2026-11-29T17:11:28Z",
+   "reserve_in_usd": 2.6903,
+   "base_token_price_usd": "0.0006348929223",
+   "quote_token_price_usd": "1507.17",
+   "fdv_usd": "600222.874512025",
+   "market_cap_usd": "600222.874512026",
+   "volume_usd_h24": "0.2517795952"
+  },
+  {
+   "address": "0xe6987a07dfff9d822bbf538b6cd960fe6d390314416c4dcc625967d4440187c0",
+   "name": "USDe / QUADRA 77%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+   "quote_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "pool_created_at": "2026-12-16T01:51:25Z",
+   "reserve_in_usd": 1.3451,
+   "base_token_price_usd": "0.9910939012",
+   "quote_token_price_usd": "0.00406565135259122",
+   "fdv_usd": "3843635.44765257",
+   "market_cap_usd": "3843635.44765257",
+   "volume_usd_h24": "0.2907192393"
+  },
+  {
+   "address": "0x6d26c52c98f019edc0c32ad12266279cc16d73475156ccbc9ccd5d99935a7906",
+   "name": "QUADRA / ETH 75%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x0000000000000000000000000000000000000000",
+   "pool_created_at": "2026-12-16T02:33:25Z",
+   "reserve_in_usd": 0.8968,
+   "base_token_price_usd": "0.001019749607",
+   "quote_token_price_usd": "1507.17",
+   "fdv_usd": "964063.417463692",
+   "market_cap_usd": "964063.417463692",
+   "volume_usd_h24": "0.09870657871"
+  },
+  {
+   "address": "0xbd5a1fc1bbbd1bdd33b724787dbbf3c3d265be01770f7ccaefff61b7cb948395",
+   "name": "QUADRA / USDbC 32%",
+   "dex": "uniswap-v4-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+   "pool_created_at": "2026-12-16T01:50:45Z",
+   "reserve_in_usd": 0.1495,
+   "base_token_price_usd": "0.002394486373",
+   "quote_token_price_usd": "0.999877665546532",
+   "fdv_usd": "2263728.95853896",
+   "market_cap_usd": "2263728.95853896",
+   "volume_usd_h24": "0.0231330816"
+  },
+  {
+   "address": "0x11eaab3dd001b61c8d35079e1adc270de60f5f79",
+   "name": "QUADRA / WETH 1%",
+   "dex": "uniswap-v3-base",
+   "base_token": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+   "quote_token": "base_0x4200000000000000000000000000000000000006",
+   "pool_created_at": "2026-11-30T17:16:50Z",
+   "reserve_in_usd": 0.01605900607,
+   "base_token_price_usd": "0.00002139735063",
+   "quote_token_price_usd": "1697.79",
+   "fdv_usd": "21397.35063",
+   "market_cap_usd": "20228.8903387895",
+   "volume_usd_h24": "0.0"
+  }
+ ],
+ "fetched_at_utc": "2026-12-21T12:11:13Z",
+ "response": {
+  "data": [
+   {
+    "id": "base_0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.002876640893",
+     "base_token_price_native_currency": "0.00000192688116639673",
+     "quote_token_price_usd": "1492.53",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000001926881166",
+     "quote_token_price_base_token": "518973.363505338",
+     "address": "0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+     "name": "QUADRA / ETH",
+     "pool_created_at": "2026-11-25T05:35:10Z",
+     "token_price_usd": "0.002876640893",
+     "fdv_usd": "2719554.12493862",
+     "market_cap_usd": "2719554.12493862",
+     "price_change_percentage": {
+      "m5": "0.47",
+      "m15": "-1.951",
+      "m30": "-8.846",
+      "h1": "-13.3",
+      "h6": "-12.75",
+      "h24": "16.06"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 2,
+       "sells": 0,
+       "buyers": 2,
+       "sellers": 0,
+       "unique_traders": 2
+      },
+      "m15": {
+       "buys": 49,
+       "sells": 26,
+       "buyers": 34,
+       "sellers": 22,
+       "unique_traders": 54
+      },
+      "m30": {
+       "buys": 71,
+       "sells": 59,
+       "buyers": 47,
+       "sellers": 46,
+       "unique_traders": 87
+      },
+      "h1": {
+       "buys": 107,
+       "sells": 81,
+       "buyers": 67,
+       "sellers": 61,
+       "unique_traders": 118
+      },
+      "h6": {
+       "buys": 624,
+       "sells": 399,
+       "buyers": 304,
+       "sellers": 230,
+       "unique_traders": 467
+      },
+      "h24": {
+       "buys": 2356,
+       "sells": 1728,
+       "buyers": 817,
+       "sellers": 639,
+       "unique_traders": 1135
+      }
+     },
+     "volume_usd": {
+      "m5": "694.1665933101",
+      "m15": "26493.6905160198",
+      "m30": "40327.8354852146",
+      "h1": "55823.4933379807",
+      "h6": "250210.83231614",
+      "h24": "790520.134431677"
+     },
+     "reserve_in_usd": "290410.254"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x0000000000000000000000000000000000000000",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x5ef72fe2ef2653851dfa75cecd9771a32876fd914624ad299c6e981f9c841f32",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0001043933968",
+     "base_token_price_native_currency": "0.000000069926583690789",
+     "quote_token_price_usd": "0.00281034534200948",
+     "quote_token_price_native_currency": "0.00000188247393797942",
+     "base_token_price_quote_token": "0.03714610985",
+     "quote_token_price_base_token": "26.9207193977",
+     "address": "0x5ef72fe2ef2653851dfa75cecd9771a32876fd914624ad299c6e981f9c841f32",
+     "name": "IQG / QUADRA",
+     "pool_created_at": "2026-12-18T04:45:26Z",
+     "token_price_usd": "0.00281034534200948",
+     "fdv_usd": "2656878.82208797",
+     "market_cap_usd": "2656878.82208797",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "-4.19",
+      "m30": "-6.84",
+      "h1": "-17.47",
+      "h6": "-11.89",
+      "h24": "13.39"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 1,
+       "sells": 3,
+       "buyers": 1,
+       "sellers": 3,
+       "unique_traders": 4
+      },
+      "m30": {
+       "buys": 3,
+       "sells": 6,
+       "buyers": 3,
+       "sellers": 6,
+       "unique_traders": 6
+      },
+      "h1": {
+       "buys": 4,
+       "sells": 6,
+       "buyers": 4,
+       "sellers": 6,
+       "unique_traders": 7
+      },
+      "h6": {
+       "buys": 34,
+       "sells": 40,
+       "buyers": 20,
+       "sellers": 20,
+       "unique_traders": 34
+      },
+      "h24": {
+       "buys": 178,
+       "sells": 230,
+       "buyers": 65,
+       "sellers": 49,
+       "unique_traders": 93
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "134.8438333579",
+      "m30": "206.8878710967",
+      "h1": "333.8337821932",
+      "h6": "4620.0012362415",
+      "h24": "32651.1133556737"
+     },
+     "reserve_in_usd": "91865.4522"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb2000000000000000000000df68955d55b805050",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xa6c5ed5a96ac0491e9051d402e023c99a9fc6368a82219e917bf51707efa6e2b",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.002848947822",
+     "base_token_price_native_currency": "0.00000190833131590478",
+     "quote_token_price_usd": "1.00297486281233",
+     "quote_token_price_native_currency": "0.000671829903417733",
+     "base_token_price_quote_token": "0.00284049773",
+     "quote_token_price_base_token": "352.050976588",
+     "address": "0xa6c5ed5a96ac0491e9051d402e023c99a9fc6368a82219e917bf51707efa6e2b",
+     "name": "QUADRA / USDC 0.9%",
+     "pool_created_at": "2026-12-18T18:08:06Z",
+     "token_price_usd": "0.002848947822",
+     "fdv_usd": "2693373.30909416",
+     "market_cap_usd": "2693373.30909416",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "-3.279",
+      "m30": "-7.774",
+      "h1": "-14.11",
+      "h6": "-13.45",
+      "h24": "15.37"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 34,
+       "sells": 14,
+       "buyers": 26,
+       "sellers": 12,
+       "unique_traders": 36
+      },
+      "m30": {
+       "buys": 49,
+       "sells": 28,
+       "buyers": 29,
+       "sellers": 23,
+       "unique_traders": 47
+      },
+      "h1": {
+       "buys": 69,
+       "sells": 46,
+       "buyers": 44,
+       "sellers": 33,
+       "unique_traders": 71
+      },
+      "h6": {
+       "buys": 342,
+       "sells": 239,
+       "buyers": 176,
+       "sellers": 132,
+       "unique_traders": 284
+      },
+      "h24": {
+       "buys": 1262,
+       "sells": 971,
+       "buyers": 454,
+       "sellers": 348,
+       "unique_traders": 712
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "3070.3284555717",
+      "m30": "4432.6124761823",
+      "h1": "6468.2114375264",
+      "h6": "23775.755814692",
+      "h24": "65937.0868489704"
+     },
+     "reserve_in_usd": "14874.5092"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x7e0e685b0aa0de8440cd67830f965ca62f19eb52708f2c32994343a61dae2da0",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00002130493442",
+     "base_token_price_native_currency": "0.0000000142501250238037",
+     "quote_token_price_usd": "0.0029324869935799",
+     "quote_token_price_native_currency": "0.00000196143792168922",
+     "base_token_price_quote_token": "0.007265141999",
+     "quote_token_price_base_token": "137.6435588048",
+     "address": "0x7e0e685b0aa0de8440cd67830f965ca62f19eb52708f2c32994343a61dae2da0",
+     "name": "Q6900 / QUADRA",
+     "pool_created_at": "2026-12-21T00:47:48Z",
+     "token_price_usd": "0.0029324869935799",
+     "fdv_usd": "2772350.59792327",
+     "market_cap_usd": "2772350.59792327",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "-9.19",
+      "h6": "-6.77",
+      "h24": "-6.32"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 1,
+       "buyers": 0,
+       "sellers": 1,
+       "unique_traders": 1
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 1,
+       "buyers": 0,
+       "sellers": 1,
+       "unique_traders": 1
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 1,
+       "buyers": 0,
+       "sellers": 1,
+       "unique_traders": 1
+      },
+      "h1": {
+       "buys": 1,
+       "sells": 2,
+       "buyers": 1,
+       "sellers": 2,
+       "unique_traders": 2
+      },
+      "h6": {
+       "buys": 4,
+       "sells": 2,
+       "buyers": 3,
+       "sellers": 2,
+       "unique_traders": 4
+      },
+      "h24": {
+       "buys": 96,
+       "sells": 134,
+       "buyers": 49,
+       "sellers": 51,
+       "unique_traders": 61
+      }
+     },
+     "volume_usd": {
+      "m5": "5.1098298056",
+      "m15": "5.1098298056",
+      "m30": "5.1098298056",
+      "h1": "117.2088563303",
+      "h6": "124.2767195954",
+      "h24": "13201.1832282965"
+     },
+     "reserve_in_usd": "21721.872"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xdd49f5924f7e07e1fb1659f866a0076d47470e90",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xe470c7839e56a2295c9a7eef45d62e5400ed4edf4c27bf30fb679f01cbc1a701",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00001982878428",
+     "base_token_price_native_currency": "0.0000000132820579283193",
+     "quote_token_price_usd": "0.00280525884373415",
+     "quote_token_price_native_currency": "0.00000187906681206655",
+     "base_token_price_quote_token": "0.007068433034",
+     "quote_token_price_base_token": "141.4740714284",
+     "address": "0xe470c7839e56a2295c9a7eef45d62e5400ed4edf4c27bf30fb679f01cbc1a701",
+     "name": "qcorn / QUADRA",
+     "pool_created_at": "2026-12-20T23:10:06Z",
+     "token_price_usd": "0.00280525884373415",
+     "fdv_usd": "2652070.08582901",
+     "market_cap_usd": "2652070.08582901",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "-2.7",
+      "m30": "-8.67",
+      "h1": "-15.01",
+      "h6": "-13.03",
+      "h24": "-5.34"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 1,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      },
+      "m15": {
+       "buys": 2,
+       "sells": 0,
+       "buyers": 2,
+       "sellers": 0,
+       "unique_traders": 2
+      },
+      "m30": {
+       "buys": 3,
+       "sells": 0,
+       "buyers": 3,
+       "sellers": 0,
+       "unique_traders": 3
+      },
+      "h1": {
+       "buys": 4,
+       "sells": 2,
+       "buyers": 4,
+       "sellers": 1,
+       "unique_traders": 4
+      },
+      "h6": {
+       "buys": 7,
+       "sells": 5,
+       "buyers": 7,
+       "sellers": 4,
+       "unique_traders": 9
+      },
+      "h24": {
+       "buys": 55,
+       "sells": 72,
+       "buyers": 45,
+       "sellers": 49,
+       "unique_traders": 63
+      }
+     },
+     "volume_usd": {
+      "m5": "9.502524604",
+      "m15": "63.6070352456",
+      "m30": "148.910604352",
+      "h1": "183.2160785234",
+      "h6": "328.2110292167",
+      "h24": "12149.9650104866"
+     },
+     "reserve_in_usd": "21250.6851"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xc1643a6d2cb021e35b7c9cbf35854a4af035242e",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x44fabf81e10cf37deda3ceb5fc0ccf983cdd2e3a1360f549966b426d46c9d818",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00004222558433",
+     "base_token_price_native_currency": "0.0000000283034166937816",
+     "quote_token_price_usd": "0.00344010294031667",
+     "quote_token_price_native_currency": "0.00000230586902540849",
+     "base_token_price_quote_token": "0.01227451186",
+     "quote_token_price_base_token": "81.4696349333",
+     "address": "0x44fabf81e10cf37deda3ceb5fc0ccf983cdd2e3a1360f549966b426d46c9d818",
+     "name": "QCAT / QUADRA",
+     "pool_created_at": "2026-12-17T19:10:35Z",
+     "token_price_usd": "0.00344010294031667",
+     "fdv_usd": "3252246.80088412",
+     "market_cap_usd": "3252246.80088412",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "11.62",
+      "h24": "42.33"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 5,
+       "sells": 0,
+       "buyers": 3,
+       "sellers": 0,
+       "unique_traders": 3
+      },
+      "h24": {
+       "buys": 25,
+       "sells": 8,
+       "buyers": 15,
+       "sellers": 3,
+       "unique_traders": 16
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "988.7201802326",
+      "h24": "2755.7291341226"
+     },
+     "reserve_in_usd": "42372.6169"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb20000000000000000000083778c9926a19a9c17",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xb931e5318deda3c76b16580814450e4d35a230854c8b918da1f959033e7fe45c",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00003265381021",
+     "base_token_price_native_currency": "0.0000000218335429819734",
+     "quote_token_price_usd": "0.00283647027263683",
+     "quote_token_price_native_currency": "0.00000189656873763813",
+     "base_token_price_quote_token": "0.01151212848",
+     "quote_token_price_base_token": "86.864909612",
+     "address": "0xb931e5318deda3c76b16580814450e4d35a230854c8b918da1f959033e7fe45c",
+     "name": "Q-001 / QUADRA",
+     "pool_created_at": "2026-12-18T19:44:36Z",
+     "token_price_usd": "0.00283647027263683",
+     "fdv_usd": "2681577.13011252",
+     "market_cap_usd": "2681577.13011252",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "-8.09",
+      "m30": "-9.18",
+      "h1": "-9.18",
+      "h6": "-5.53",
+      "h24": "18.78"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 2,
+       "sells": 0,
+       "buyers": 2,
+       "sellers": 0,
+       "unique_traders": 2
+      },
+      "m30": {
+       "buys": 2,
+       "sells": 1,
+       "buyers": 2,
+       "sellers": 1,
+       "unique_traders": 3
+      },
+      "h1": {
+       "buys": 2,
+       "sells": 1,
+       "buyers": 2,
+       "sellers": 1,
+       "unique_traders": 3
+      },
+      "h6": {
+       "buys": 10,
+       "sells": 4,
+       "buyers": 9,
+       "sellers": 4,
+       "unique_traders": 12
+      },
+      "h24": {
+       "buys": 32,
+       "sells": 17,
+       "buyers": 27,
+       "sellers": 16,
+       "unique_traders": 34
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "90.4830791349",
+      "m30": "174.4431145069",
+      "h1": "174.4431145069",
+      "h6": "944.4540577175",
+      "h24": "2173.5444150308"
+     },
+     "reserve_in_usd": "30653.4683"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0x77a0e5e5ffeb50fc534a652533512489a1187eaf",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xa906a9a882b0a9d0d774aeb1d7e78391e613d3e54c7e105e4680b6764ace69ac",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00001525690762",
+     "base_token_price_native_currency": "0.0000000100631930542647",
+     "quote_token_price_usd": "0.00303273982828367",
+     "quote_token_price_native_currency": "0.00000200034286976781",
+     "base_token_price_quote_token": "0.005030734084",
+     "quote_token_price_base_token": "198.7781471528",
+     "address": "0xa906a9a882b0a9d0d774aeb1d7e78391e613d3e54c7e105e4680b6764ace69ac",
+     "name": "QuadraCat / QUADRA",
+     "pool_created_at": "2026-12-20T13:14:11Z",
+     "token_price_usd": "0.00303273982828367",
+     "fdv_usd": "2867128.85502824",
+     "market_cap_usd": "2867128.85502824",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "28.57"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 23,
+       "sells": 18,
+       "buyers": 20,
+       "sellers": 16,
+       "unique_traders": 21
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "3686.2380866072"
+     },
+     "reserve_in_usd": "15048.13"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0x5176de4395f04aca250ad4589b45804d7f29a3f1",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x192f573fb5655d30a8c0d72b34060228077b3a462c9fb88194ee9b3bbb17d61f",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0000229994562",
+     "base_token_price_native_currency": "0.0000000151998203709015",
+     "quote_token_price_usd": "0.00354571423439539",
+     "quote_token_price_native_currency": "0.00000234328233633067",
+     "base_token_price_quote_token": "0.006486550995",
+     "quote_token_price_base_token": "154.1651334786",
+     "address": "0x192f573fb5655d30a8c0d72b34060228077b3a462c9fb88194ee9b3bbb17d61f",
+     "name": "BABYQUADRA / QUADRA",
+     "pool_created_at": "2026-12-21T00:46:24Z",
+     "token_price_usd": "0.00354571423439539",
+     "fdv_usd": "3352090.90417514",
+     "market_cap_usd": "3352090.90417514",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "-0.75",
+      "h24": "16.43"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 3,
+       "sells": 2,
+       "buyers": 2,
+       "sellers": 1,
+       "unique_traders": 2
+      },
+      "h24": {
+       "buys": 7,
+       "sells": 4,
+       "buyers": 5,
+       "sellers": 2,
+       "unique_traders": 5
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "427.5605907872",
+      "h24": "536.4824515008"
+     },
+     "reserve_in_usd": "22718.8371"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000197f2ac739f0299782",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x7cbdc5e68b986ecd2b4f458b1003bef7af667872df16714a0e5e83e4965f837b",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00003027730658",
+     "base_token_price_native_currency": "0.0000000197107615347142",
+     "quote_token_price_usd": "0.002796315062115",
+     "quote_token_price_native_currency": "0.0000018204228048767",
+     "base_token_price_quote_token": "0.0108275734",
+     "quote_token_price_base_token": "92.3567971573",
+     "address": "0x7cbdc5e68b986ecd2b4f458b1003bef7af667872df16714a0e5e83e4965f837b",
+     "name": "Quadrillion / QUADRA",
+     "pool_created_at": "2026-12-18T17:09:15Z",
+     "token_price_usd": "0.002796315062115",
+     "fdv_usd": "2643614.70363164",
+     "market_cap_usd": "2643614.70363164",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "12.66"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 3,
+       "sells": 2,
+       "buyers": 3,
+       "sellers": 2,
+       "unique_traders": 3
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "378.888981687"
+     },
+     "reserve_in_usd": "29461.3581"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000a0200ee541de0abbe5",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xc60d0ea5a7877e27e4629a2d2922e7b419e83bc1a55ab3cb38c741a7bf9e9b90",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.002782460511",
+     "base_token_price_native_currency": "0.00000186186256527609",
+     "quote_token_price_usd": "1.00401428534246",
+     "quote_token_price_native_currency": "0.000671828622799329",
+     "base_token_price_quote_token": "0.002771335579",
+     "quote_token_price_base_token": "360.8368497917",
+     "address": "0xc60d0ea5a7877e27e4629a2d2922e7b419e83bc1a55ab3cb38c741a7bf9e9b90",
+     "name": "QUADRA / USDC 3.45%",
+     "pool_created_at": "2026-12-20T17:02:31Z",
+     "token_price_usd": "0.002782460511",
+     "fdv_usd": "2630516.71780878",
+     "market_cap_usd": "2630516.71780878",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "-7.998",
+      "m30": "-7.998",
+      "h1": "-8",
+      "h6": "-8.39",
+      "h24": "1.95"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 1,
+       "buyers": 0,
+       "sellers": 1,
+       "unique_traders": 1
+      },
+      "m15": {
+       "buys": 2,
+       "sells": 4,
+       "buyers": 2,
+       "sellers": 4,
+       "unique_traders": 6
+      },
+      "m30": {
+       "buys": 2,
+       "sells": 4,
+       "buyers": 2,
+       "sellers": 4,
+       "unique_traders": 6
+      },
+      "h1": {
+       "buys": 2,
+       "sells": 4,
+       "buyers": 2,
+       "sellers": 4,
+       "unique_traders": 6
+      },
+      "h6": {
+       "buys": 15,
+       "sells": 7,
+       "buyers": 14,
+       "sellers": 7,
+       "unique_traders": 20
+      },
+      "h24": {
+       "buys": 132,
+       "sells": 54,
+       "buyers": 84,
+       "sellers": 39,
+       "unique_traders": 113
+      }
+     },
+     "volume_usd": {
+      "m5": "28.9133152372",
+      "m15": "94.8972560152",
+      "m30": "94.8972560152",
+      "h1": "94.8972560152",
+      "h6": "646.1419498026",
+      "h24": "5200.807958508"
+     },
+     "reserve_in_usd": "1095.133"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xc0168797e5011523ea671dc7f89878598d30e899540a87ae84ba835b43913912",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00002450587522",
+     "base_token_price_native_currency": "0.0000000162163840317371",
+     "quote_token_price_usd": "0.00347056748351596",
+     "quote_token_price_native_currency": "0.00000229659437228918",
+     "base_token_price_quote_token": "0.007061057115",
+     "quote_token_price_base_token": "141.6218540332",
+     "address": "0xc0168797e5011523ea671dc7f89878598d30e899540a87ae84ba835b43913912",
+     "name": "worth / QUADRA",
+     "pool_created_at": "2026-12-21T05:37:13Z",
+     "token_price_usd": "0.00347056748351596",
+     "fdv_usd": "3281047.7451812",
+     "market_cap_usd": "3281047.7451812",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "-8.36"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 1,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      },
+      "h24": {
+       "buys": 2,
+       "sells": 1,
+       "buyers": 2,
+       "sellers": 1,
+       "unique_traders": 2
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "13.5371369635",
+      "h24": "233.5422888879"
+     },
+     "reserve_in_usd": "24238.1793"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xaa37d958e4719e9fd2e5e57a7c70293bf2964322",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x6e1276f43928252e7bfbdad07fcf280df2c48768903a2e9b58617092eba8d051",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00004793450519",
+     "base_token_price_native_currency": "0.0000000320889712060683",
+     "quote_token_price_usd": "0.00343094782404173",
+     "quote_token_price_native_currency": "0.00000229679195611309",
+     "base_token_price_quote_token": "0.01397121368",
+     "quote_token_price_base_token": "71.5757429979",
+     "address": "0x6e1276f43928252e7bfbdad07fcf280df2c48768903a2e9b58617092eba8d051",
+     "name": "IQGKEY / QUADRA",
+     "pool_created_at": "2026-12-18T10:21:15Z",
+     "token_price_usd": "0.00343094782404173",
+     "fdv_usd": "3243591.62453228",
+     "market_cap_usd": "3243591.62453228",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "11.2",
+      "h24": "39.31"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 1,
+       "buyers": 0,
+       "sellers": 1,
+       "unique_traders": 1
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 6,
+       "buyers": 0,
+       "sellers": 1,
+       "unique_traders": 1
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 24,
+       "buyers": 0,
+       "sellers": 1,
+       "unique_traders": 1
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "1.3091067678",
+      "h6": "9.5377868146",
+      "h24": "59.1601262343"
+     },
+     "reserve_in_usd": "47919.8551"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000f216a3f9b5f950323f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xffe87965ea4ad0156bed67d39f168e6016a70bc976b02039dcc86a77bc4d34f4",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00001613046524",
+     "base_token_price_native_currency": "0.0000000103112891867873",
+     "quote_token_price_usd": "0.00239251136258985",
+     "quote_token_price_native_currency": "0.000001529396466641",
+     "base_token_price_quote_token": "0.006742064214",
+     "quote_token_price_base_token": "148.3225267894",
+     "address": "0xffe87965ea4ad0156bed67d39f168e6016a70bc976b02039dcc86a77bc4d34f4",
+     "name": "BASECITY / QUADRA",
+     "pool_created_at": "2026-12-20T13:18:29Z",
+     "token_price_usd": "0.00239251136258985",
+     "fdv_usd": "2261861.79892206",
+     "market_cap_usd": "2261861.79892206",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 1,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "43.7485921163"
+     },
+     "reserve_in_usd": "15411.1659"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0x6a6befc91c9831be76130052bdea000ca49d0392",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x1db37af7a44a8480b2b5b6928506b4bdf196b33a1d8585e5d30ff49234514a7f",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00283188306",
+     "base_token_price_native_currency": "0.0000018969007034188",
+     "quote_token_price_usd": "1.00272628574807",
+     "quote_token_price_native_currency": "0.000671828881377768",
+     "base_token_price_quote_token": "0.002823487879",
+     "quote_token_price_base_token": "354.1718763491",
+     "address": "0x1db37af7a44a8480b2b5b6928506b4bdf196b33a1d8585e5d30ff49234514a7f",
+     "name": "QUADRA / USDC 0.8%",
+     "pool_created_at": "2026-12-21T09:29:04Z",
+     "token_price_usd": "0.00283188306",
+     "fdv_usd": "2677240.41464734",
+     "market_cap_usd": "2677240.41464734",
+     "price_change_percentage": {
+      "m5": "-4.76",
+      "m15": "-8.001",
+      "m30": "-14.867",
+      "h1": "-13.34",
+      "h6": "-18.24",
+      "h24": "-18.24"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 9,
+       "sells": 1,
+       "buyers": 6,
+       "sellers": 1,
+       "unique_traders": 7
+      },
+      "m15": {
+       "buys": 33,
+       "sells": 7,
+       "buyers": 24,
+       "sellers": 7,
+       "unique_traders": 30
+      },
+      "m30": {
+       "buys": 45,
+       "sells": 14,
+       "buyers": 31,
+       "sellers": 12,
+       "unique_traders": 41
+      },
+      "h1": {
+       "buys": 59,
+       "sells": 19,
+       "buyers": 41,
+       "sellers": 15,
+       "unique_traders": 54
+      },
+      "h6": {
+       "buys": 94,
+       "sells": 55,
+       "buyers": 61,
+       "sellers": 42,
+       "unique_traders": 96
+      },
+      "h24": {
+       "buys": 94,
+       "sells": 55,
+       "buyers": 61,
+       "sellers": 42,
+       "unique_traders": 96
+      }
+     },
+     "volume_usd": {
+      "m5": "81.7879793498",
+      "m15": "270.9369694851",
+      "m30": "421.9193057905",
+      "h1": "487.3204196765",
+      "h6": "824.9461308153",
+      "h24": "824.9461308153"
+     },
+     "reserve_in_usd": "411.1447"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x0ac9b835c43935c10ce567fa8599034f88ddeae134771157569b69ceb5018e5f",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00003738722366",
+     "base_token_price_native_currency": "0.0000000246581786668901",
+     "quote_token_price_usd": "0.00286874747612071",
+     "quote_token_price_native_currency": "0.00000189203906828871",
+     "base_token_price_quote_token": "0.01303259488",
+     "quote_token_price_base_token": "76.7306902042",
+     "address": "0x0ac9b835c43935c10ce567fa8599034f88ddeae134771157569b69ceb5018e5f",
+     "name": "HCAT / QUADRA",
+     "pool_created_at": "2026-12-18T19:09:48Z",
+     "token_price_usd": "0.00286874747612071",
+     "fdv_usd": "2712091.74946931",
+     "market_cap_usd": "2712091.74946931",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "-4.91"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 1,
+       "sells": 2,
+       "buyers": 1,
+       "sellers": 2,
+       "unique_traders": 2
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "4.967965811"
+     },
+     "reserve_in_usd": "36853.6002"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0x51f44f7d3f12da52aa7d821ba95e6ef50664a22f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x3314312af0d3c5ff06ea01b67feb344735d323e0d9fbd1f6fb8b394dfaddad5e",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.002863464851",
+     "base_token_price_native_currency": "0.0000019180553626481",
+     "quote_token_price_usd": "1492.9",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000001918055363",
+     "quote_token_price_base_token": "521361.384803504",
+     "address": "0x3314312af0d3c5ff06ea01b67feb344735d323e0d9fbd1f6fb8b394dfaddad5e",
+     "name": "QUADRA / ETH 0.9%",
+     "pool_created_at": "2026-12-17T03:00:17Z",
+     "token_price_usd": "0.002863464851",
+     "fdv_usd": "2707097.59640262",
+     "market_cap_usd": "2707097.59640263",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "-2.816",
+      "m30": "-7.35",
+      "h1": "-13.07",
+      "h6": "-4.55",
+      "h24": "9.93"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 12,
+       "sells": 4,
+       "buyers": 11,
+       "sellers": 4,
+       "unique_traders": 15
+      },
+      "m30": {
+       "buys": 12,
+       "sells": 10,
+       "buyers": 11,
+       "sellers": 10,
+       "unique_traders": 21
+      },
+      "h1": {
+       "buys": 16,
+       "sells": 12,
+       "buyers": 12,
+       "sellers": 11,
+       "unique_traders": 23
+      },
+      "h6": {
+       "buys": 79,
+       "sells": 57,
+       "buyers": 52,
+       "sellers": 43,
+       "unique_traders": 82
+      },
+      "h24": {
+       "buys": 241,
+       "sells": 177,
+       "buyers": 134,
+       "sellers": 106,
+       "unique_traders": 197
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "27.3348103196",
+      "m30": "35.5601316072",
+      "h1": "47.6366238839",
+      "h6": "224.7117869581",
+      "h24": "664.2803232622"
+     },
+     "reserve_in_usd": "184.0746"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x0000000000000000000000000000000000000000",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x0e288f902504ae644e002f78934890cf6d3f9eec58ff06b4bd8e3b289093fba5",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0000117029298",
+     "base_token_price_native_currency": "0.00000000745096316169365",
+     "quote_token_price_usd": "0.00244252696990865",
+     "quote_token_price_native_currency": "0.00000155509592776836",
+     "base_token_price_quote_token": "0.004791320605",
+     "quote_token_price_base_token": "208.7107255829",
+     "address": "0x0e288f902504ae644e002f78934890cf6d3f9eec58ff06b4bd8e3b289093fba5",
+     "name": "HYDRA / QUADRA",
+     "pool_created_at": "2026-12-18T13:17:55Z",
+     "token_price_usd": "0.00244252696990865",
+     "fdv_usd": "2309146.16852347",
+     "market_cap_usd": "2309146.16852348",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 1,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "5.850518282"
+     },
+     "reserve_in_usd": "11152.78"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb2000000000000000000003e0c053fc1d5ab199d",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xe7c4571047962346ed61d76e3e235bd4fdfb1306848d66c5c8334e56c0928b8f",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00001062212245",
+     "base_token_price_native_currency": "0.00000000676284011190014",
+     "quote_token_price_usd": "0.00244252696990865",
+     "quote_token_price_native_currency": "0.00000155509592776836",
+     "base_token_price_quote_token": "0.004348825041",
+     "quote_token_price_base_token": "229.9471674677",
+     "address": "0xe7c4571047962346ed61d76e3e235bd4fdfb1306848d66c5c8334e56c0928b8f",
+     "name": "HYDRA / QUADRA",
+     "pool_created_at": "2026-12-18T13:20:35Z",
+     "token_price_usd": "0.00244252696990865",
+     "fdv_usd": "2309146.16852347",
+     "market_cap_usd": "2309146.16852348",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 1,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "6.4156649054"
+     },
+     "reserve_in_usd": "10109.4068"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb20000000000000000000003350b912a8fedac09",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xc5e3b770726a9623a5dc3765489a88891b5cea3216697cde663222a6a2c132c9",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.001428279956",
+     "base_token_price_native_currency": "0.000000947851794927934",
+     "quote_token_price_usd": "0.997696880599196",
+     "quote_token_price_native_currency": "0.000662103234938346",
+     "base_token_price_quote_token": "0.001431577049",
+     "quote_token_price_base_token": "698.5303382674",
+     "address": "0xc5e3b770726a9623a5dc3765489a88891b5cea3216697cde663222a6a2c132c9",
+     "name": "QUADRA / USDC 65%",
+     "pool_created_at": "2026-11-29T17:26:33Z",
+     "token_price_usd": "0.001428279956",
+     "fdv_usd": "1350284.86015023",
+     "market_cap_usd": "1350284.86015023",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "42.98"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 19,
+       "sells": 0,
+       "buyers": 15,
+       "sellers": 0,
+       "unique_traders": 15
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "14.7254543632"
+     },
+     "reserve_in_usd": "149.459"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   }
+  ],
+  "included": [
+   {
+    "id": "uniswap-v4-base",
+    "type": "dex",
+    "attributes": {
+     "name": "Uniswap V4 (Base)"
+    }
+   },
+   {
+    "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+    "type": "token",
+    "attributes": {
+     "address": "0xb200000000000000000000bdb78b7b145fb15d7f",
+     "name": "Quadra",
+     "symbol": "QUADRA",
+     "decimals": 18,
+     "image_url": "https://coin-images.coingecko.com/coins/images/102180737/large/quadra.jpg?1797754792",
+     "coingecko_coin_id": "quadra"
+    }
+   },
+   {
+    "id": "base_0x0000000000000000000000000000000000000000",
+    "type": "token",
+    "attributes": {
+     "address": "0x0000000000000000000000000000000000000000",
+     "name": "Ether",
+     "symbol": "ETH",
+     "decimals": 18,
+     "image_url": "https://assets.geckoterminal.com/c8ndxo6tt49h9um4y21tf0cmh5m7",
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0xb2000000000000000000000df68955d55b805050",
+    "type": "token",
+    "attributes": {
+     "address": "0xb2000000000000000000000df68955d55b805050",
+     "name": "Infinite Quadra Glitch",
+     "symbol": "IQG",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "type": "token",
+    "attributes": {
+     "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "name": "USD Coin",
+     "symbol": "USDC",
+     "decimals": 6,
+     "image_url": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+     "coingecko_coin_id": "usd-coin"
+    }
+   },
+   {
+    "id": "base_0xdd49f5924f7e07e1fb1659f866a0076d47470e90",
+    "type": "token",
+    "attributes": {
+     "address": "0xdd49f5924f7e07e1fb1659f866a0076d47470e90",
+     "name": "Q6900",
+     "symbol": "Q6900",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0xc1643a6d2cb021e35b7c9cbf35854a4af035242e",
+    "type": "token",
+    "attributes": {
+     "address": "0xc1643a6d2cb021e35b7c9cbf35854a4af035242e",
+     "name": "quadracorn",
+     "symbol": "qcorn",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0xb20000000000000000000083778c9926a19a9c17",
+    "type": "token",
+    "attributes": {
+     "address": "0xb20000000000000000000083778c9926a19a9c17",
+     "name": "Quadra Cat",
+     "symbol": "QCAT",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0x77a0e5e5ffeb50fc534a652533512489a1187eaf",
+    "type": "token",
+    "attributes": {
+     "address": "0x77a0e5e5ffeb50fc534a652533512489a1187eaf",
+     "name": "Q-001",
+     "symbol": "Q-001",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0x5176de4395f04aca250ad4589b45804d7f29a3f1",
+    "type": "token",
+    "attributes": {
+     "address": "0x5176de4395f04aca250ad4589b45804d7f29a3f1",
+     "name": "QuadraCat",
+     "symbol": "QuadraCat",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0xb200000000000000000000197f2ac739f0299782",
+    "type": "token",
+    "attributes": {
+     "address": "0xb200000000000000000000197f2ac739f0299782",
+     "name": "Baby Quadra",
+     "symbol": "BABYQUADRA",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0xb200000000000000000000a0200ee541de0abbe5",
+    "type": "token",
+    "attributes": {
+     "address": "0xb200000000000000000000a0200ee541de0abbe5",
+     "name": "Quadrillions",
+     "symbol": "Quadrillion",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0xaa37d958e4719e9fd2e5e57a7c70293bf2964322",
+    "type": "token",
+    "attributes": {
+     "address": "0xaa37d958e4719e9fd2e5e57a7c70293bf2964322",
+     "name": "one life, its worth an attempt",
+     "symbol": "worth",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0xb200000000000000000000f216a3f9b5f950323f",
+    "type": "token",
+    "attributes": {
+     "address": "0xb200000000000000000000f216a3f9b5f950323f",
+     "name": "IQG Glitch Key",
+     "symbol": "IQGKEY",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0x6a6befc91c9831be76130052bdea000ca49d0392",
+    "type": "token",
+    "attributes": {
+     "address": "0x6a6befc91c9831be76130052bdea000ca49d0392",
+     "name": "BASECITY",
+     "symbol": "BASECITY",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0x51f44f7d3f12da52aa7d821ba95e6ef50664a22f",
+    "type": "token",
+    "attributes": {
+     "address": "0x51f44f7d3f12da52aa7d821ba95e6ef50664a22f",
+     "name": "Hold Cat",
+     "symbol": "HCAT",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0xb2000000000000000000003e0c053fc1d5ab199d",
+    "type": "token",
+    "attributes": {
+     "address": "0xb2000000000000000000003e0c053fc1d5ab199d",
+     "name": "Hydra",
+     "symbol": "HYDRA",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   },
+   {
+    "id": "base_0xb20000000000000000000003350b912a8fedac09",
+    "type": "token",
+    "attributes": {
+     "address": "0xb20000000000000000000003350b912a8fedac09",
+     "name": "Hydra",
+     "symbol": "HYDRA",
+     "decimals": 18,
+     "image_url": null,
+     "coingecko_coin_id": null
+    }
+   }
+  ]
+ },
+ "response_page2": {
+  "data": [
+   {
+    "id": "base_0xd5e1953ecba54a54b6c4bc2fe8082959ea04879d79d6d14c1c2f3515418846c8",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.002988882532",
+     "base_token_price_native_currency": "0.00000200280264819345",
+     "quote_token_price_usd": "45047.4896783516",
+     "quote_token_price_native_currency": "30.185606378096",
+     "base_token_price_quote_token": "0.00000006634959136",
+     "quote_token_price_base_token": "15071682.8766547",
+     "address": "0xd5e1953ecba54a54b6c4bc2fe8082959ea04879d79d6d14c1c2f3515418846c8",
+     "name": "QUADRA / cbBTC 0.25%",
+     "pool_created_at": "2026-12-20T15:16:01Z",
+     "token_price_usd": "0.002988882532",
+     "fdv_usd": "2825666.50520656",
+     "market_cap_usd": "2825666.50520656",
+     "price_change_percentage": {
+      "m5": "3.54",
+      "m15": "2.625",
+      "m30": "-1.89",
+      "h1": "-6.56",
+      "h6": "-4.34",
+      "h24": "28.39"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 2,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      },
+      "m15": {
+       "buys": 6,
+       "sells": 2,
+       "buyers": 5,
+       "sellers": 2,
+       "unique_traders": 6
+      },
+      "m30": {
+       "buys": 6,
+       "sells": 4,
+       "buyers": 5,
+       "sellers": 4,
+       "unique_traders": 8
+      },
+      "h1": {
+       "buys": 6,
+       "sells": 5,
+       "buyers": 5,
+       "sellers": 5,
+       "unique_traders": 9
+      },
+      "h6": {
+       "buys": 30,
+       "sells": 22,
+       "buyers": 18,
+       "sellers": 18,
+       "unique_traders": 33
+      },
+      "h24": {
+       "buys": 83,
+       "sells": 56,
+       "buyers": 54,
+       "sellers": 39,
+       "unique_traders": 79
+      }
+     },
+     "volume_usd": {
+      "m5": "0.6316843578",
+      "m15": "2.5273683015",
+      "m30": "3.239327838",
+      "h1": "3.9554828654",
+      "h6": "16.5963170897",
+      "h24": "43.2625687524"
+     },
+     "reserve_in_usd": "11.0434"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x1d0785841589decbbf8b789a3652483c4bd5a9c4ddd72260c9c77dbaabd71f35",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0007841596469",
+     "base_token_price_native_currency": "0.000000520286130238817",
+     "quote_token_price_usd": "1507.17",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.0000005202861302",
+     "quote_token_price_base_token": "1922019.3310573",
+     "address": "0x1d0785841589decbbf8b789a3652483c4bd5a9c4ddd72260c9c77dbaabd71f35",
+     "name": "QUADRA / ETH 80.917%",
+     "pool_created_at": "2026-12-01T05:01:42Z",
+     "token_price_usd": "0.0007841596469",
+     "fdv_usd": "741338.485289101",
+     "market_cap_usd": "741338.485289101",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "51.03"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 24,
+       "sells": 0,
+       "buyers": 18,
+       "sellers": 0,
+       "unique_traders": 18
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "4.4975975686"
+     },
+     "reserve_in_usd": "45.7345"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x0000000000000000000000000000000000000000",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x8c1fddc7075502820c56148e50f7ee25598039a82dc760bca18318bec1f3ed10",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0006754440012",
+     "base_token_price_native_currency": "0.000000448153825512525",
+     "quote_token_price_usd": "1507.17",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.0000004481538255",
+     "quote_token_price_base_token": "2231376.69048426",
+     "address": "0x8c1fddc7075502820c56148e50f7ee25598039a82dc760bca18318bec1f3ed10",
+     "name": "QUADRA / ETH 83.499%",
+     "pool_created_at": "2026-12-04T01:30:24Z",
+     "token_price_usd": "0.0006754440012",
+     "fdv_usd": "638559.551905983",
+     "market_cap_usd": "638559.551905983",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "51.15"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 25,
+       "sells": 0,
+       "buyers": 22,
+       "sellers": 0,
+       "unique_traders": 22
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "3.762107244"
+     },
+     "reserve_in_usd": "38.7099"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x0000000000000000000000000000000000000000",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xa4f906e7026d7c2022f771f806c4d385d8464eba48bd5497d6adcabd475749aa",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0005956263071",
+     "base_token_price_native_currency": "0.000000386558002681197",
+     "quote_token_price_usd": "1507.17",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.0000003865580027",
+     "quote_token_price_base_token": "2586933.89624305",
+     "address": "0xa4f906e7026d7c2022f771f806c4d385d8464eba48bd5497d6adcabd475749aa",
+     "name": "QUADRA / ETH 85.393%",
+     "pool_created_at": "2026-12-16T13:27:17Z",
+     "token_price_usd": "0.0005956263071",
+     "fdv_usd": "563100.519198439",
+     "market_cap_usd": "563100.519198439",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "47.64"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 16,
+       "sells": 0,
+       "buyers": 16,
+       "sellers": 0,
+       "unique_traders": 16
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.7667445471"
+     },
+     "reserve_in_usd": "7.6224"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x0000000000000000000000000000000000000000",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x8b260e097d7a50bd4795c726b5da5621221d0b1dbaa1cfd0e302e5a1426bfe11",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0006768590119",
+     "base_token_price_native_currency": "0.000000449092678254853",
+     "quote_token_price_usd": "1507.17",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.0000004490926783",
+     "quote_token_price_base_token": "2226711.87578907",
+     "address": "0x8b260e097d7a50bd4795c726b5da5621221d0b1dbaa1cfd0e302e5a1426bfe11",
+     "name": "QUADRA / ETH 83.413%",
+     "pool_created_at": "2026-12-16T17:54:35Z",
+     "token_price_usd": "0.0006768590119",
+     "fdv_usd": "639897.2921138",
+     "market_cap_usd": "639897.2921138",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "48.08"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 14,
+       "sells": 0,
+       "buyers": 14,
+       "sellers": 0,
+       "unique_traders": 14
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.7302989798"
+     },
+     "reserve_in_usd": "7.174"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x0000000000000000000000000000000000000000",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xe2d1994751b88fe936dab2378b9f0cad468583eed1053bfac25304f9cbab236b",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0009447568715",
+     "base_token_price_native_currency": "0.000000626841611448",
+     "quote_token_price_usd": "0.997902132602027",
+     "quote_token_price_native_currency": "0.000662103234938346",
+     "base_token_price_quote_token": "0.0009467430128",
+     "quote_token_price_base_token": "1056.2528441737",
+     "address": "0xe2d1994751b88fe936dab2378b9f0cad468583eed1053bfac25304f9cbab236b",
+     "name": "QUADRA / USDC 77%",
+     "pool_created_at": "2026-11-29T17:23:54Z",
+     "token_price_usd": "0.0009447568715",
+     "fdv_usd": "893165.863422192",
+     "market_cap_usd": "893165.863422192",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "45.21"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 8,
+       "sells": 0,
+       "buyers": 6,
+       "sellers": 0,
+       "unique_traders": 6
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.4262510448"
+     },
+     "reserve_in_usd": "4.4838"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xcef25c66f25b8cc2c41e2a2070a6dba5ddbe66a9fd71d473b2d406f2bf78353d",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0006348929223",
+     "base_token_price_native_currency": "0.000000421248380911646",
+     "quote_token_price_usd": "1507.17",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.0000004212483809",
+     "quote_token_price_base_token": "2373896.36450554",
+     "address": "0xcef25c66f25b8cc2c41e2a2070a6dba5ddbe66a9fd71d473b2d406f2bf78353d",
+     "name": "QUADRA / ETH 84.037%",
+     "pool_created_at": "2026-11-29T17:11:28Z",
+     "token_price_usd": "0.0006348929223",
+     "fdv_usd": "600222.874512025",
+     "market_cap_usd": "600222.874512026",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "41.89"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 11,
+       "sells": 0,
+       "buyers": 11,
+       "sellers": 0,
+       "unique_traders": 11
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.2517795952"
+     },
+     "reserve_in_usd": "2.6903"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x0000000000000000000000000000000000000000",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xe6987a07dfff9d822bbf538b6cd960fe6d390314416c4dcc625967d4440187c0",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.9910939012",
+     "base_token_price_native_currency": "0.000657586006358448",
+     "quote_token_price_usd": "0.00406565135259122",
+     "quote_token_price_native_currency": "0.00000269753999389002",
+     "base_token_price_quote_token": "243.7724770895",
+     "quote_token_price_base_token": "0.004102185825",
+     "address": "0xe6987a07dfff9d822bbf538b6cd960fe6d390314416c4dcc625967d4440187c0",
+     "name": "USDe / QUADRA 77%",
+     "pool_created_at": "2026-12-16T01:51:25Z",
+     "token_price_usd": "0.00406565135259122",
+     "fdv_usd": "3843635.44765257",
+     "market_cap_usd": "3843635.44765257",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "43.74"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 5,
+       "sells": 0,
+       "buyers": 5,
+       "sellers": 0,
+       "unique_traders": 5
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.2907192393"
+     },
+     "reserve_in_usd": "1.3451"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x6d26c52c98f019edc0c32ad12266279cc16d73475156ccbc9ccd5d99935a7906",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.001019749607",
+     "base_token_price_native_currency": "0.000000676598928189316",
+     "quote_token_price_usd": "1507.17",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.0000006765989282",
+     "quote_token_price_base_token": "1477980.46721143",
+     "address": "0x6d26c52c98f019edc0c32ad12266279cc16d73475156ccbc9ccd5d99935a7906",
+     "name": "QUADRA / ETH 75%",
+     "pool_created_at": "2026-12-16T02:33:25Z",
+     "token_price_usd": "0.001019749607",
+     "fdv_usd": "964063.417463692",
+     "market_cap_usd": "964063.417463692",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "46.99"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 6,
+       "sells": 0,
+       "buyers": 6,
+       "sellers": 0,
+       "unique_traders": 6
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.09870657871"
+     },
+     "reserve_in_usd": "0.8968"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x0000000000000000000000000000000000000000",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xbd5a1fc1bbbd1bdd33b724787dbbf3c3d265be01770f7ccaefff61b7cb948395",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.002394486373",
+     "base_token_price_native_currency": "0.00000158943668957624",
+     "quote_token_price_usd": "0.999877665546532",
+     "quote_token_price_native_currency": "0.000663709037866931",
+     "base_token_price_quote_token": "0.002394779337",
+     "quote_token_price_base_token": "417.5750076865",
+     "address": "0xbd5a1fc1bbbd1bdd33b724787dbbf3c3d265be01770f7ccaefff61b7cb948395",
+     "name": "QUADRA / USDbC 32%",
+     "pool_created_at": "2026-12-16T01:50:45Z",
+     "token_price_usd": "0.002394486373",
+     "fdv_usd": "2263728.95853896",
+     "market_cap_usd": "2263728.95853896",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "23.23"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 2,
+       "sells": 0,
+       "buyers": 2,
+       "sellers": 0,
+       "unique_traders": 2
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0231330816"
+     },
+     "reserve_in_usd": "0.1495"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xe2ad19e19079431d4bce95052775df7357a45b56cdedd22cba0f2c8511b0998c",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00001847948426",
+     "base_token_price_native_currency": "0.0000000118214226151092",
+     "quote_token_price_usd": "0.001466067676",
+     "quote_token_price_native_currency": "0.000000937851150906509",
+     "base_token_price_quote_token": "0.01260479619",
+     "quote_token_price_base_token": "79.3348805336",
+     "address": "0xe2ad19e19079431d4bce95052775df7357a45b56cdedd22cba0f2c8511b0998c",
+     "name": "Q-001 / QUADRA",
+     "pool_created_at": "2026-12-17T19:14:51Z",
+     "token_price_usd": "0.001466067676",
+     "fdv_usd": "1386009.07934217",
+     "market_cap_usd": "1386009.07934217",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "17668.2957"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000baa828499fb5e01d2d",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xd92053aaef24ee8865fbbf286a84e0a7793508c8b3ed758cf55a8a57b13331de",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00001413415206",
+     "base_token_price_native_currency": "0.00000000913643225580431",
+     "quote_token_price_usd": "0.00217594676226224",
+     "quote_token_price_native_currency": "0.00000140654990094585",
+     "base_token_price_quote_token": "0.006495633215",
+     "quote_token_price_base_token": "153.9495791754",
+     "address": "0xd92053aaef24ee8865fbbf286a84e0a7793508c8b3ed758cf55a8a57b13331de",
+     "name": "PDOG / QUADRA",
+     "pool_created_at": "2026-12-20T11:10:28Z",
+     "token_price_usd": "0.00217594676226224",
+     "fdv_usd": "2057123.29521456",
+     "market_cap_usd": "2057123.29521456",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "13655.1721"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000c91525e569ba6bd387",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x5185e025386ce65e68facc6f77326df753fda76c96c789c78b6a061884e2b1f6",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00001330821392",
+     "base_token_price_native_currency": "0.00000000851780204508556",
+     "quote_token_price_usd": "0.002104876183",
+     "quote_token_price_native_currency": "0.00000134720697868566",
+     "base_token_price_quote_token": "0.006322563778",
+     "quote_token_price_base_token": "158.1636872464",
+     "address": "0x5185e025386ce65e68facc6f77326df753fda76c96c789c78b6a061884e2b1f6",
+     "name": "BCAT / QUADRA",
+     "pool_created_at": "2026-12-20T00:56:17Z",
+     "token_price_usd": "0.002104876183",
+     "fdv_usd": "1989933.71744532",
+     "market_cap_usd": "1989933.71744532",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "12730.6187"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb2000000000000000000009b502ae1947a599892",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x9a7aecdf912303fb57abdcec4dba8cba5cdfebbc4f87732625bfd69372986d8a",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.000008160607895",
+     "base_token_price_native_currency": "0.00000000548841056116511",
+     "quote_token_price_usd": "0.0006158110231",
+     "quote_token_price_native_currency": "0.000000414163229783449",
+     "base_token_price_quote_token": "0.01325180549",
+     "quote_token_price_base_token": "75.4614154987",
+     "address": "0x9a7aecdf912303fb57abdcec4dba8cba5cdfebbc4f87732625bfd69372986d8a",
+     "name": "01 / QUADRA",
+     "pool_created_at": "2026-12-17T18:20:16Z",
+     "token_price_usd": "0.0006158110231",
+     "fdv_usd": "582182.994105923",
+     "market_cap_usd": "582182.994105923",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "8465.4179"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000ccd38e343e956bfc3c",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xdc50f03d3fdca78be7428496dd6e31a7e7c3e6f30897e53435fbf69dae998eb3",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.000008004334638",
+     "base_token_price_native_currency": "0.00000000537452554372439",
+     "quote_token_price_usd": "0.0005993870511",
+     "quote_token_price_native_currency": "0.000000402459562536192",
+     "base_token_price_quote_token": "0.01335420013",
+     "quote_token_price_base_token": "74.8828076566",
+     "address": "0xdc50f03d3fdca78be7428496dd6e31a7e7c3e6f30897e53435fbf69dae998eb3",
+     "name": "QI / QUADRA",
+     "pool_created_at": "2026-12-17T19:14:02Z",
+     "token_price_usd": "0.0005993870511",
+     "fdv_usd": "566655.897585407",
+     "market_cap_usd": "566655.897585407",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "8317.0452"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000f0147f4c7ab2b48d5f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x7591f373d38eaa71284d71fb62b301126ce617f9e2bb1941fdc93eb2e4a95d20",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.000007455300072",
+     "base_token_price_native_currency": "0.00000000523303810896288",
+     "quote_token_price_usd": "0.0005853740743",
+     "quote_token_price_native_currency": "0.00000041088686024968",
+     "base_token_price_quote_token": "0.01273595876",
+     "quote_token_price_base_token": "78.5178421586",
+     "address": "0x7591f373d38eaa71284d71fb62b301126ce617f9e2bb1941fdc93eb2e4a95d20",
+     "name": "IQG / QUADRA",
+     "pool_created_at": "2026-12-18T04:30:47Z",
+     "token_price_usd": "0.0005853740743",
+     "fdv_usd": "553408.137341212",
+     "market_cap_usd": "553408.137341212",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "8076.0836"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000f2100137ec7d876382",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xeeda1c150ef61183bfac6b4c60655c9b2e67fa935a0562529e5c1c1518be8e64",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.000007384571752",
+     "base_token_price_native_currency": "0.00000000515567174376491",
+     "quote_token_price_usd": "0.0005536848721",
+     "quote_token_price_native_currency": "0.000000386565063757339",
+     "base_token_price_quote_token": "0.01333713837",
+     "quote_token_price_base_token": "74.9786027834",
+     "address": "0xeeda1c150ef61183bfac6b4c60655c9b2e67fa935a0562529e5c1c1518be8e64",
+     "name": "QUADRASTR / QUADRA",
+     "pool_created_at": "2026-12-17T19:28:15Z",
+     "token_price_usd": "0.0005536848721",
+     "fdv_usd": "523449.409865449",
+     "market_cap_usd": "523449.409865449",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "8065.938"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb2000000000000000000009523aa82a740993f35",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x1d1cee4734c60e3d1df72b9222bd74544d4fdfcb9079537c27424b3b01b90c4d",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.001468485904",
+     "base_token_price_native_currency": "0.00000102579417105811",
+     "quote_token_price_usd": "1431.56",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000001025794171",
+     "quote_token_price_base_token": "974854.437872753",
+     "address": "0x1d1cee4734c60e3d1df72b9222bd74544d4fdfcb9079537c27424b3b01b90c4d",
+     "name": "QUADRA / ETH 83.197%",
+     "pool_created_at": "2026-11-29T17:11:30Z",
+     "token_price_usd": "0.001468485904",
+     "fdv_usd": "1388461.62004852",
+     "market_cap_usd": "1388461.62004852",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "74.6333"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x0000000000000000000000000000000000000000",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0xddb82411e909c1db251f19b861974e0c49fab8ed78a914a686f07af95b50f8f4",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.001024301416",
+     "base_token_price_native_currency": "0.000000753977767277092",
+     "quote_token_price_usd": "1358.53",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.0000007539777673",
+     "quote_token_price_base_token": "1326299.05469413",
+     "address": "0xddb82411e909c1db251f19b861974e0c49fab8ed78a914a686f07af95b50f8f4",
+     "name": "QUADRA / ETH 81.1%",
+     "pool_created_at": "2026-12-16T14:02:18Z",
+     "token_price_usd": "0.001024301416",
+     "fdv_usd": "968572.242981475",
+     "market_cap_usd": "968598.932202737",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "5.8653"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x0000000000000000000000000000000000000000",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-base",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "base_0x11eaab3dd001b61c8d35079e1adc270de60f5f79",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00002139735063",
+     "base_token_price_native_currency": "0.00000249523872844123",
+     "quote_token_price_usd": "1697.79",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000002495238728",
+     "quote_token_price_base_token": "400763.257079092",
+     "address": "0x11eaab3dd001b61c8d35079e1adc270de60f5f79",
+     "name": "QUADRA / WETH 1%",
+     "pool_created_at": "2026-11-30T17:16:50Z",
+     "token_price_usd": "0.00002139735063",
+     "fdv_usd": "21397.35063",
+     "market_cap_usd": "20228.8903387895",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "0.01605900607"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "base_0xb200000000000000000000bdb78b7b145fb15d7f",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "base_0x4200000000000000000000000000000000000006",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v3-base",
+       "type": "dex"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "note": "pools: страницы 1 и 2 /tokens/<CA>/pools; основной пул — максимум reserve_in_usd"
+}

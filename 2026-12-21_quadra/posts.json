@@ -1,0 +1,1033 @@
+[
+ {
+  "message_id": 9701,
+  "date_utc": "2026-12-16T06:40:04Z",
+  "date_kyiv": "2026-12-16 08:40:04",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 3,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🆕 #QUADRA  (Base)\n0xB200000000000000000000bdb78b7B145fB15d7F\n📊 MCap $222K  |  Liq $73K  |  $0.0002314\n🧠 Moni @quadracomputer: 33 (Stealth) · смартов: 3\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🆕 <b>#QUADRA</b>  (Base)\n<code>0xB200000000000000000000bdb78b7B145fB15d7F</code>\n📊 MCap <b>$222K</b>  |  Liq $73K  |  $0.0002314\n🧠 Moni @quadracomputer: <b>33</b> (Stealth) · смартов: <b>3</b>\n🔗 <a href=\"https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F\">DexScreener</a>  ·  <a href=\"https://x.com/quadracomputer?s=11\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 3,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 19,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 70,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 112,
+    "length": 15
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 129,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 153,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 158,
+    "length": 11,
+    "url": "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 174,
+    "length": 7,
+    "url": "https://x.com/quadracomputer?s=11"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 186,
+    "length": 4,
+    "url": "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 195,
+    "length": 4,
+    "url": "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 204,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://x.com/quadracomputer?s=11",
+   "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+  ],
+  "link": "https://t.me/fckmehardplss/9701",
+  "parsed": {
+   "type": "entry",
+   "type_ru": "вход",
+   "first_line": "🆕 #QUADRA  (Base)",
+   "symbol_tag": "QUADRA",
+   "chain_label": "Base",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$222K",
+   "mcap_usd": 222000.0,
+   "entry_mcap_text": null,
+   "entry_mcap_usd": null,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$73K",
+   "liq_usd": 73000.0,
+   "price_text": "$0.0002314",
+   "price_usd": 0.0002314,
+   "moni_account": "@quadracomputer",
+   "moni_score": 33,
+   "moni_level": "Stealth",
+   "smarts": 3
+  },
+  "gt_check": {
+   "pool": "0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+   "timeframe": "5m",
+   "candle_ts": 1797403200,
+   "candle_utc": "2026-12-16 06:40:00",
+   "candle_match": "inside",
+   "open": 0.00023010230134206798,
+   "high": 0.00024477384394583097,
+   "low": 0.00022591986647338798,
+   "close": 0.00022591986647338798,
+   "volume_usd": 3313.325067397212,
+   "mcap_calc_close": 225919.87,
+   "mcap_calc_low": 225919.87,
+   "mcap_calc_high": 244773.84,
+   "mcap_post": 222000.0,
+   "mcap_dev_pct": 1.77,
+   "post_mcap_within_candle_range": false,
+   "price_post": 0.0002314,
+   "price_dev_pct": -2.37,
+   "implied_supply_from_post": 959377701,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 9720,
+  "date_utc": "2026-12-16T13:23:26Z",
+  "date_kyiv": "2026-12-16 15:23:26",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 4,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "📉 DUMP -53% from peak  #QUADRA (Base)\n0xB200000000000000000000bdb78b7B145fB15d7F\n📊 MCap $178K  (entry $222K, -19.8%)\n📈 Peak MCap $377K\n🧠 Moni @quadracomputer: 42 (Stealth) · смартов: 4\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "📉 <b>DUMP -53% from peak</b>  <b>#QUADRA</b> (Base)\n<code>0xB200000000000000000000bdb78b7B145fB15d7F</code>\n📊 MCap <b>$178K</b>  (entry $222K, -19.8%)\n📈 Peak MCap $377K\n🧠 Moni @quadracomputer: <b>42</b> (Stealth) · смартов: <b>4</b>\n🔗 <a href=\"https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F\">DexScreener</a>  ·  <a href=\"https://x.com/quadracomputer?s=11\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 19
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 24,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 24,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 39,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 90,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 146,
+    "length": 15
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 163,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 187,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 192,
+    "length": 11,
+    "url": "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 208,
+    "length": 7,
+    "url": "https://x.com/quadracomputer?s=11"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 220,
+    "length": 4,
+    "url": "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 229,
+    "length": 4,
+    "url": "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 238,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://x.com/quadracomputer?s=11",
+   "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+  ],
+  "link": "https://t.me/fckmehardplss/9720",
+  "parsed": {
+   "type": "dump",
+   "type_ru": "дамп",
+   "first_line": "📉 DUMP -53% from peak  #QUADRA (Base)",
+   "symbol_tag": "QUADRA",
+   "chain_label": "Base",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": -53.0,
+   "pct_from_entry": -19.8,
+   "mcap_text": "$178K",
+   "mcap_usd": 178000.0,
+   "entry_mcap_text": "$222K",
+   "entry_mcap_usd": 222000.0,
+   "peak_mcap_text": "$377K",
+   "peak_mcap_usd": 377000.0,
+   "liq_text": null,
+   "liq_usd": null,
+   "price_text": null,
+   "price_usd": null,
+   "moni_account": "@quadracomputer",
+   "moni_score": 42,
+   "moni_level": "Stealth",
+   "smarts": 4
+  },
+  "gt_check": {
+   "pool": "0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+   "timeframe": "5m",
+   "candle_ts": 1797427200,
+   "candle_utc": "2026-12-16 13:20:00",
+   "candle_match": "inside",
+   "open": 0.00021805942333891597,
+   "high": 0.00021805942333891597,
+   "low": 0.00018154355012851397,
+   "close": 0.000199140158382234,
+   "volume_usd": 5145.0139854877725,
+   "mcap_calc_close": 199140.16,
+   "mcap_calc_low": 181543.55,
+   "mcap_calc_high": 218059.42,
+   "mcap_post": 178000.0,
+   "mcap_dev_pct": 11.88,
+   "post_mcap_within_candle_range": false,
+   "price_post": null,
+   "price_dev_pct": null,
+   "implied_supply_from_post": null,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 9726,
+  "date_utc": "2026-12-16T14:17:02Z",
+  "date_kyiv": "2026-12-16 16:17:02",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 6,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x2  #QUADRA  (Base)\n0xB200000000000000000000bdb78b7B145fB15d7F\n📊 MCap $456K  (entry $222K, now x2.05)\n💧 Liq $107K  |  $0.0004747\n🧠 Moni @quadracomputer: 42 (Stealth) · смартов: 4\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x2</b>  <b>#QUADRA</b>  (Base)\n<code>0xB200000000000000000000bdb78b7B145fB15d7F</code>\n📊 MCap <b>$456K</b>  (entry $222K, now x2.05)\n💧 Liq $107K  |  $0.0004747\n🧠 Moni @quadracomputer: <b>42</b> (Stealth) · смартов: <b>4</b>\n🔗 <a href=\"https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F\">DexScreener</a>  ·  <a href=\"https://x.com/quadracomputer?s=11\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 7,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 23,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 74,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 142,
+    "length": 15
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 159,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 183,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 188,
+    "length": 11,
+    "url": "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 204,
+    "length": 7,
+    "url": "https://x.com/quadracomputer?s=11"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 216,
+    "length": 4,
+    "url": "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 225,
+    "length": 4,
+    "url": "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 234,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://x.com/quadracomputer?s=11",
+   "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+  ],
+  "link": "https://t.me/fckmehardplss/9726",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x2  #QUADRA  (Base)",
+   "symbol_tag": "QUADRA",
+   "chain_label": "Base",
+   "multiplier_level": "x2",
+   "multiplier_now": 2.05,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$456K",
+   "mcap_usd": 456000.0,
+   "entry_mcap_text": "$222K",
+   "entry_mcap_usd": 222000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$107K",
+   "liq_usd": 107000.0,
+   "price_text": "$0.0004747",
+   "price_usd": 0.0004747,
+   "moni_account": "@quadracomputer",
+   "moni_score": 42,
+   "moni_level": "Stealth",
+   "smarts": 4
+  },
+  "gt_check": {
+   "pool": "0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+   "timeframe": "5m",
+   "candle_ts": 1797430500,
+   "candle_utc": "2026-12-16 14:15:00",
+   "candle_match": "inside",
+   "open": 0.00042173132131496097,
+   "high": 0.00047791049402428796,
+   "low": 0.00040510900212536994,
+   "close": 0.00047791049402428796,
+   "volume_usd": 7135.801081169126,
+   "mcap_calc_close": 477910.49,
+   "mcap_calc_low": 405109.0,
+   "mcap_calc_high": 477910.49,
+   "mcap_post": 456000.0,
+   "mcap_dev_pct": 4.8,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.0004747,
+   "price_dev_pct": 0.68,
+   "implied_supply_from_post": 960606699,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 9749,
+  "date_utc": "2026-12-16T18:34:19Z",
+  "date_kyiv": "2026-12-16 20:34:19",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 3,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "📉 DUMP -52% from peak  #QUADRA (Base)\n0xB200000000000000000000bdb78b7B145fB15d7F\n📊 MCap $215K  (entry $222K, -3.4%)\n📈 Peak MCap $450K\n🧠 Moni @quadracomputer: 87 (Stealth) · смартов: 6\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "📉 <b>DUMP -52% from peak</b>  <b>#QUADRA</b> (Base)\n<code>0xB200000000000000000000bdb78b7B145fB15d7F</code>\n📊 MCap <b>$215K</b>  (entry $222K, -3.4%)\n📈 Peak MCap $450K\n🧠 Moni @quadracomputer: <b>87</b> (Stealth) · смартов: <b>6</b>\n🔗 <a href=\"https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F\">DexScreener</a>  ·  <a href=\"https://x.com/quadracomputer?s=11\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 19
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 24,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 24,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 39,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 90,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 145,
+    "length": 15
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 162,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 186,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 191,
+    "length": 11,
+    "url": "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 207,
+    "length": 7,
+    "url": "https://x.com/quadracomputer?s=11"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 219,
+    "length": 4,
+    "url": "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 228,
+    "length": 4,
+    "url": "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 237,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://x.com/quadracomputer?s=11",
+   "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+  ],
+  "link": "https://t.me/fckmehardplss/9749",
+  "parsed": {
+   "type": "dump",
+   "type_ru": "дамп",
+   "first_line": "📉 DUMP -52% from peak  #QUADRA (Base)",
+   "symbol_tag": "QUADRA",
+   "chain_label": "Base",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": -52.0,
+   "pct_from_entry": -3.4,
+   "mcap_text": "$215K",
+   "mcap_usd": 215000.0,
+   "entry_mcap_text": "$222K",
+   "entry_mcap_usd": 222000.0,
+   "peak_mcap_text": "$450K",
+   "peak_mcap_usd": 450000.0,
+   "liq_text": null,
+   "liq_usd": null,
+   "price_text": null,
+   "price_usd": null,
+   "moni_account": "@quadracomputer",
+   "moni_score": 87,
+   "moni_level": "Stealth",
+   "smarts": 6
+  },
+  "gt_check": {
+   "pool": "0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+   "timeframe": "5m",
+   "candle_ts": 1797445800,
+   "candle_utc": "2026-12-16 18:30:00",
+   "candle_match": "inside",
+   "open": 0.00025440816728411497,
+   "high": 0.00025785891800276996,
+   "low": 0.000221237307552244,
+   "close": 0.00022797248261657998,
+   "volume_usd": 3489.6594822136576,
+   "mcap_calc_close": 227972.48,
+   "mcap_calc_low": 221237.31,
+   "mcap_calc_high": 257858.92,
+   "mcap_post": 215000.0,
+   "mcap_dev_pct": 6.03,
+   "post_mcap_within_candle_range": false,
+   "price_post": null,
+   "price_dev_pct": null,
+   "implied_supply_from_post": null,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 9902,
+  "date_utc": "2026-12-18T17:01:20Z",
+  "date_kyiv": "2026-12-18 19:01:20",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 3,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x4  #QUADRA  (Base)\n0xB200000000000000000000bdb78b7B145fB15d7F\n📊 MCap $890K  (entry $220K, now x4.06)\n💧 Liq $163K  |  $0.0009385\n🧠 Moni @quadracomputer: 136 (Low) · смартов: 10\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x4</b>  <b>#QUADRA</b>  (Base)\n<code>0xB200000000000000000000bdb78b7B145fB15d7F</code>\n📊 MCap <b>$890K</b>  (entry $220K, now x4.06)\n💧 Liq $163K  |  $0.0009385\n🧠 Moni @quadracomputer: <b>136</b> (Low) · смартов: <b>10</b>\n🔗 <a href=\"https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F\">DexScreener</a>  ·  <a href=\"https://x.com/quadracomputer?s=11\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 7,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 23,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 74,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 142,
+    "length": 15
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 159,
+    "length": 3
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 180,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 186,
+    "length": 11,
+    "url": "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 202,
+    "length": 7,
+    "url": "https://x.com/quadracomputer?s=11"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 214,
+    "length": 4,
+    "url": "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 223,
+    "length": 4,
+    "url": "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 232,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://x.com/quadracomputer?s=11",
+   "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+  ],
+  "link": "https://t.me/fckmehardplss/9902",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x4  #QUADRA  (Base)",
+   "symbol_tag": "QUADRA",
+   "chain_label": "Base",
+   "multiplier_level": "x4",
+   "multiplier_now": 4.06,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$890K",
+   "mcap_usd": 890000.0,
+   "entry_mcap_text": "$220K",
+   "entry_mcap_usd": 220000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$163K",
+   "liq_usd": 163000.0,
+   "price_text": "$0.0009385",
+   "price_usd": 0.0009385,
+   "moni_account": "@quadracomputer",
+   "moni_score": 136,
+   "moni_level": "Low",
+   "smarts": 10
+  },
+  "gt_check": {
+   "pool": "0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+   "timeframe": "5m",
+   "candle_ts": 1797613200,
+   "candle_utc": "2026-12-18 17:00:00",
+   "candle_match": "inside",
+   "open": 0.000878650474740047,
+   "high": 0.000981609613549794,
+   "low": 0.000878650474740047,
+   "close": 0.0009135844518010539,
+   "volume_usd": 10123.471154761992,
+   "mcap_calc_close": 913584.45,
+   "mcap_calc_low": 878650.47,
+   "mcap_calc_high": 981609.61,
+   "mcap_post": 890000.0,
+   "mcap_dev_pct": 2.65,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.0009385,
+   "price_dev_pct": -2.65,
+   "implied_supply_from_post": 948321790,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 9943,
+  "date_utc": "2026-12-19T04:49:19Z",
+  "date_kyiv": "2026-12-19 06:49:19",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 5,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x8  #QUADRA  (Base)\n0xB200000000000000000000bdb78b7B145fB15d7F\n📊 MCap $1.82M  (entry $220K, now x8.27)\n💧 Liq $241K  |  $0.001914\n🧠 Moni @quadracomputer: 136 (Low) · смартов: 10\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x8</b>  <b>#QUADRA</b>  (Base)\n<code>0xB200000000000000000000bdb78b7B145fB15d7F</code>\n📊 MCap <b>$1.82M</b>  (entry $220K, now x8.27)\n💧 Liq $241K  |  $0.001914\n🧠 Moni @quadracomputer: <b>136</b> (Low) · смартов: <b>10</b>\n🔗 <a href=\"https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F\">DexScreener</a>  ·  <a href=\"https://x.com/quadracomputer?s=11\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 7,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 23,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 74,
+    "length": 6
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 142,
+    "length": 15
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 159,
+    "length": 3
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 180,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 186,
+    "length": 11,
+    "url": "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 202,
+    "length": 7,
+    "url": "https://x.com/quadracomputer?s=11"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 214,
+    "length": 4,
+    "url": "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 223,
+    "length": 4,
+    "url": "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 232,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://x.com/quadracomputer?s=11",
+   "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+  ],
+  "link": "https://t.me/fckmehardplss/9943",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x8  #QUADRA  (Base)",
+   "symbol_tag": "QUADRA",
+   "chain_label": "Base",
+   "multiplier_level": "x8",
+   "multiplier_now": 8.27,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$1.82M",
+   "mcap_usd": 1820000.0,
+   "entry_mcap_text": "$220K",
+   "entry_mcap_usd": 220000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$241K",
+   "liq_usd": 241000.0,
+   "price_text": "$0.001914",
+   "price_usd": 0.001914,
+   "moni_account": "@quadracomputer",
+   "moni_score": 136,
+   "moni_level": "Low",
+   "smarts": 10
+  },
+  "gt_check": {
+   "pool": "0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+   "timeframe": "5m",
+   "candle_ts": 1797655500,
+   "candle_utc": "2026-12-19 04:45:00",
+   "candle_match": "inside",
+   "open": 0.00183663546355711,
+   "high": 0.00196953706843259,
+   "low": 0.0018129644390391599,
+   "close": 0.00193691456132841,
+   "volume_usd": 8001.354770741491,
+   "mcap_calc_close": 1936914.56,
+   "mcap_calc_low": 1812964.44,
+   "mcap_calc_high": 1969537.07,
+   "mcap_post": 1820000.0,
+   "mcap_dev_pct": 6.42,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.001914,
+   "price_dev_pct": 1.2,
+   "implied_supply_from_post": 950888192,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10093,
+  "date_utc": "2026-12-21T05:15:43Z",
+  "date_kyiv": "2026-12-21 07:15:43",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 4,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x16  #QUADRA  (Base)\n0xB200000000000000000000bdb78b7B145fB15d7F\n📊 MCap $3.52M  (entry $219K, now x16.02)\n💧 Liq $334K  |  $0.003707\n🧠 Moni @quadracomputer: 136 (Low) · смартов: 10\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x16</b>  <b>#QUADRA</b>  (Base)\n<code>0xB200000000000000000000bdb78b7B145fB15d7F</code>\n📊 MCap <b>$3.52M</b>  (entry $219K, now x16.02)\n💧 Liq $334K  |  $0.003707\n🧠 Moni @quadracomputer: <b>136</b> (Low) · смартов: <b>10</b>\n🔗 <a href=\"https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F\">DexScreener</a>  ·  <a href=\"https://x.com/quadracomputer?s=11\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 3
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 8,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 8,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 24,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 75,
+    "length": 6
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 144,
+    "length": 15
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 161,
+    "length": 3
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 182,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 188,
+    "length": 11,
+    "url": "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 204,
+    "length": 7,
+    "url": "https://x.com/quadracomputer?s=11"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 216,
+    "length": 4,
+    "url": "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 225,
+    "length": 4,
+    "url": "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 234,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/base/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://x.com/quadracomputer?s=11",
+   "https://fomo.family/tokens/base/0xB200000000000000000000bdb78b7B145fB15d7F?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/base/token/0xB200000000000000000000bdb78b7B145fB15d7F",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0xB200000000000000000000bdb78b7B145fB15d7F"
+  ],
+  "link": "https://t.me/fckmehardplss/10093",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x16  #QUADRA  (Base)",
+   "symbol_tag": "QUADRA",
+   "chain_label": "Base",
+   "multiplier_level": "x16",
+   "multiplier_now": 16.02,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$3.52M",
+   "mcap_usd": 3520000.0,
+   "entry_mcap_text": "$219K",
+   "entry_mcap_usd": 219000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$334K",
+   "liq_usd": 334000.0,
+   "price_text": "$0.003707",
+   "price_usd": 0.003707,
+   "moni_account": "@quadracomputer",
+   "moni_score": 136,
+   "moni_level": "Low",
+   "smarts": 10
+  },
+  "gt_check": {
+   "pool": "0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393",
+   "timeframe": "5m",
+   "candle_ts": 1797830100,
+   "candle_utc": "2026-12-21 05:15:00",
+   "candle_match": "inside",
+   "open": 0.003743764888899049,
+   "high": 0.00409751692766909,
+   "low": 0.00373264891515463,
+   "close": 0.0037555990189692,
+   "volume_usd": 20551.82440883591,
+   "mcap_calc_close": 3755599.02,
+   "mcap_calc_low": 3732648.92,
+   "mcap_calc_high": 4097516.93,
+   "mcap_post": 3520000.0,
+   "mcap_dev_pct": 6.69,
+   "post_mcap_within_candle_range": false,
+   "price_post": 0.003707,
+   "price_dev_pct": 1.31,
+   "implied_supply_from_post": 949554896,
+   "over_15pct": false
+  }
+ }
+]
