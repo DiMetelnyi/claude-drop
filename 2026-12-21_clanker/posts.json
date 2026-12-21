@@ -1,0 +1,747 @@
+[
+ {
+  "message_id": 9778,
+  "date_utc": "2026-12-17T04:13:54Z",
+  "date_kyiv": "2026-12-17 06:13:54",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 2,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🆕 Clanker Terminal #CLANKER  (Solana)\njnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\n📊 MCap $64K  |  Liq $19K  |  $6.443e-05\n🧠 Moni @ClankerTerminal: 82 (Stealth) · смартов: 7\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🆕 <b>Clanker Terminal</b> #CLANKER  (Solana)\n<code>jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY</code>\n📊 MCap <b>$64K</b>  |  Liq $19K  |  $6.443e-05\n🧠 Moni @ClankerTerminal: <b>82</b> (Stealth) · смартов: <b>7</b>\n🔗 <a href=\"https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">DexScreener</a>  ·  <a href=\"https://x.com/ClankerTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 16
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 20,
+    "length": 8
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 39,
+    "length": 43
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 91,
+    "length": 4
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 132,
+    "length": 16
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 150,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 174,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 179,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 195,
+    "length": 7,
+    "url": "https://x.com/ClankerTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 207,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 216,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 225,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "https://x.com/ClankerTerminal",
+   "https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+  ],
+  "link": "https://t.me/fckmehardplss/9778",
+  "parsed": {
+   "type": "entry",
+   "type_ru": "вход",
+   "first_line": "🆕 Clanker Terminal #CLANKER  (Solana)",
+   "project_name": "Clanker Terminal",
+   "symbol_tag": "CLANKER",
+   "chain_label": "Solana",
+   "ca_in_post": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$64K",
+   "mcap_usd": 64000.0,
+   "entry_mcap_text": null,
+   "entry_mcap_usd": null,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$19K",
+   "liq_usd": 19000.0,
+   "price_text": "$6.443e-05",
+   "price_usd": 6.443e-05,
+   "moni_account": "@ClankerTerminal",
+   "moni_score": 82,
+   "moni_level": "Stealth",
+   "smarts": 7
+  },
+  "gt_check": {
+   "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+   "timeframe": "5m",
+   "candle_ts": 1797480600,
+   "candle_utc": "2026-12-17 04:10:00",
+   "candle_match": "inside",
+   "open": 6.59268842427938e-05,
+   "high": 6.885484541324653e-05,
+   "low": 6.469968034558011e-05,
+   "close": 6.469968034558011e-05,
+   "volume_usd": 288.4624338224063,
+   "mcap_calc_close": 64698.59,
+   "mcap_calc_low": 64698.59,
+   "mcap_calc_high": 68853.69,
+   "mcap_post": 64000.0,
+   "mcap_dev_pct": 1.09,
+   "post_mcap_within_candle_range": false,
+   "price_post": 6.443e-05,
+   "price_dev_pct": 0.42,
+   "implied_supply_from_post": 993326090,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 9797,
+  "date_utc": "2026-12-17T09:38:49Z",
+  "date_kyiv": "2026-12-17 11:38:49",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 2,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x2  Clanker Terminal #CLANKER  (Solana)\njnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\n📊 MCap $129K  (entry $64K, now x2.00)\n💧 Liq $27K  |  $0.000129\n🧠 Moni @ClankerTerminal: 82 (Stealth) · смартов: 7\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x2</b>  <b>Clanker Terminal</b> #CLANKER  (Solana)\n<code>jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY</code>\n📊 MCap <b>$129K</b>  (entry $64K, now x2.00)\n💧 Liq $27K  |  $0.000129\n🧠 Moni @ClankerTerminal: <b>82</b> (Stealth) · смартов: <b>7</b>\n🔗 <a href=\"https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">DexScreener</a>  ·  <a href=\"https://x.com/ClankerTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 16
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 24,
+    "length": 8
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 43,
+    "length": 43
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 95,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 160,
+    "length": 16
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 178,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 202,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 207,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 223,
+    "length": 7,
+    "url": "https://x.com/ClankerTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 235,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 244,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 253,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "https://x.com/ClankerTerminal",
+   "https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+  ],
+  "link": "https://t.me/fckmehardplss/9797",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x2  Clanker Terminal #CLANKER  (Solana)",
+   "project_name": "Clanker Terminal",
+   "symbol_tag": "CLANKER",
+   "chain_label": "Solana",
+   "ca_in_post": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "multiplier_level": "x2",
+   "multiplier_now": 2.0,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$129K",
+   "mcap_usd": 129000.0,
+   "entry_mcap_text": "$64K",
+   "entry_mcap_usd": 64000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$27K",
+   "liq_usd": 27000.0,
+   "price_text": "$0.000129",
+   "price_usd": 0.000129,
+   "moni_account": "@ClankerTerminal",
+   "moni_score": 82,
+   "moni_level": "Stealth",
+   "smarts": 7
+  },
+  "gt_check": {
+   "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+   "timeframe": "5m",
+   "candle_ts": 1797500100,
+   "candle_utc": "2026-12-17 09:35:00",
+   "candle_match": "inside",
+   "open": 0.00011983757747544779,
+   "high": 0.00013381936407941958,
+   "low": 0.00011367429136504474,
+   "close": 0.00012068124193237378,
+   "volume_usd": 1785.4402262157635,
+   "mcap_calc_close": 120679.22,
+   "mcap_calc_low": 113672.38,
+   "mcap_calc_high": 133817.12,
+   "mcap_post": 129000.0,
+   "mcap_dev_pct": -6.45,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.000129,
+   "price_dev_pct": -6.45,
+   "implied_supply_from_post": 1000000000,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 9811,
+  "date_utc": "2026-12-17T13:45:14Z",
+  "date_kyiv": "2026-12-17 15:45:14",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 3,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x4  Clanker Terminal #CLANKER  (Solana)\njnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\n📊 MCap $267K  (entry $64K, now x4.14)\n💧 Liq $34K  |  $0.0002666\n🧠 Moni @ClankerTerminal: 82 (Stealth) · смартов: 7\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x4</b>  <b>Clanker Terminal</b> #CLANKER  (Solana)\n<code>jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY</code>\n📊 MCap <b>$267K</b>  (entry $64K, now x4.14)\n💧 Liq $34K  |  $0.0002666\n🧠 Moni @ClankerTerminal: <b>82</b> (Stealth) · смартов: <b>7</b>\n🔗 <a href=\"https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">DexScreener</a>  ·  <a href=\"https://x.com/ClankerTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 16
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 24,
+    "length": 8
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 43,
+    "length": 43
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 95,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 161,
+    "length": 16
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 179,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 203,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 208,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 224,
+    "length": 7,
+    "url": "https://x.com/ClankerTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 236,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 245,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 254,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "https://x.com/ClankerTerminal",
+   "https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+  ],
+  "link": "https://t.me/fckmehardplss/9811",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x4  Clanker Terminal #CLANKER  (Solana)",
+   "project_name": "Clanker Terminal",
+   "symbol_tag": "CLANKER",
+   "chain_label": "Solana",
+   "ca_in_post": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "multiplier_level": "x4",
+   "multiplier_now": 4.14,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$267K",
+   "mcap_usd": 267000.0,
+   "entry_mcap_text": "$64K",
+   "entry_mcap_usd": 64000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$34K",
+   "liq_usd": 34000.0,
+   "price_text": "$0.0002666",
+   "price_usd": 0.0002666,
+   "moni_account": "@ClankerTerminal",
+   "moni_score": 82,
+   "moni_level": "Stealth",
+   "smarts": 7
+  },
+  "gt_check": {
+   "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+   "timeframe": "5m",
+   "candle_ts": 1797515100,
+   "candle_utc": "2026-12-17 13:45:00",
+   "candle_match": "inside",
+   "open": 0.0002703784784740865,
+   "high": 0.0002813925477191437,
+   "low": 0.00022469086039327393,
+   "close": 0.00023772130572676794,
+   "volume_usd": 9449.193417294231,
+   "mcap_calc_close": 237717.31,
+   "mcap_calc_low": 224687.09,
+   "mcap_calc_high": 281387.82,
+   "mcap_post": 267000.0,
+   "mcap_dev_pct": -10.97,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.0002666,
+   "price_dev_pct": -10.83,
+   "implied_supply_from_post": 1001500375,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 9888,
+  "date_utc": "2026-12-18T13:44:08Z",
+  "date_kyiv": "2026-12-18 15:44:08",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 2,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x8  Clanker Terminal #CLANKER  (Solana)\njnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\n📊 MCap $523K  (entry $64K, now x8.12)\n💧 Liq $51K  |  $0.0005234\n🧠 Moni @ClankerTerminal: 82 (Stealth) · смартов: 7\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x8</b>  <b>Clanker Terminal</b> #CLANKER  (Solana)\n<code>jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY</code>\n📊 MCap <b>$523K</b>  (entry $64K, now x8.12)\n💧 Liq $51K  |  $0.0005234\n🧠 Moni @ClankerTerminal: <b>82</b> (Stealth) · смартов: <b>7</b>\n🔗 <a href=\"https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">DexScreener</a>  ·  <a href=\"https://x.com/ClankerTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 16
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 24,
+    "length": 8
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 43,
+    "length": 43
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 95,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 161,
+    "length": 16
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 179,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 203,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 208,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 224,
+    "length": 7,
+    "url": "https://x.com/ClankerTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 236,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 245,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 254,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "https://x.com/ClankerTerminal",
+   "https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+  ],
+  "link": "https://t.me/fckmehardplss/9888",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x8  Clanker Terminal #CLANKER  (Solana)",
+   "project_name": "Clanker Terminal",
+   "symbol_tag": "CLANKER",
+   "chain_label": "Solana",
+   "ca_in_post": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "multiplier_level": "x8",
+   "multiplier_now": 8.12,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$523K",
+   "mcap_usd": 523000.0,
+   "entry_mcap_text": "$64K",
+   "entry_mcap_usd": 64000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$51K",
+   "liq_usd": 51000.0,
+   "price_text": "$0.0005234",
+   "price_usd": 0.0005234,
+   "moni_account": "@ClankerTerminal",
+   "moni_score": 82,
+   "moni_level": "Stealth",
+   "smarts": 7
+  },
+  "gt_check": {
+   "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+   "timeframe": "5m",
+   "candle_ts": 1797601200,
+   "candle_utc": "2026-12-18 13:40:00",
+   "candle_match": "inside",
+   "open": 0.00047895392379944797,
+   "high": 0.0005779824049435927,
+   "low": 0.0004771885833695138,
+   "close": 0.0005779824049435927,
+   "volume_usd": 3174.1361559387005,
+   "mcap_calc_close": 577972.7,
+   "mcap_calc_low": 477180.57,
+   "mcap_calc_high": 577972.7,
+   "mcap_post": 523000.0,
+   "mcap_dev_pct": 10.51,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.0005234,
+   "price_dev_pct": 10.43,
+   "implied_supply_from_post": 999235766,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10147,
+  "date_utc": "2026-12-21T19:32:55Z",
+  "date_kyiv": "2026-12-21 21:32:55",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 6,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x16  Clanker Terminal #CLANKER  (Solana)\njnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\n📊 MCap $1.06M  (entry $64K, now x16.41)\n💧 Liq $66K  |  $0.001057\n🧠 Moni @ClankerTerminal: 82 (Stealth) · смартов: 7\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x16</b>  <b>Clanker Terminal</b> #CLANKER  (Solana)\n<code>jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY</code>\n📊 MCap <b>$1.06M</b>  (entry $64K, now x16.41)\n💧 Liq $66K  |  $0.001057\n🧠 Moni @ClankerTerminal: <b>82</b> (Stealth) · смартов: <b>7</b>\n🔗 <a href=\"https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">DexScreener</a>  ·  <a href=\"https://x.com/ClankerTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 3
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 8,
+    "length": 16
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 25,
+    "length": 8
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 44,
+    "length": 43
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 96,
+    "length": 6
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 163,
+    "length": 16
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 181,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 205,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 210,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 226,
+    "length": 7,
+    "url": "https://x.com/ClankerTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 238,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 247,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 256,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "https://x.com/ClankerTerminal",
+   "https://fomo.family/tokens/solana/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY"
+  ],
+  "link": "https://t.me/fckmehardplss/10147",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x16  Clanker Terminal #CLANKER  (Solana)",
+   "project_name": "Clanker Terminal",
+   "symbol_tag": "CLANKER",
+   "chain_label": "Solana",
+   "ca_in_post": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "multiplier_level": "x16",
+   "multiplier_now": 16.41,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$1.06M",
+   "mcap_usd": 1060000.0,
+   "entry_mcap_text": "$64K",
+   "entry_mcap_usd": 64000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$66K",
+   "liq_usd": 66000.0,
+   "price_text": "$0.001057",
+   "price_usd": 0.001057,
+   "moni_account": "@ClankerTerminal",
+   "moni_score": 82,
+   "moni_level": "Stealth",
+   "smarts": 7
+  },
+  "gt_check": {
+   "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+   "timeframe": "5m",
+   "candle_ts": 1797881400,
+   "candle_utc": "2026-12-21 19:30:00",
+   "candle_match": "inside",
+   "open": 0.0009908123377951024,
+   "high": 0.0011793689524851735,
+   "low": 0.0009908123377951024,
+   "close": 0.0010377645924903693,
+   "volume_usd": 6769.917411426101,
+   "mcap_calc_close": 1037747.17,
+   "mcap_calc_low": 990795.7,
+   "mcap_calc_high": 1179349.15,
+   "mcap_post": 1060000.0,
+   "mcap_dev_pct": -2.1,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.001057,
+   "price_dev_pct": -1.82,
+   "implied_supply_from_post": 1002838221,
+   "over_15pct": false
+  }
+ }
+]

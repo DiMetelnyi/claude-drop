@@ -1,0 +1,1497 @@
+{
+ "main_pool": {
+  "address": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+  "name": "CLANKER / SOL",
+  "dex": "raydium",
+  "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+  "quote_token": "solana_So11111111111111111111111111111111111111112",
+  "pool_created_at": "2026-12-14T16:46:36Z",
+  "reserve_in_usd": 65227.6162,
+  "base_token_price_usd": "0.001018163572",
+  "quote_token_price_usd": "57.661666576225430680379697171087669643190027093",
+  "fdv_usd": "1018146.47581451",
+  "market_cap_usd": "1018146.47581451",
+  "volume_usd_h24": "327333.846724409",
+  "dexscreener_labels": [
+   "CPMM"
+  ]
+ },
+ "first_post_pool_from_tracker": {
+  "address": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+  "found_in_gt_pools": true,
+  "same_as_main": true,
+  "same_as_max_reserve": true,
+  "tracker_log": "2026-12-17 04:13:53 UTC «Перша ціна CLANKER (Solana): $6.443e-05  liq=$19342  пул=F1r3oqnaeT...»; pair_address в price_tracker_state.json тот же, смен пула в журнале нет"
+ },
+ "migration": {
+  "migrated_between_first_post_and_now": false,
+  "main_pool_created_before_first_post": true,
+  "bonding_curve_pools_in_gt": [],
+  "note": "Пула бондинг-кривой (pump.fun / LaunchLab / Meteora DBC и т.п.) с CLANKER как базовым токеном нет ни в GeckoTerminal, ни в DexScreener. Основной пул Raydium CPMM торгуется с 2026-12-14 16:46:36 UTC, до первого поста и до сих пор — второй набор свечей не нужен."
+ },
+ "pools": [
+  {
+   "address": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+   "name": "CLANKER / SOL",
+   "dex": "raydium",
+   "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "quote_token": "solana_So11111111111111111111111111111111111111112",
+   "pool_created_at": "2026-12-14T16:46:36Z",
+   "reserve_in_usd": 65227.6162,
+   "base_token_price_usd": "0.001018163572",
+   "quote_token_price_usd": "57.661666576225430680379697171087669643190027093",
+   "fdv_usd": "1018146.47581451",
+   "market_cap_usd": "1018146.47581451",
+   "volume_usd_h24": "327333.846724409"
+  },
+  {
+   "address": "4FbZnKvS46M7XLuERS4femTJhvw39DJtdnk2kKnG3tCM",
+   "name": "CLANKER / SOL",
+   "dex": "meteora",
+   "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "quote_token": "solana_So11111111111111111111111111111111111111112",
+   "pool_created_at": "2026-12-15T10:36:06Z",
+   "reserve_in_usd": 9124.421,
+   "base_token_price_usd": "0.001014736953",
+   "quote_token_price_usd": "57.524289476929020918856966000946454294708273632",
+   "fdv_usd": "1014719.91435154",
+   "market_cap_usd": "1014719.91435154",
+   "volume_usd_h24": "6090.6868596803"
+  },
+  {
+   "address": "68zuux1DV7Ym1gUmkaujdDASbsf4z8dFtYHxV6CXJeZ2",
+   "name": "VOID / CLANKER",
+   "dex": "meteora-dbc",
+   "base_token": "solana_E9qF6fPgXeUjckrJGFmmtySJmzyB27toPa3PQzeXWAvF",
+   "quote_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "pool_created_at": "2026-12-21T20:58:22Z",
+   "reserve_in_usd": 2136.248,
+   "base_token_price_usd": "0.000002099270725",
+   "quote_token_price_usd": "0.0009763741696272504708639266064869045742438873357723564132822336",
+   "fdv_usd": "976357.775135859",
+   "market_cap_usd": "976357.775135859",
+   "volume_usd_h24": "869.6862407878"
+  },
+  {
+   "address": "FwFjWi681Hh8Cu3RbCFAJZ6jnhRCNv1M49vLCXDfaUk9",
+   "name": "CLANKER / Circuit",
+   "dex": "meteora-damm-v2",
+   "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "quote_token": "solana_HygNWegGFjQqNMCsQmXbFgr3ViybkEN6fQtmvLXVXJmd",
+   "pool_created_at": "2026-12-21T20:14:50Z",
+   "reserve_in_usd": 145.4771,
+   "base_token_price_usd": "0.0008833564517",
+   "quote_token_price_usd": "0.000053564929327714756227851063139498083106681877009756771123102712",
+   "fdv_usd": "883341.61908747",
+   "market_cap_usd": "883341.61908747",
+   "volume_usd_h24": "13.528205661"
+  },
+  {
+   "address": "Con63Hs6jLvr1mbH1SbGXrfyST74nLDCjz1uyMqBYGtK",
+   "name": "CLANKER / SOL",
+   "dex": "orca",
+   "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "quote_token": "solana_So11111111111111111111111111111111111111112",
+   "pool_created_at": "2026-12-16T10:07:36Z",
+   "reserve_in_usd": 133.1216,
+   "base_token_price_usd": "0.0002186633832",
+   "quote_token_price_usd": "55.273961810458115913663289339",
+   "fdv_usd": "218660.422710013",
+   "market_cap_usd": "218660.422710013",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "CyPWbj4aNC82ojs3E9xpcaWN8AQXPSDX23CY3QaNGu2E",
+   "name": "CLANKER / USDC",
+   "dex": "meteora-dlmm-pro",
+   "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "quote_token": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool_created_at": "2026-12-15T11:13:44Z",
+   "reserve_in_usd": 62.259,
+   "base_token_price_usd": "0.0002615437779",
+   "quote_token_price_usd": "1.0019979164442366019878042376869650834064042893572200653673936",
+   "fdv_usd": "261540.629166752",
+   "market_cap_usd": "261540.629166781",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "5QnqLXyQxJ1N7xKeT5z7tkJFWnFK6LfkddDXWvZ9Lc1j",
+   "name": "CLANKER / SOL",
+   "dex": "meteora-dlmm-pro",
+   "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "quote_token": "solana_So11111111111111111111111111111111111111112",
+   "pool_created_at": "2026-12-15T10:40:24Z",
+   "reserve_in_usd": 31.3431,
+   "base_token_price_usd": "0.0001975016977",
+   "quote_token_price_usd": "55.147437381444937909536579097453081357277378912",
+   "fdv_usd": "197499.023718696",
+   "market_cap_usd": "197499.023718696",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "88FxR7URdw8c82ct7nAFAbHZvdWcjWPAS2nC7s6Z8kqv",
+   "name": "CLANKER / SOL",
+   "dex": "meteora-dlmm-pro",
+   "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "quote_token": "solana_So11111111111111111111111111111111111111112",
+   "pool_created_at": "2026-12-18T13:29:26Z",
+   "reserve_in_usd": 0.581,
+   "base_token_price_usd": "0.0005841666033",
+   "quote_token_price_usd": "57.617168010630633266546933016402922267050555768",
+   "fdv_usd": "584156.828003756",
+   "market_cap_usd": "584156.828003756",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "GLphs65RNBs43eVdjqkQedJvkHLTgFg6sZxu8gRxHTLb",
+   "name": "CLANKER / USDC",
+   "dex": "meteora-dlmm-pro",
+   "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "quote_token": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "pool_created_at": "2026-12-18T19:10:42Z",
+   "reserve_in_usd": 0.2907,
+   "base_token_price_usd": "0.000570528019",
+   "quote_token_price_usd": "1.0018677503824279639419162137095227786777467516940222471675175",
+   "fdv_usd": "570518.471928378",
+   "market_cap_usd": "570518.471928378",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "EtAQtJ1wbhy5ZNiWtjhVe7vxCpTLk6PZBjgVoSajPMnV",
+   "name": "CLANKER / SOL",
+   "dex": "meteora-damm-v2",
+   "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "quote_token": "solana_So11111111111111111111111111111111111111112",
+   "pool_created_at": "2026-12-15T00:42:21Z",
+   "reserve_in_usd": 3.207336751e-06,
+   "base_token_price_usd": "0.0003852997592",
+   "quote_token_price_usd": "56.391500221855882642300148481357091135684332714",
+   "fdv_usd": "385295.123197877",
+   "market_cap_usd": "385295.123197877",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "JBgDoyLH5sToAmsT2SmxWNCc8dAab1Uy37D4Q241Q3Mn",
+   "name": "CLANKER / SOL",
+   "dex": "meteora-damm-v2",
+   "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "quote_token": "solana_So11111111111111111111111111111111111111112",
+   "pool_created_at": "2026-12-14T16:50:40Z",
+   "reserve_in_usd": 2.996589975e-07,
+   "base_token_price_usd": "0.0004026368857",
+   "quote_token_price_usd": "55.669757878611980900449396096843058479913906965",
+   "fdv_usd": "402632.041094177",
+   "market_cap_usd": "402632.645049506",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "Du6ZGaS1aypNn3LZPd15oAA86BGjtKKfw5GygX5t6ap",
+   "name": "CLANKER / VLT",
+   "dex": "meteora-damm-v2",
+   "base_token": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "quote_token": "solana_GAV5a9WJVLm9geL9ti8YQGzoxgmN9AGLbkEgANAHaeCy",
+   "pool_created_at": "2026-12-21T15:20:51Z",
+   "reserve_in_usd": 4.66406336655634e-09,
+   "base_token_price_usd": "0.0007809446775",
+   "quote_token_price_usd": "0.000469118308331710344023889832291655299691317573857460293209451085",
+   "fdv_usd": "780931.564503783",
+   "market_cap_usd": "780931.566193688",
+   "volume_usd_h24": "1.6231339409"
+  }
+ ],
+ "fetched_at_utc": "2026-12-21T21:54:17Z",
+ "response": {
+  "data": [
+   {
+    "id": "solana_F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.001018163572",
+     "base_token_price_native_currency": "0.0000167700269668168",
+     "quote_token_price_usd": "57.661666576225430680379697171087669643190027093",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.00001677002697",
+     "quote_token_price_base_token": "59630.1963007406",
+     "address": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+     "name": "CLANKER / SOL",
+     "pool_created_at": "2026-12-14T16:46:36Z",
+     "token_price_usd": "0.001018163572",
+     "fdv_usd": "1018146.47581451",
+     "market_cap_usd": "1018146.47581451",
+     "price_change_percentage": {
+      "m5": "-0.17",
+      "m15": "1.855",
+      "m30": "0.812",
+      "h1": "-0.9",
+      "h6": "18.87",
+      "h24": "90.86"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 3,
+       "sells": 6,
+       "buyers": 2,
+       "sellers": 6,
+       "unique_traders": 8
+      },
+      "m15": {
+       "buys": 14,
+       "sells": 19,
+       "buyers": 10,
+       "sellers": 16,
+       "unique_traders": 24
+      },
+      "m30": {
+       "buys": 51,
+       "sells": 59,
+       "buyers": 37,
+       "sellers": 46,
+       "unique_traders": 73
+      },
+      "h1": {
+       "buys": 189,
+       "sells": 155,
+       "buyers": 112,
+       "sellers": 104,
+       "unique_traders": 167
+      },
+      "h6": {
+       "buys": 971,
+       "sells": 841,
+       "buyers": 435,
+       "sellers": 423,
+       "unique_traders": 641
+      },
+      "h24": {
+       "buys": 2283,
+       "sells": 1938,
+       "buyers": 811,
+       "sellers": 823,
+       "unique_traders": 1202
+      }
+     },
+     "volume_usd": {
+      "m5": "423.5451190374",
+      "m15": "1516.494250448",
+      "m30": "6275.0990320885",
+      "h1": "16612.990331729",
+      "h6": "126698.137261681",
+      "h24": "327333.846724409"
+     },
+     "reserve_in_usd": "65227.6162"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "raydium",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_4FbZnKvS46M7XLuERS4femTJhvw39DJtdnk2kKnG3tCM",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.001014736953",
+     "base_token_price_native_currency": "0.0000165841989289875",
+     "quote_token_price_usd": "57.524289476929020918856966000946454294708273632",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.00001658419893",
+     "quote_token_price_base_token": "60298.360160894",
+     "address": "4FbZnKvS46M7XLuERS4femTJhvw39DJtdnk2kKnG3tCM",
+     "name": "CLANKER / SOL",
+     "pool_created_at": "2026-12-15T10:36:06Z",
+     "token_price_usd": "0.001014736953",
+     "fdv_usd": "1014719.91435154",
+     "market_cap_usd": "1014719.91435154",
+     "price_change_percentage": {
+      "m5": "0.56",
+      "m15": "10.684",
+      "m30": "-2.127",
+      "h1": "-13.16",
+      "h6": "1.71",
+      "h24": "87.95"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 2,
+       "sells": 0,
+       "buyers": 2,
+       "sellers": 0,
+       "unique_traders": 2
+      },
+      "m15": {
+       "buys": 6,
+       "sells": 1,
+       "buyers": 6,
+       "sellers": 1,
+       "unique_traders": 7
+      },
+      "m30": {
+       "buys": 10,
+       "sells": 1,
+       "buyers": 9,
+       "sellers": 1,
+       "unique_traders": 10
+      },
+      "h1": {
+       "buys": 14,
+       "sells": 13,
+       "buyers": 13,
+       "sellers": 13,
+       "unique_traders": 25
+      },
+      "h6": {
+       "buys": 74,
+       "sells": 64,
+       "buyers": 65,
+       "sellers": 55,
+       "unique_traders": 113
+      },
+      "h24": {
+       "buys": 193,
+       "sells": 127,
+       "buyers": 146,
+       "sellers": 101,
+       "unique_traders": 228
+      }
+     },
+     "volume_usd": {
+      "m5": "132.010966385",
+      "m15": "977.5680091464",
+      "m30": "1340.1662558827",
+      "h1": "2112.8874187487",
+      "h6": "4362.8321348128",
+      "h24": "6090.6868596803"
+     },
+     "reserve_in_usd": "9124.421"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_68zuux1DV7Ym1gUmkaujdDASbsf4z8dFtYHxV6CXJeZ2",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.000002099270725",
+     "base_token_price_native_currency": "0.0000000367729161259929",
+     "quote_token_price_usd": "0.0009763741696272504708639266064869045742438873357723564132822336",
+     "quote_token_price_native_currency": "0.0000171710534144525",
+     "base_token_price_quote_token": "0.002141564366",
+     "quote_token_price_base_token": "466.9483746032",
+     "address": "68zuux1DV7Ym1gUmkaujdDASbsf4z8dFtYHxV6CXJeZ2",
+     "name": "VOID / CLANKER",
+     "pool_created_at": "2026-12-21T20:58:22Z",
+     "token_price_usd": "0.0009763741696272504708639266064869045742438873357723564132822336",
+     "fdv_usd": "976357.775135859",
+     "market_cap_usd": "976357.775135859",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0.69",
+      "h6": "0.69",
+      "h24": "0.69"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 14,
+       "sells": 7,
+       "buyers": 10,
+       "sellers": 7,
+       "unique_traders": 10
+      },
+      "h6": {
+       "buys": 14,
+       "sells": 7,
+       "buyers": 10,
+       "sellers": 7,
+       "unique_traders": 10
+      },
+      "h24": {
+       "buys": 14,
+       "sells": 7,
+       "buyers": 10,
+       "sellers": 7,
+       "unique_traders": 10
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "869.6862407878",
+      "h6": "869.6862407878",
+      "h24": "869.6862407878"
+     },
+     "reserve_in_usd": "2136.248"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_E9qF6fPgXeUjckrJGFmmtySJmzyB27toPa3PQzeXWAvF",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora-dbc",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_FwFjWi681Hh8Cu3RbCFAJZ6jnhRCNv1M49vLCXDfaUk9",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0008833564517",
+     "base_token_price_native_currency": "0.0000153906392755543",
+     "quote_token_price_usd": "0.000053564929327714756227851063139498083106681877009756771123102712",
+     "quote_token_price_native_currency": "0.000000933256901604338",
+     "base_token_price_quote_token": "16.4913211454",
+     "quote_token_price_base_token": "0.06063795564",
+     "address": "FwFjWi681Hh8Cu3RbCFAJZ6jnhRCNv1M49vLCXDfaUk9",
+     "name": "CLANKER / Circuit",
+     "pool_created_at": "2026-12-21T20:14:50Z",
+     "token_price_usd": "0.0008833564517",
+     "fdv_usd": "883341.61908747",
+     "market_cap_usd": "883341.61908747",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "-13.485",
+      "h1": "-13.54",
+      "h6": "-15.16",
+      "h24": "-15.16"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 1,
+       "sells": 3,
+       "buyers": 1,
+       "sellers": 3,
+       "unique_traders": 4
+      },
+      "h1": {
+       "buys": 1,
+       "sells": 12,
+       "buyers": 1,
+       "sellers": 8,
+       "unique_traders": 9
+      },
+      "h6": {
+       "buys": 10,
+       "sells": 16,
+       "buyers": 9,
+       "sellers": 12,
+       "unique_traders": 18
+      },
+      "h24": {
+       "buys": 10,
+       "sells": 16,
+       "buyers": 9,
+       "sellers": 12,
+       "unique_traders": 18
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "2.2526515525",
+      "h1": "6.0572944879",
+      "h6": "13.528205661",
+      "h24": "13.528205661"
+     },
+     "reserve_in_usd": "145.4771"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_HygNWegGFjQqNMCsQmXbFgr3ViybkEN6fQtmvLXVXJmd",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora-damm-v2",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_Con63Hs6jLvr1mbH1SbGXrfyST74nLDCjz1uyMqBYGtK",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0002186633832",
+     "base_token_price_native_currency": "0.00000371383747801374",
+     "quote_token_price_usd": "55.273961810458115913663289339",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000003713837478",
+     "quote_token_price_base_token": "269263.263651167",
+     "address": "Con63Hs6jLvr1mbH1SbGXrfyST74nLDCjz1uyMqBYGtK",
+     "name": "CLANKER / SOL",
+     "pool_created_at": "2026-12-16T10:07:36Z",
+     "token_price_usd": "0.0002186633832",
+     "fdv_usd": "218660.422710013",
+     "market_cap_usd": "218660.422710013",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "133.1216"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "orca",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_CyPWbj4aNC82ojs3E9xpcaWN8AQXPSDX23CY3QaNGu2E",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0002615437779",
+     "base_token_price_native_currency": "0.00000465788619773245",
+     "quote_token_price_usd": "1.0019979164442366019878042376869650834064042893572200653673936",
+     "quote_token_price_native_currency": "0.0178072636893456",
+     "base_token_price_quote_token": "0.0002615722594",
+     "quote_token_price_base_token": "3823.0353712838",
+     "address": "CyPWbj4aNC82ojs3E9xpcaWN8AQXPSDX23CY3QaNGu2E",
+     "name": "CLANKER / USDC",
+     "pool_created_at": "2026-12-15T11:13:44Z",
+     "token_price_usd": "0.0002615437779",
+     "fdv_usd": "261540.629166752",
+     "market_cap_usd": "261540.629166781",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "62.259"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora-dlmm-pro",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_5QnqLXyQxJ1N7xKeT5z7tkJFWnFK6LfkddDXWvZ9Lc1j",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0001975016977",
+     "base_token_price_native_currency": "0.00000118532225561822",
+     "quote_token_price_usd": "55.147437381444937909536579097453081357277378912",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000001185322256",
+     "quote_token_price_base_token": "843652.428915575",
+     "address": "5QnqLXyQxJ1N7xKeT5z7tkJFWnFK6LfkddDXWvZ9Lc1j",
+     "name": "CLANKER / SOL",
+     "pool_created_at": "2026-12-15T10:40:24Z",
+     "token_price_usd": "0.0001975016977",
+     "fdv_usd": "197499.023718696",
+     "market_cap_usd": "197499.023718696",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "31.3431"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora-dlmm-pro",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_88FxR7URdw8c82ct7nAFAbHZvdWcjWPAS2nC7s6Z8kqv",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0005841666033",
+     "base_token_price_native_currency": "0.00000920542112851086",
+     "quote_token_price_usd": "57.617168010630633266546933016402922267050555768",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000009205421129",
+     "quote_token_price_base_token": "108631.640643014",
+     "address": "88FxR7URdw8c82ct7nAFAbHZvdWcjWPAS2nC7s6Z8kqv",
+     "name": "CLANKER / SOL",
+     "pool_created_at": "2026-12-18T13:29:26Z",
+     "token_price_usd": "0.0005841666033",
+     "fdv_usd": "584156.828003756",
+     "market_cap_usd": "584156.828003756",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "0.581"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora-dlmm-pro",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_GLphs65RNBs43eVdjqkQedJvkHLTgFg6sZxu8gRxHTLb",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.000570528019",
+     "base_token_price_native_currency": "0.0000103358102435232",
+     "quote_token_price_usd": "1.0018677503824279639419162137095227786777467516940222471675175",
+     "quote_token_price_native_currency": "0.0173757279209462",
+     "base_token_price_quote_token": "0.0005948418559",
+     "quote_token_price_base_token": "1681.1190909619",
+     "address": "GLphs65RNBs43eVdjqkQedJvkHLTgFg6sZxu8gRxHTLb",
+     "name": "CLANKER / USDC",
+     "pool_created_at": "2026-12-18T19:10:42Z",
+     "token_price_usd": "0.000570528019",
+     "fdv_usd": "570518.471928378",
+     "market_cap_usd": "570518.471928378",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "0.2907"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora-dlmm-pro",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_EtAQtJ1wbhy5ZNiWtjhVe7vxCpTLk6PZBjgVoSajPMnV",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0003852997592",
+     "base_token_price_native_currency": "0.00000683258572099358",
+     "quote_token_price_usd": "56.391500221855882642300148481357091135684332714",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000006832585721",
+     "quote_token_price_base_token": "146357.475900731",
+     "address": "EtAQtJ1wbhy5ZNiWtjhVe7vxCpTLk6PZBjgVoSajPMnV",
+     "name": "CLANKER / SOL",
+     "pool_created_at": "2026-12-15T00:42:21Z",
+     "token_price_usd": "0.0003852997592",
+     "fdv_usd": "385295.123197877",
+     "market_cap_usd": "385295.123197877",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "0.000003207336751"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora-damm-v2",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_JBgDoyLH5sToAmsT2SmxWNCc8dAab1Uy37D4Q241Q3Mn",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0004026368857",
+     "base_token_price_native_currency": "0.00000723259631552496",
+     "quote_token_price_usd": "55.669757878611980900449396096843058479913906965",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000007232596316",
+     "quote_token_price_base_token": "138262.935794367",
+     "address": "JBgDoyLH5sToAmsT2SmxWNCc8dAab1Uy37D4Q241Q3Mn",
+     "name": "CLANKER / SOL",
+     "pool_created_at": "2026-12-14T16:50:40Z",
+     "token_price_usd": "0.0004026368857",
+     "fdv_usd": "402632.041094177",
+     "market_cap_usd": "402632.645049506",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "0.0000002996589975"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora-damm-v2",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_Du6ZGaS1aypNn3LZPd15oAA86BGjtKKfw5GygX5t6ap",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0007809446775",
+     "base_token_price_native_currency": "0.000013460060865396",
+     "quote_token_price_usd": "0.000469118308331710344023889832291655299691317573857460293209451085",
+     "quote_token_price_native_currency": "0.00000812096046121047",
+     "base_token_price_quote_token": "1.6574469153",
+     "quote_token_price_base_token": "0.6033375735",
+     "address": "Du6ZGaS1aypNn3LZPd15oAA86BGjtKKfw5GygX5t6ap",
+     "name": "CLANKER / VLT",
+     "pool_created_at": "2026-12-21T15:20:51Z",
+     "token_price_usd": "0.0007809446775",
+     "fdv_usd": "780931.564503783",
+     "market_cap_usd": "780931.566193688",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "-7.04",
+      "h24": "-16.09"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 9,
+       "sells": 8,
+       "buyers": 4,
+       "sellers": 8,
+       "unique_traders": 9
+      },
+      "h24": {
+       "buys": 10,
+       "sells": 8,
+       "buyers": 5,
+       "sellers": 8,
+       "unique_traders": 10
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "1.5224665803",
+      "h24": "1.6231339409"
+     },
+     "reserve_in_usd": "0.00000000466406336655634"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_GAV5a9WJVLm9geL9ti8YQGzoxgmN9AGLbkEgANAHaeCy",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "meteora-damm-v2",
+       "type": "dex"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "dexscreener_pairs": {
+  "fetched_at_utc": "2026-12-21T21:55:23Z",
+  "pairs": [
+   {
+    "pairAddress": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+    "dexId": "raydium",
+    "labels": [
+     "CPMM"
+    ],
+    "pair": "CLANKER/SOL",
+    "base_is_token": true,
+    "liquidity_usd": 66215.33,
+    "pairCreatedAt_utc": "2026-12-14 16:46:36",
+    "priceUsd": "0.0009949",
+    "marketCap": 994977,
+    "fdv": 994977
+   },
+   {
+    "pairAddress": "FwFjWi681Hh8Cu3RbCFAJZ6jnhRCNv1M49vLCXDfaUk9",
+    "dexId": "meteora",
+    "labels": [
+     "DYN2"
+    ],
+    "pair": "CLANKER/Circuit",
+    "base_is_token": true,
+    "liquidity_usd": 163.78,
+    "pairCreatedAt_utc": "2026-12-21 20:14:50",
+    "priceUsd": "0.001015",
+    "marketCap": 1015019,
+    "fdv": 1015019
+   },
+   {
+    "pairAddress": "4FbZnKvS46M7XLuERS4femTJhvw39DJtdnk2kKnG3tCM",
+    "dexId": "meteora",
+    "labels": [
+     "DLMM"
+    ],
+    "pair": "CLANKER/SOL",
+    "base_is_token": true,
+    "liquidity_usd": 9147.86,
+    "pairCreatedAt_utc": "2026-12-15 10:36:06",
+    "priceUsd": "0.001013",
+    "marketCap": 1013250,
+    "fdv": 1013250
+   },
+   {
+    "pairAddress": "Du6ZGaS1aypNn3LZPd15oAA86BGjtKKfw5GygX5t6ap",
+    "dexId": "meteora",
+    "labels": [
+     "DYN2"
+    ],
+    "pair": "CLANKER/VLT",
+    "base_is_token": true,
+    "liquidity_usd": 0,
+    "pairCreatedAt_utc": "2026-12-21 15:08:37",
+    "priceUsd": "0.0007665",
+    "marketCap": 766506,
+    "fdv": 766506
+   },
+   {
+    "pairAddress": "3T3HT8GkVjhGodHad3jL9BopgodxoBVhnwUxqmwVKUGa",
+    "dexId": "meteora",
+    "labels": [
+     "DYN2"
+    ],
+    "pair": "CLANKER/SOL",
+    "base_is_token": true,
+    "liquidity_usd": 0,
+    "pairCreatedAt_utc": "2026-12-17 16:21:20",
+    "priceUsd": "0.001084",
+    "marketCap": 1084004,
+    "fdv": 1084004
+   },
+   {
+    "pairAddress": "68zuux1DV7Ym1gUmkaujdDASbsf4z8dFtYHxV6CXJeZ2",
+    "dexId": "meteoradbc",
+    "labels": null,
+    "pair": "VOID/CLANKER",
+    "base_is_token": false,
+    "liquidity_usd": null,
+    "pairCreatedAt_utc": "2026-12-21 20:58:22",
+    "priceUsd": null,
+    "marketCap": null,
+    "fdv": null
+   },
+   {
+    "pairAddress": "3oFxupo7UpkMyR4tQFehzCjTBfL1sxoc3kRBknarscnu",
+    "dexId": "meteora",
+    "labels": [
+     "DYN2"
+    ],
+    "pair": "RUN/CLANKER",
+    "base_is_token": false,
+    "liquidity_usd": null,
+    "pairCreatedAt_utc": "2026-12-14 20:26:11",
+    "priceUsd": null,
+    "marketCap": null,
+    "fdv": null
+   }
+  ]
+ },
+ "note": "pools: страница 1 /tokens/<CA>/pools (12 пулов, второй страницы нет); основной пул — пул трекера сигналов (он же с максимумом reserve_in_usd); dexscreener_pairs — сверка по api.dexscreener.com/latest/dex/tokens/<CA>"
+}
