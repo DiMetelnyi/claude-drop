@@ -1,0 +1,747 @@
+[
+ {
+  "message_id": 10329,
+  "date_utc": "2026-12-23T16:05:31Z",
+  "date_kyiv": "2026-12-23 18:05:31",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 4,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🆕 ELO PROS #PROS  (Solana)\n2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\n📊 MCap $10K  |  Liq $5K  |  $9.897e-06\n🧠 Moni @ELOonSOL: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🆕 <b>ELO PROS</b> #PROS  (Solana)\n<code>2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump</code>\n📊 MCap <b>$10K</b>  |  Liq $5K  |  $9.897e-06\n🧠 Moni @ELOonSOL: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">DexScreener</a>  ·  <a href=\"https://x.com/ELOonSOL\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 8
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 12,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 28,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 81,
+    "length": 4
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 121,
+    "length": 9
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 132,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 155,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 160,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 176,
+    "length": 7,
+    "url": "https://x.com/ELOonSOL"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 188,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 197,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 206,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "https://x.com/ELOonSOL",
+   "https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+  ],
+  "link": "https://t.me/fckmehardplss/10329",
+  "parsed": {
+   "type": "entry",
+   "type_ru": "вход",
+   "first_line": "🆕 ELO PROS #PROS  (Solana)",
+   "project_name": "ELO PROS",
+   "symbol_tag": "PROS",
+   "chain_label": "Solana",
+   "ca_in_post": "2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$10K",
+   "mcap_usd": 10000.0,
+   "entry_mcap_text": null,
+   "entry_mcap_usd": null,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$5K",
+   "liq_usd": 5000.0,
+   "price_text": "$9.897e-06",
+   "price_usd": 9.897e-06,
+   "moni_account": "@ELOonSOL",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "3DVhx8tKjuxdJS9xvhwkgVdAXite7wtBhn7Pt46Xfee4",
+   "timeframe": "1m",
+   "candle_ts": 1798041900,
+   "candle_utc": "2026-12-23 16:05:00",
+   "candle_match": "inside",
+   "open": 1.1098275114770832e-05,
+   "high": 1.1098275114770832e-05,
+   "low": 9.65422760671178e-06,
+   "close": 9.797862407878701e-06,
+   "volume_usd": 290.9187294917809,
+   "mcap_calc_close": 9407.95,
+   "mcap_calc_low": 9270.03,
+   "mcap_calc_high": 10656.61,
+   "mcap_post": 10000.0,
+   "mcap_dev_pct": -5.92,
+   "post_mcap_within_candle_range": true,
+   "price_post": 9.897e-06,
+   "price_dev_pct": -1.0,
+   "implied_supply_from_post": 1010407194,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10330,
+  "date_utc": "2026-12-23T16:09:37Z",
+  "date_kyiv": "2026-12-23 18:09:37",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 4,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x2  ELO PROS #PROS  (Solana)\n2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\n📊 MCap $35K  (entry $10K, now x3.66)\n💧 Liq $11K  |  $3.621e-05\n🧠 Moni @ELOonSOL: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x2</b>  <b>ELO PROS</b> #PROS  (Solana)\n<code>2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump</code>\n📊 MCap <b>$35K</b>  (entry $10K, now x3.66)\n💧 Liq $11K  |  $3.621e-05\n🧠 Moni @ELOonSOL: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">DexScreener</a>  ·  <a href=\"https://x.com/ELOonSOL\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 8
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 16,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 32,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 85,
+    "length": 4
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 150,
+    "length": 9
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 161,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 184,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 189,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 205,
+    "length": 7,
+    "url": "https://x.com/ELOonSOL"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 217,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 226,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 235,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "https://x.com/ELOonSOL",
+   "https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+  ],
+  "link": "https://t.me/fckmehardplss/10330",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x2  ELO PROS #PROS  (Solana)",
+   "project_name": "ELO PROS",
+   "symbol_tag": "PROS",
+   "chain_label": "Solana",
+   "ca_in_post": "2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "multiplier_level": "x2",
+   "multiplier_now": 3.66,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$35K",
+   "mcap_usd": 35000.0,
+   "entry_mcap_text": "$10K",
+   "entry_mcap_usd": 10000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$11K",
+   "liq_usd": 11000.0,
+   "price_text": "$3.621e-05",
+   "price_usd": 3.621e-05,
+   "moni_account": "@ELOonSOL",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "3DVhx8tKjuxdJS9xvhwkgVdAXite7wtBhn7Pt46Xfee4",
+   "timeframe": "1m",
+   "candle_ts": 1798042140,
+   "candle_utc": "2026-12-23 16:09:00",
+   "candle_match": "inside",
+   "open": 2.1601285683795317e-05,
+   "high": 4.348331078323253e-05,
+   "low": 2.1601285683795317e-05,
+   "close": 3.490000724429734e-05,
+   "volume_usd": 6911.583648103008,
+   "mcap_calc_close": 33511.13,
+   "mcap_calc_low": 20741.65,
+   "mcap_calc_high": 41752.86,
+   "mcap_post": 35000.0,
+   "mcap_dev_pct": -4.25,
+   "post_mcap_within_candle_range": true,
+   "price_post": 3.621e-05,
+   "price_dev_pct": -3.62,
+   "implied_supply_from_post": 966583817,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10333,
+  "date_utc": "2026-12-23T16:46:47Z",
+  "date_kyiv": "2026-12-23 18:46:47",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 5,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x4  ELO PROS #PROS  (Solana)\n2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\n📊 MCap $44K  (entry $10K, now x4.64)\n💧 Liq $13K  |  $4.592e-05\n🧠 Moni @ELOonSOL: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x4</b>  <b>ELO PROS</b> #PROS  (Solana)\n<code>2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump</code>\n📊 MCap <b>$44K</b>  (entry $10K, now x4.64)\n💧 Liq $13K  |  $4.592e-05\n🧠 Moni @ELOonSOL: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">DexScreener</a>  ·  <a href=\"https://x.com/ELOonSOL\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 8
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 16,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 32,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 85,
+    "length": 4
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 150,
+    "length": 9
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 161,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 184,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 189,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 205,
+    "length": 7,
+    "url": "https://x.com/ELOonSOL"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 217,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 226,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 235,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "https://x.com/ELOonSOL",
+   "https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+  ],
+  "link": "https://t.me/fckmehardplss/10333",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x4  ELO PROS #PROS  (Solana)",
+   "project_name": "ELO PROS",
+   "symbol_tag": "PROS",
+   "chain_label": "Solana",
+   "ca_in_post": "2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "multiplier_level": "x4",
+   "multiplier_now": 4.64,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$44K",
+   "mcap_usd": 44000.0,
+   "entry_mcap_text": "$10K",
+   "entry_mcap_usd": 10000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$13K",
+   "liq_usd": 13000.0,
+   "price_text": "$4.592e-05",
+   "price_usd": 4.592e-05,
+   "moni_account": "@ELOonSOL",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "3DVhx8tKjuxdJS9xvhwkgVdAXite7wtBhn7Pt46Xfee4",
+   "timeframe": "1m",
+   "candle_ts": 1798044360,
+   "candle_utc": "2026-12-23 16:46:00",
+   "candle_match": "inside",
+   "open": 3.701517967751808e-05,
+   "high": 4.778570727064021e-05,
+   "low": 3.628155718736826e-05,
+   "close": 4.2525026548689635e-05,
+   "volume_usd": 2811.30084344353,
+   "mcap_calc_close": 40832.71,
+   "mcap_calc_low": 34837.7,
+   "mcap_calc_high": 45884.04,
+   "mcap_post": 44000.0,
+   "mcap_dev_pct": -7.2,
+   "post_mcap_within_candle_range": true,
+   "price_post": 4.592e-05,
+   "price_dev_pct": -7.39,
+   "implied_supply_from_post": 958188153,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10336,
+  "date_utc": "2026-12-23T17:28:59Z",
+  "date_kyiv": "2026-12-23 19:28:59",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 3,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x8  ELO PROS #PROS  (Solana)\n2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\n📊 MCap $92K  (entry $10K, now x9.73)\n💧 Liq $19K  |  $9.628e-05\n🧠 Moni @ELOonSOL: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x8</b>  <b>ELO PROS</b> #PROS  (Solana)\n<code>2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump</code>\n📊 MCap <b>$92K</b>  (entry $10K, now x9.73)\n💧 Liq $19K  |  $9.628e-05\n🧠 Moni @ELOonSOL: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">DexScreener</a>  ·  <a href=\"https://x.com/ELOonSOL\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 8
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 16,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 32,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 85,
+    "length": 4
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 150,
+    "length": 9
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 161,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 184,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 189,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 205,
+    "length": 7,
+    "url": "https://x.com/ELOonSOL"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 217,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 226,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 235,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "https://x.com/ELOonSOL",
+   "https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+  ],
+  "link": "https://t.me/fckmehardplss/10336",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x8  ELO PROS #PROS  (Solana)",
+   "project_name": "ELO PROS",
+   "symbol_tag": "PROS",
+   "chain_label": "Solana",
+   "ca_in_post": "2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "multiplier_level": "x8",
+   "multiplier_now": 9.73,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$92K",
+   "mcap_usd": 92000.0,
+   "entry_mcap_text": "$10K",
+   "entry_mcap_usd": 10000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$19K",
+   "liq_usd": 19000.0,
+   "price_text": "$9.628e-05",
+   "price_usd": 9.628e-05,
+   "moni_account": "@ELOonSOL",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "3DVhx8tKjuxdJS9xvhwkgVdAXite7wtBhn7Pt46Xfee4",
+   "timeframe": "1m",
+   "candle_ts": 1798046880,
+   "candle_utc": "2026-12-23 17:28:00",
+   "candle_match": "inside",
+   "open": 6.50093126807221e-05,
+   "high": 0.00010024686374993104,
+   "low": 6.50093126807221e-05,
+   "close": 9.44440042927395e-05,
+   "volume_usd": 18045.025022589474,
+   "mcap_calc_close": 90685.53,
+   "mcap_calc_low": 62422.21,
+   "mcap_calc_high": 96257.46,
+   "mcap_post": 92000.0,
+   "mcap_dev_pct": -1.43,
+   "post_mcap_within_candle_range": true,
+   "price_post": 9.628e-05,
+   "price_dev_pct": -1.91,
+   "implied_supply_from_post": 955546323,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10337,
+  "date_utc": "2026-12-23T17:45:41Z",
+  "date_kyiv": "2026-12-23 19:45:41",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 3,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x16  ELO PROS #PROS  (Solana)\n2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\n📊 MCap $165K  (entry $10K, now x17.38)\n💧 Liq $27K  |  $0.000172\n🧠 Moni @ELOonSOL: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x16</b>  <b>ELO PROS</b> #PROS  (Solana)\n<code>2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump</code>\n📊 MCap <b>$165K</b>  (entry $10K, now x17.38)\n💧 Liq $27K  |  $0.000172\n🧠 Moni @ELOonSOL: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">DexScreener</a>  ·  <a href=\"https://x.com/ELOonSOL\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 3
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 8,
+    "length": 8
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 17,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 33,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 86,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 152,
+    "length": 9
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 163,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 186,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 191,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 207,
+    "length": 7,
+    "url": "https://x.com/ELOonSOL"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 219,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 228,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 237,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "https://x.com/ELOonSOL",
+   "https://fomo.family/tokens/solana/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump"
+  ],
+  "link": "https://t.me/fckmehardplss/10337",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x16  ELO PROS #PROS  (Solana)",
+   "project_name": "ELO PROS",
+   "symbol_tag": "PROS",
+   "chain_label": "Solana",
+   "ca_in_post": "2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+   "multiplier_level": "x16",
+   "multiplier_now": 17.38,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$165K",
+   "mcap_usd": 165000.0,
+   "entry_mcap_text": "$10K",
+   "entry_mcap_usd": 10000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$27K",
+   "liq_usd": 27000.0,
+   "price_text": "$0.000172",
+   "price_usd": 0.000172,
+   "moni_account": "@ELOonSOL",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "3DVhx8tKjuxdJS9xvhwkgVdAXite7wtBhn7Pt46Xfee4",
+   "timeframe": "1m",
+   "candle_ts": 1798047900,
+   "candle_utc": "2026-12-23 17:45:00",
+   "candle_match": "inside",
+   "open": 0.000173235647674341,
+   "high": 0.00022247031044963467,
+   "low": 0.00015897419674211258,
+   "close": 0.00017316051016244026,
+   "volume_usd": 19521.263930449444,
+   "mcap_calc_close": 166269.45,
+   "mcap_calc_low": 152647.69,
+   "mcap_calc_high": 213616.92,
+   "mcap_post": 165000.0,
+   "mcap_dev_pct": 0.77,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.000172,
+   "price_dev_pct": 0.67,
+   "implied_supply_from_post": 959302326,
+   "over_15pct": false
+  }
+ }
+]
