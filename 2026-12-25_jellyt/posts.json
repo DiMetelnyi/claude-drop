@@ -1,0 +1,942 @@
+[
+ {
+  "message_id": 10450,
+  "date_utc": "2026-12-25T03:23:17Z",
+  "date_kyiv": "2026-12-25 05:23:17",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 4,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🆕 JellyTerminal #JELLYT  (Solana)\nFYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\n📊 MCap $22K  |  Liq $9K  |  $2.217e-05\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🆕 <b>JellyTerminal</b> #JELLYT  (Solana)\n<code>FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump</code>\n📊 MCap <b>$22K</b>  |  Liq $9K  |  $2.217e-05\n🔗 <a href=\"https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">DexScreener</a>  ·  <a href=\"https://x.com/JellyTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 13
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 17,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 35,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 88,
+    "length": 4
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 123,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 139,
+    "length": 7,
+    "url": "https://x.com/JellyTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 151,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 160,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 169,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://x.com/JellyTerminal",
+   "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10450",
+  "parsed": {
+   "type": "entry",
+   "type_ru": "вход",
+   "first_line": "🆕 JellyTerminal #JELLYT  (Solana)",
+   "project_name": "JellyTerminal",
+   "symbol_tag": "JELLYT",
+   "chain_label": "Solana",
+   "ca_in_post": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$22K",
+   "mcap_usd": 22000.0,
+   "entry_mcap_text": null,
+   "entry_mcap_usd": null,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$9K",
+   "liq_usd": 9000.0,
+   "price_text": "$2.217e-05",
+   "price_usd": 2.217e-05,
+   "moni_account": null,
+   "moni_score": null,
+   "moni_level": null,
+   "smarts": null
+  },
+  "gt_check": {
+   "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+   "timeframe": "1m",
+   "candle_ts": 1798168980,
+   "candle_utc": "2026-12-25 03:23:00",
+   "candle_match": "inside",
+   "open": 2.3046655479304524e-05,
+   "high": 2.412470324118957e-05,
+   "low": 2.059096935750202e-05,
+   "close": 2.2826324850747726e-05,
+   "volume_usd": 1488.7595027019336,
+   "mcap_calc_close": 21913.16,
+   "mcap_calc_low": 19767.23,
+   "mcap_calc_high": 23159.6,
+   "mcap_post": 22000.0,
+   "mcap_dev_pct": -0.39,
+   "post_mcap_within_candle_range": true,
+   "price_post": 2.217e-05,
+   "price_dev_pct": 2.96,
+   "implied_supply_from_post": 992331980,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10451,
+  "date_utc": "2026-12-25T03:33:41Z",
+  "date_kyiv": "2026-12-25 05:33:41",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 6,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "📉 DUMP -61% from peak  JellyTerminal #JELLYT (Solana)\nFYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\n📊 MCap $9K  (entry $22K, -61.0%)\n📈 Peak MCap $22K\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "📉 <b>DUMP -61% from peak</b>  <b>JellyTerminal</b> #JELLYT (Solana)\n<code>FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump</code>\n📊 MCap <b>$9K</b>  (entry $22K, -61.0%)\n📈 Peak MCap $22K\n🔗 <a href=\"https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">DexScreener</a>  ·  <a href=\"https://x.com/JellyTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 19
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 24,
+    "length": 13
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 38,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 55,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 108,
+    "length": 3
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 155,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 171,
+    "length": 7,
+    "url": "https://x.com/JellyTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 183,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 192,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 201,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://x.com/JellyTerminal",
+   "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10451",
+  "parsed": {
+   "type": "dump",
+   "type_ru": "дамп",
+   "first_line": "📉 DUMP -61% from peak  JellyTerminal #JELLYT (Solana)",
+   "project_name": "JellyTerminal",
+   "symbol_tag": "JELLYT",
+   "chain_label": "Solana",
+   "ca_in_post": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": -61.0,
+   "pct_from_entry": -61.0,
+   "mcap_text": "$9K",
+   "mcap_usd": 9000.0,
+   "entry_mcap_text": "$22K",
+   "entry_mcap_usd": 22000.0,
+   "peak_mcap_text": "$22K",
+   "peak_mcap_usd": 22000.0,
+   "liq_text": null,
+   "liq_usd": null,
+   "price_text": null,
+   "price_usd": null,
+   "moni_account": null,
+   "moni_score": null,
+   "moni_level": null,
+   "smarts": null
+  },
+  "gt_check": {
+   "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+   "timeframe": "1m",
+   "candle_ts": 1798169580,
+   "candle_utc": "2026-12-25 03:33:00",
+   "candle_match": "inside",
+   "open": 9.877090592620691e-06,
+   "high": 1.0953239183924003e-05,
+   "low": 8.460140356315499e-06,
+   "close": 1.0808509048219546e-05,
+   "volume_usd": 1044.4908759677417,
+   "mcap_calc_close": 10376.12,
+   "mcap_calc_low": 8121.69,
+   "mcap_calc_high": 10515.06,
+   "mcap_post": 9000.0,
+   "mcap_dev_pct": 15.29,
+   "post_mcap_within_candle_range": true,
+   "price_post": null,
+   "price_dev_pct": null,
+   "implied_supply_from_post": null,
+   "over_15pct": true
+  }
+ },
+ {
+  "message_id": 10453,
+  "date_utc": "2026-12-25T03:46:40Z",
+  "date_kyiv": "2026-12-25 05:46:40",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 6,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x2  JellyTerminal #JELLYT  (Solana)\nFYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\n📊 MCap $57K  (entry $22K, now x2.58)\n💧 Liq $15K  |  $5.725e-05\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x2</b>  <b>JellyTerminal</b> #JELLYT  (Solana)\n<code>FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump</code>\n📊 MCap <b>$57K</b>  (entry $22K, now x2.58)\n💧 Liq $15K  |  $5.725e-05\n🔗 <a href=\"https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">DexScreener</a>  ·  <a href=\"https://x.com/JellyTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 13
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 21,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 39,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 92,
+    "length": 4
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 152,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 168,
+    "length": 7,
+    "url": "https://x.com/JellyTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 180,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 189,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 198,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://x.com/JellyTerminal",
+   "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10453",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x2  JellyTerminal #JELLYT  (Solana)",
+   "project_name": "JellyTerminal",
+   "symbol_tag": "JELLYT",
+   "chain_label": "Solana",
+   "ca_in_post": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "multiplier_level": "x2",
+   "multiplier_now": 2.58,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$57K",
+   "mcap_usd": 57000.0,
+   "entry_mcap_text": "$22K",
+   "entry_mcap_usd": 22000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$15K",
+   "liq_usd": 15000.0,
+   "price_text": "$5.725e-05",
+   "price_usd": 5.725e-05,
+   "moni_account": null,
+   "moni_score": null,
+   "moni_level": null,
+   "smarts": null
+  },
+  "gt_check": {
+   "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+   "timeframe": "1m",
+   "candle_ts": 1798170360,
+   "candle_utc": "2026-12-25 03:46:00",
+   "candle_match": "inside",
+   "open": 5.452840678990931e-05,
+   "high": 6.928875310121212e-05,
+   "low": 4.316419268841944e-05,
+   "close": 6.0670894994903005e-05,
+   "volume_usd": 24126.45395845448,
+   "mcap_calc_close": 58243.76,
+   "mcap_calc_low": 41437.41,
+   "mcap_calc_high": 66516.87,
+   "mcap_post": 57000.0,
+   "mcap_dev_pct": 2.18,
+   "post_mcap_within_candle_range": true,
+   "price_post": 5.725e-05,
+   "price_dev_pct": 5.98,
+   "implied_supply_from_post": 995633188,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10454,
+  "date_utc": "2026-12-25T04:09:20Z",
+  "date_kyiv": "2026-12-25 06:09:20",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 6,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x4  JellyTerminal #JELLYT  (Solana)\nFYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\n📊 MCap $112K  (entry $22K, now x5.05)\n💧 Liq $22K  |  $0.000112\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x4</b>  <b>JellyTerminal</b> #JELLYT  (Solana)\n<code>FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump</code>\n📊 MCap <b>$112K</b>  (entry $22K, now x5.05)\n💧 Liq $22K  |  $0.000112\n🔗 <a href=\"https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">DexScreener</a>  ·  <a href=\"https://x.com/JellyTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 13
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 21,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 39,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 92,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 152,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 168,
+    "length": 7,
+    "url": "https://x.com/JellyTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 180,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 189,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 198,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://x.com/JellyTerminal",
+   "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10454",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x4  JellyTerminal #JELLYT  (Solana)",
+   "project_name": "JellyTerminal",
+   "symbol_tag": "JELLYT",
+   "chain_label": "Solana",
+   "ca_in_post": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "multiplier_level": "x4",
+   "multiplier_now": 5.05,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$112K",
+   "mcap_usd": 112000.0,
+   "entry_mcap_text": "$22K",
+   "entry_mcap_usd": 22000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$22K",
+   "liq_usd": 22000.0,
+   "price_text": "$0.000112",
+   "price_usd": 0.000112,
+   "moni_account": null,
+   "moni_score": null,
+   "moni_level": null,
+   "smarts": null
+  },
+  "gt_check": {
+   "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+   "timeframe": "1m",
+   "candle_ts": 1798171740,
+   "candle_utc": "2026-12-25 04:09:00",
+   "candle_match": "inside",
+   "open": 0.00010962410610763577,
+   "high": 0.0001150014454077775,
+   "low": 0.00010026168974605237,
+   "close": 0.00010591022395763199,
+   "volume_usd": 7747.0091853088525,
+   "mcap_calc_close": 101673.3,
+   "mcap_calc_low": 96250.73,
+   "mcap_calc_high": 110400.83,
+   "mcap_post": 112000.0,
+   "mcap_dev_pct": -9.22,
+   "post_mcap_within_candle_range": false,
+   "price_post": 0.000112,
+   "price_dev_pct": -5.44,
+   "implied_supply_from_post": 1000000000,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10460,
+  "date_utc": "2026-12-25T05:41:06Z",
+  "date_kyiv": "2026-12-25 07:41:06",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 6,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x8  JellyTerminal #JELLYT  (Solana)\nFYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\n📊 MCap $220K  (entry $22K, now x9.94)\n💧 Liq $32K  |  $0.0002203\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x8</b>  <b>JellyTerminal</b> #JELLYT  (Solana)\n<code>FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump</code>\n📊 MCap <b>$220K</b>  (entry $22K, now x9.94)\n💧 Liq $32K  |  $0.0002203\n🔗 <a href=\"https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">DexScreener</a>  ·  <a href=\"https://x.com/JellyTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 13
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 21,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 39,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 92,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 153,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 169,
+    "length": 7,
+    "url": "https://x.com/JellyTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 181,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 190,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 199,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://x.com/JellyTerminal",
+   "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10460",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x8  JellyTerminal #JELLYT  (Solana)",
+   "project_name": "JellyTerminal",
+   "symbol_tag": "JELLYT",
+   "chain_label": "Solana",
+   "ca_in_post": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "multiplier_level": "x8",
+   "multiplier_now": 9.94,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$220K",
+   "mcap_usd": 220000.0,
+   "entry_mcap_text": "$22K",
+   "entry_mcap_usd": 22000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$32K",
+   "liq_usd": 32000.0,
+   "price_text": "$0.0002203",
+   "price_usd": 0.0002203,
+   "moni_account": null,
+   "moni_score": null,
+   "moni_level": null,
+   "smarts": null
+  },
+  "gt_check": {
+   "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+   "timeframe": "1m",
+   "candle_ts": 1798177260,
+   "candle_utc": "2026-12-25 05:41:00",
+   "candle_match": "inside",
+   "open": 0.00021715127884511435,
+   "high": 0.00021829272593768565,
+   "low": 0.0001993347939570189,
+   "close": 0.00021185338723142408,
+   "volume_usd": 7480.025049551436,
+   "mcap_calc_close": 203378.22,
+   "mcap_calc_low": 191360.43,
+   "mcap_calc_high": 209559.95,
+   "mcap_post": 220000.0,
+   "mcap_dev_pct": -7.56,
+   "post_mcap_within_candle_range": false,
+   "price_post": 0.0002203,
+   "price_dev_pct": -3.83,
+   "implied_supply_from_post": 998638221,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10469,
+  "date_utc": "2026-12-25T08:18:10Z",
+  "date_kyiv": "2026-12-25 10:18:10",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 5,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x16  JellyTerminal #JELLYT  (Solana)\nFYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\n📊 MCap $370K  (entry $22K, now x16.69)\n💧 Liq $45K  |  $0.00037\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x16</b>  <b>JellyTerminal</b> #JELLYT  (Solana)\n<code>FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump</code>\n📊 MCap <b>$370K</b>  (entry $22K, now x16.69)\n💧 Liq $45K  |  $0.00037\n🔗 <a href=\"https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">DexScreener</a>  ·  <a href=\"https://x.com/JellyTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 3
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 8,
+    "length": 13
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 22,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 40,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 93,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 153,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 169,
+    "length": 7,
+    "url": "https://x.com/JellyTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 181,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 190,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 199,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://x.com/JellyTerminal",
+   "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10469",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x16  JellyTerminal #JELLYT  (Solana)",
+   "project_name": "JellyTerminal",
+   "symbol_tag": "JELLYT",
+   "chain_label": "Solana",
+   "ca_in_post": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "multiplier_level": "x16",
+   "multiplier_now": 16.69,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$370K",
+   "mcap_usd": 370000.0,
+   "entry_mcap_text": "$22K",
+   "entry_mcap_usd": 22000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$45K",
+   "liq_usd": 45000.0,
+   "price_text": "$0.00037",
+   "price_usd": 0.00037,
+   "moni_account": null,
+   "moni_score": null,
+   "moni_level": null,
+   "smarts": null
+  },
+  "gt_check": {
+   "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+   "timeframe": "1m",
+   "candle_ts": 1798186680,
+   "candle_utc": "2026-12-25 08:18:00",
+   "candle_match": "inside",
+   "open": 0.0003702207105449993,
+   "high": 0.0003872346275461403,
+   "low": 0.00033653591629151017,
+   "close": 0.00036758223182517806,
+   "volume_usd": 20624.98623694575,
+   "mcap_calc_close": 352877.15,
+   "mcap_calc_low": 323072.84,
+   "mcap_calc_high": 371743.36,
+   "mcap_post": 370000.0,
+   "mcap_dev_pct": -4.63,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.00037,
+   "price_dev_pct": -0.65,
+   "implied_supply_from_post": 1000000000,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10476,
+  "date_utc": "2026-12-25T10:21:45Z",
+  "date_kyiv": "2026-12-25 12:21:45",
+  "edit_date_utc": "2026-12-25T11:33:15Z",
+  "edit_date_kyiv": "2026-12-25 13:33:15",
+  "reply_to": null,
+  "views": 5,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x32  JellyTerminal #JELLYT  (Solana)\nFYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\n📊 MCap $722K  (entry $22K, now x32.62)\n💧 Liq $65K  |  $0.0007231\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x32</b>  <b>JellyTerminal</b> #JELLYT  (Solana)\n<code>FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump</code>\n📊 MCap <b>$722K</b>  (entry $22K, now x32.62)\n💧 Liq $65K  |  $0.0007231\n🔗 <a href=\"https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">DexScreener</a>  ·  <a href=\"https://x.com/JellyTerminal\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 3
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 8,
+    "length": 13
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 22,
+    "length": 7
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 40,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 93,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 155,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 171,
+    "length": 7,
+    "url": "https://x.com/JellyTerminal"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 183,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 192,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 201,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://x.com/JellyTerminal",
+   "https://fomo.family/tokens/solana/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10476",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x32  JellyTerminal #JELLYT  (Solana)",
+   "project_name": "JellyTerminal",
+   "symbol_tag": "JELLYT",
+   "chain_label": "Solana",
+   "ca_in_post": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "multiplier_level": "x32",
+   "multiplier_now": 32.62,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$722K",
+   "mcap_usd": 722000.0,
+   "entry_mcap_text": "$22K",
+   "entry_mcap_usd": 22000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$65K",
+   "liq_usd": 65000.0,
+   "price_text": "$0.0007231",
+   "price_usd": 0.0007231,
+   "moni_account": null,
+   "moni_score": null,
+   "moni_level": null,
+   "smarts": null
+  },
+  "gt_check": {
+   "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+   "timeframe": "1m",
+   "candle_ts": 1798194060,
+   "candle_utc": "2026-12-25 10:21:00",
+   "candle_match": "inside",
+   "open": 0.0006631641712374123,
+   "high": 0.0008792580212167364,
+   "low": 0.0006536565820803424,
+   "close": 0.0008526323174446886,
+   "volume_usd": 52636.48691888347,
+   "mcap_calc_close": 818522.87,
+   "mcap_calc_low": 627507.14,
+   "mcap_calc_high": 844083.42,
+   "mcap_post": 722000.0,
+   "mcap_dev_pct": 13.37,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.0007231,
+   "price_dev_pct": 17.91,
+   "implied_supply_from_post": 998478772,
+   "over_15pct": false
+  }
+ }
+]
