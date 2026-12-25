@@ -1,0 +1,941 @@
+{
+ "main_pool": {
+  "address": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+  "name": "INKU / ETH",
+  "dex": "uniswap-v4-ink",
+  "base_token": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+  "quote_token": "ink_0x0000000000000000000000000000000000000000",
+  "pool_created_at": "2026-12-20T20:59:13Z",
+  "reserve_in_usd": 194592.3338,
+  "base_token_price_usd": "0.006104595368",
+  "quote_token_price_usd": "1588.19",
+  "fdv_usd": "5935083.92594483",
+  "market_cap_usd": "5935235.79636199",
+  "volume_usd_h24": "1121599.42427755",
+  "dexscreener_labels": [
+   "v4"
+  ]
+ },
+ "first_post_pool_from_tracker": {
+  "address": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+  "found_in_gt_pools": true,
+  "same_as_main": true,
+  "same_as_max_reserve_among_pros_base_pools": true,
+  "tracker_log": "2026-12-21 12:18:11 UTC «Перша ціна INKU (INK): $0.0002928  liq=$40308  пул=0x677d2a30...»; pair_address в price_tracker_state.json тот же, смен пула в журнале нет"
+ },
+ "migration": {
+  "migrated": false,
+  "migrated_at_utc": null,
+  "migrated_at_kyiv": null,
+  "from_pool": null,
+  "to_pool_address": null,
+  "curve_last_candle_1m_utc": null,
+  "main_pool_first_candle_1m_utc": null,
+  "migrated_between_first_post_and_now": false,
+  "main_pool_created_before_first_post": true,
+  "bonding_curve_pools_in_gt": [],
+  "note": "Пула кривой лаунчпада с INKU нет ни в GeckoTerminal, ни в DexScreener, launchpad_details в ответе GeckoTerminal тоже нет. Основной пул Uniswap v4 создан 2026-12-20 20:59:13 UTC, за 15 ч 19 мин до первого поста, и торгуется до сих пор. Минутные свечи не выгружались (от карточки больше 3 суток), поэтому поля *_1m_utc = null."
+ },
+ "pools": [
+  {
+   "address": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+   "name": "INKU / ETH",
+   "dex": "uniswap-v4-ink",
+   "base_token": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+   "quote_token": "ink_0x0000000000000000000000000000000000000000",
+   "pool_created_at": "2026-12-20T20:59:13Z",
+   "reserve_in_usd": 194592.3338,
+   "base_token_price_usd": "0.006104595368",
+   "quote_token_price_usd": "1588.19",
+   "fdv_usd": "5935083.92594483",
+   "market_cap_usd": "5935235.79636199",
+   "volume_usd_h24": "1121599.42427755"
+  },
+  {
+   "address": "0x435190feb7235db5c1320d767f26ed851e0997a2527aceca67dfb0408742bba5",
+   "name": "INKU / USDC 3%",
+   "dex": "uniswap-v4-ink",
+   "base_token": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+   "quote_token": "ink_0x2d270e6886d130d724215a266106e6832161eaed",
+   "pool_created_at": "2026-12-24T19:38:45Z",
+   "reserve_in_usd": 790.136,
+   "base_token_price_usd": "0.003895546255",
+   "quote_token_price_usd": "1.00112572252857",
+   "fdv_usd": "3787375.34055428",
+   "market_cap_usd": "3787472.25414137",
+   "volume_usd_h24": "1252.8411016354"
+  },
+  {
+   "address": "0x847e5cac13a5ffd12fceaa629305138b18005aa1a245c29f983055fa63eec4b8",
+   "name": "INKU / USDC 8%",
+   "dex": "uniswap-v4-ink",
+   "base_token": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+   "quote_token": "ink_0x2d270e6886d130d724215a266106e6832161eaed",
+   "pool_created_at": "2026-12-22T04:42:54Z",
+   "reserve_in_usd": 102.9221,
+   "base_token_price_usd": "0.0007528591341",
+   "quote_token_price_usd": "1.0056209201",
+   "fdv_usd": "732312.615791647",
+   "market_cap_usd": "732357.298308664",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "0x3d08179e1da43594180164d4d6163dce1bf137801d9a927d37aeedddd4570188",
+   "name": "INKU / USDC 51%",
+   "dex": "uniswap-v4-ink",
+   "base_token": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+   "quote_token": "ink_0x2d270e6886d130d724215a266106e6832161eaed",
+   "pool_created_at": "2026-12-20T21:18:18Z",
+   "reserve_in_usd": 101.7018,
+   "base_token_price_usd": "0.002974777664",
+   "quote_token_price_usd": "0.994150415495951",
+   "fdv_usd": "2892174.50667012",
+   "market_cap_usd": "2892248.51333192",
+   "volume_usd_h24": "7.1621106279"
+  },
+  {
+   "address": "0xa9b5cd16493392e7c7ae4c2732fbfe26bdf7c072524218a5cb815229132d2b77",
+   "name": "INKU / USDC 3.8%",
+   "dex": "uniswap-v4-ink",
+   "base_token": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+   "quote_token": "ink_0x2d270e6886d130d724215a266106e6832161eaed",
+   "pool_created_at": "2026-12-24T11:59:50Z",
+   "reserve_in_usd": 38.7577,
+   "base_token_price_usd": "0.003480644083",
+   "quote_token_price_usd": "0.99877679397543",
+   "fdv_usd": "3383994.10667513",
+   "market_cap_usd": "3384080.69830602",
+   "volume_usd_h24": "847.1032199395"
+  },
+  {
+   "address": "0x4c1cbe74781212a2d6501f39a4bd79db80a056941d3330c29dda4a99055381c8",
+   "name": "INKU / USDC 4%",
+   "dex": "uniswap-v4-ink",
+   "base_token": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+   "quote_token": "ink_0x2d270e6886d130d724215a266106e6832161eaed",
+   "pool_created_at": "2026-12-24T09:43:50Z",
+   "reserve_in_usd": 12.5486,
+   "base_token_price_usd": "0.001290620224",
+   "quote_token_price_usd": "0.998477634181912",
+   "fdv_usd": "1254782.48503001",
+   "market_cap_usd": "1254814.59314201",
+   "volume_usd_h24": "0.0"
+  },
+  {
+   "address": "0x0875f8f6e09438b0819789ccb47c332c0af12610fc964769d5ead5bd85f1860a",
+   "name": "INKU / USD₮0 5%",
+   "dex": "uniswap-v4-ink",
+   "base_token": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+   "quote_token": "ink_0x0200c29006150606b650577bbe7b6248f58470c1",
+   "pool_created_at": "2026-12-21T11:29:51Z",
+   "reserve_in_usd": 10.8257,
+   "base_token_price_usd": "0.0003834297289",
+   "quote_token_price_usd": "1.0008508811",
+   "fdv_usd": "373417.453524633",
+   "market_cap_usd": "372792.25160213",
+   "volume_usd_h24": "0.0"
+  }
+ ],
+ "fetched_at_utc": "2026-12-25T13:52:20Z",
+ "response": {
+  "data": [
+   {
+    "id": "ink_0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.006104595368",
+     "base_token_price_native_currency": "0.00000384316297704616",
+     "quote_token_price_usd": "1588.19",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000003843162977",
+     "quote_token_price_base_token": "260202.340096593",
+     "address": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+     "name": "INKU / ETH",
+     "pool_created_at": "2026-12-20T20:59:13Z",
+     "token_price_usd": "0.006104595368",
+     "fdv_usd": "5935083.92594483",
+     "market_cap_usd": "5935235.79636199",
+     "price_change_percentage": {
+      "m5": "1.85",
+      "m15": "5.967",
+      "m30": "16.422",
+      "h1": "28.47",
+      "h6": "68.97",
+      "h24": "67.5"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 3,
+       "sells": 0,
+       "buyers": 3,
+       "sellers": 0,
+       "unique_traders": 3
+      },
+      "m15": {
+       "buys": 9,
+       "sells": 2,
+       "buyers": 9,
+       "sellers": 2,
+       "unique_traders": 11
+      },
+      "m30": {
+       "buys": 24,
+       "sells": 11,
+       "buyers": 24,
+       "sellers": 9,
+       "unique_traders": 33
+      },
+      "h1": {
+       "buys": 44,
+       "sells": 15,
+       "buyers": 43,
+       "sellers": 12,
+       "unique_traders": 55
+      },
+      "h6": {
+       "buys": 183,
+       "sells": 73,
+       "buyers": 157,
+       "sellers": 52,
+       "unique_traders": 205
+      },
+      "h24": {
+       "buys": 1898,
+       "sells": 808,
+       "buyers": 296,
+       "sellers": 212,
+       "unique_traders": 484
+      }
+     },
+     "volume_usd": {
+      "m5": "1223.465684005",
+      "m15": "4150.3082723333",
+      "m30": "15325.4955560385",
+      "h1": "27210.3550438887",
+      "h6": "132075.125923501",
+      "h24": "1121599.42427755"
+     },
+     "reserve_in_usd": "194592.3338"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "ink_0x0000000000000000000000000000000000000000",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-ink",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "ink_0x435190feb7235db5c1320d767f26ed851e0997a2527aceca67dfb0408742bba5",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.003895546255",
+     "base_token_price_native_currency": "0.00000244566074136625",
+     "quote_token_price_usd": "1.00112572252857",
+     "quote_token_price_native_currency": "0.000628516186515011",
+     "base_token_price_quote_token": "0.003891165882",
+     "quote_token_price_base_token": "256.9923848734",
+     "address": "0x435190feb7235db5c1320d767f26ed851e0997a2527aceca67dfb0408742bba5",
+     "name": "INKU / USDC 3%",
+     "pool_created_at": "2026-12-24T19:38:45Z",
+     "token_price_usd": "0.003895546255",
+     "fdv_usd": "3787375.34055428",
+     "market_cap_usd": "3787472.25414137",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "3.91",
+      "h24": "7.58"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 13,
+       "sells": 5,
+       "buyers": 7,
+       "sellers": 5,
+       "unique_traders": 11
+      },
+      "h24": {
+       "buys": 90,
+       "sells": 78,
+       "buyers": 24,
+       "sellers": 18,
+       "unique_traders": 26
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "266.4103045663",
+      "h24": "1252.8411016354"
+     },
+     "reserve_in_usd": "790.136"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "ink_0x2d270e6886d130d724215a266106e6832161eaed",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-ink",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "ink_0xa9b5cd16493392e7c7ae4c2732fbfe26bdf7c072524218a5cb815229132d2b77",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.003480644083",
+     "base_token_price_native_currency": "0.00000223363050741272",
+     "quote_token_price_usd": "0.99877679397543",
+     "quote_token_price_native_currency": "0.000640944107948732",
+     "base_token_price_quote_token": "0.003484906842",
+     "quote_token_price_base_token": "286.9517164194",
+     "address": "0xa9b5cd16493392e7c7ae4c2732fbfe26bdf7c072524218a5cb815229132d2b77",
+     "name": "INKU / USDC 3.8%",
+     "pool_created_at": "2026-12-24T11:59:50Z",
+     "token_price_usd": "0.003480644083",
+     "fdv_usd": "3383994.10667513",
+     "market_cap_usd": "3384080.69830602",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "-3.72"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 115,
+       "sells": 71,
+       "buyers": 15,
+       "sellers": 17,
+       "unique_traders": 21
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "847.1032199395"
+     },
+     "reserve_in_usd": "38.7577"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "ink_0x2d270e6886d130d724215a266106e6832161eaed",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-ink",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "ink_0x3d08179e1da43594180164d4d6163dce1bf137801d9a927d37aeedddd4570188",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.002974777664",
+     "base_token_price_native_currency": "0.00000187277857034186",
+     "quote_token_price_usd": "0.994150415495951",
+     "quote_token_price_native_currency": "0.000625964409482462",
+     "base_token_price_quote_token": "0.002991829155",
+     "quote_token_price_base_token": "334.2436844353",
+     "address": "0x3d08179e1da43594180164d4d6163dce1bf137801d9a927d37aeedddd4570188",
+     "name": "INKU / USDC 51%",
+     "pool_created_at": "2026-12-20T21:18:18Z",
+     "token_price_usd": "0.002974777664",
+     "fdv_usd": "2892174.50667012",
+     "market_cap_usd": "2892248.51333192",
+     "price_change_percentage": {
+      "m5": "0.95",
+      "m15": "3.021",
+      "m30": "11.839",
+      "h1": "27.42",
+      "h6": "45.6",
+      "h24": "56.45"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 2,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      },
+      "m15": {
+       "buys": 5,
+       "sells": 0,
+       "buyers": 2,
+       "sellers": 0,
+       "unique_traders": 2
+      },
+      "m30": {
+       "buys": 11,
+       "sells": 0,
+       "buyers": 3,
+       "sellers": 0,
+       "unique_traders": 3
+      },
+      "h1": {
+       "buys": 23,
+       "sells": 0,
+       "buyers": 6,
+       "sellers": 0,
+       "unique_traders": 6
+      },
+      "h6": {
+       "buys": 35,
+       "sells": 0,
+       "buyers": 7,
+       "sellers": 0,
+       "unique_traders": 7
+      },
+      "h24": {
+       "buys": 41,
+       "sells": 0,
+       "buyers": 7,
+       "sellers": 0,
+       "unique_traders": 7
+      }
+     },
+     "volume_usd": {
+      "m5": "0.3520191529",
+      "m15": "1.0302007605",
+      "m30": "2.2293665194",
+      "h1": "4.2287343939",
+      "h6": "6.1688625998",
+      "h24": "7.1621106279"
+     },
+     "reserve_in_usd": "101.7018"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "ink_0x2d270e6886d130d724215a266106e6832161eaed",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-ink",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "ink_0x847e5cac13a5ffd12fceaa629305138b18005aa1a245c29f983055fa63eec4b8",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0007528591341",
+     "base_token_price_native_currency": "0.000000510143201612281",
+     "quote_token_price_usd": "1.0056209201",
+     "quote_token_price_native_currency": "0.000681416552699265",
+     "base_token_price_quote_token": "0.0007486510264",
+     "quote_token_price_base_token": "1335.7358297546",
+     "address": "0x847e5cac13a5ffd12fceaa629305138b18005aa1a245c29f983055fa63eec4b8",
+     "name": "INKU / USDC 8%",
+     "pool_created_at": "2026-12-22T04:42:54Z",
+     "token_price_usd": "0.0007528591341",
+     "fdv_usd": "732312.615791647",
+     "market_cap_usd": "732357.298308664",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "102.9221"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "ink_0x2d270e6886d130d724215a266106e6832161eaed",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-ink",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "ink_0x4c1cbe74781212a2d6501f39a4bd79db80a056941d3330c29dda4a99055381c8",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.001290620224",
+     "base_token_price_native_currency": "0.000000821250770982711",
+     "quote_token_price_usd": "0.998477634181912",
+     "quote_token_price_native_currency": "0.000635353848912787",
+     "base_token_price_quote_token": "0.001292588016",
+     "quote_token_price_base_token": "773.6417076997",
+     "address": "0x4c1cbe74781212a2d6501f39a4bd79db80a056941d3330c29dda4a99055381c8",
+     "name": "INKU / USDC 4%",
+     "pool_created_at": "2026-12-24T09:43:50Z",
+     "token_price_usd": "0.001290620224",
+     "fdv_usd": "1254782.48503001",
+     "market_cap_usd": "1254814.59314201",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "12.5486"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "ink_0x2d270e6886d130d724215a266106e6832161eaed",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-ink",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "ink_0x0875f8f6e09438b0819789ccb47c332c0af12610fc964769d5ead5bd85f1860a",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0003834297289",
+     "base_token_price_native_currency": "0.000000256897455915554",
+     "quote_token_price_usd": "1.0008508811",
+     "quote_token_price_native_currency": "0.000670568883346118",
+     "base_token_price_quote_token": "0.0003831037531",
+     "quote_token_price_base_token": "2610.2589492616",
+     "address": "0x0875f8f6e09438b0819789ccb47c332c0af12610fc964769d5ead5bd85f1860a",
+     "name": "INKU / USD₮0 5%",
+     "pool_created_at": "2026-12-21T11:29:51Z",
+     "token_price_usd": "0.0003834297289",
+     "fdv_usd": "373417.453524633",
+     "market_cap_usd": "372792.25160213",
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "10.8257"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "ink_0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "ink_0x0200c29006150606b650577bbe7b6248f58470c1",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "uniswap-v4-ink",
+       "type": "dex"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "dexscreener_pairs": {
+  "fetched_at_utc": "2026-12-25T13:52:44Z",
+  "pairs": [
+   {
+    "pairAddress": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+    "dexId": "uniswap",
+    "labels": [
+     "v4"
+    ],
+    "pair": "INKU/ETH",
+    "base_is_token": true,
+    "liquidity_usd": 192251.9,
+    "pairCreatedAt_utc": "2026-12-20 20:59:13",
+    "priceUsd": "0.005918",
+    "marketCap": 5754119,
+    "fdv": 5754119
+   },
+   {
+    "pairAddress": "0x3d08179e1da43594180164d4d6163dce1bf137801d9a927d37aeedddd4570188",
+    "dexId": "uniswap",
+    "labels": [
+     "v4"
+    ],
+    "pair": "INKU/USDC",
+    "base_is_token": true,
+    "liquidity_usd": 69.09,
+    "pairCreatedAt_utc": "2026-12-20 21:18:18",
+    "priceUsd": "0.003020",
+    "marketCap": 2936972,
+    "fdv": 2936972
+   },
+   {
+    "pairAddress": "0x435190feb7235db5c1320d767f26ed851e0997a2527aceca67dfb0408742bba5",
+    "dexId": "uniswap",
+    "labels": [
+     "v4"
+    ],
+    "pair": "INKU/USDC",
+    "base_is_token": true,
+    "liquidity_usd": null,
+    "pairCreatedAt_utc": "2026-12-24 19:38:45",
+    "priceUsd": "0.003782",
+    "marketCap": 3677655,
+    "fdv": 3677655
+   },
+   {
+    "pairAddress": "0x18f5f7a8a89c30810b3f42a943a69605470deb5bc5a4d71f958a5c690d02ae58",
+    "dexId": "uniswap",
+    "labels": [
+     "v4"
+    ],
+    "pair": "INKU/USDC",
+    "base_is_token": true,
+    "liquidity_usd": null,
+    "pairCreatedAt_utc": "2026-12-24 23:52:36",
+    "priceUsd": "0.003335",
+    "marketCap": 3242945,
+    "fdv": 3242945
+   },
+   {
+    "pairAddress": "0xd8357b666f59fe341e28675f499848f840ead08f747d18bfb7b5957908979378",
+    "dexId": "uniswap",
+    "labels": [
+     "v4"
+    ],
+    "pair": "INKU/USDC",
+    "base_is_token": true,
+    "liquidity_usd": null,
+    "pairCreatedAt_utc": "2026-12-25 11:38:34",
+    "priceUsd": "0.004255",
+    "marketCap": 4136995,
+    "fdv": 4136995
+   },
+   {
+    "pairAddress": "0xce8f2cf69547a8134a587eaa1900ff1aeee7f18f5ca33d466a3c1ddb22ed095e",
+    "dexId": "uniswap",
+    "labels": [
+     "v4"
+    ],
+    "pair": "INKU/USDC",
+    "base_is_token": true,
+    "liquidity_usd": null,
+    "pairCreatedAt_utc": "2026-12-25 12:44:12",
+    "priceUsd": "0.004677",
+    "marketCap": 4547442,
+    "fdv": 4547442
+   },
+   {
+    "pairAddress": "0xa9b5cd16493392e7c7ae4c2732fbfe26bdf7c072524218a5cb815229132d2b77",
+    "dexId": "uniswap",
+    "labels": [
+     "v4"
+    ],
+    "pair": "INKU/USDC",
+    "base_is_token": true,
+    "liquidity_usd": null,
+    "pairCreatedAt_utc": "2026-12-24 11:59:50",
+    "priceUsd": "0.003498",
+    "marketCap": 3401707,
+    "fdv": 3401707
+   }
+  ]
+ },
+ "note": "pools: страница 1 /tokens/<CA>/pools (7 пулов, второй страницы нет); основной пул — пул трекера сигналов (он же с максимумом reserve_in_usd); ключ same_as_max_reserve_among_pros_base_pools сохранён как в образце, речь о пулах INKU; dexscreener_pairs — сверка по api.dexscreener.com/latest/dex/tokens/<CA>"
+}

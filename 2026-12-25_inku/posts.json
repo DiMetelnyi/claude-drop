@@ -1,0 +1,1126 @@
+[
+ {
+  "message_id": 10112,
+  "date_utc": "2026-12-21T12:18:11Z",
+  "date_kyiv": "2026-12-21 14:18:11",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 6,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🆕 Inku the Cat #INKU  (INK)\n0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\n📊 MCap $290K  |  Liq $40K  |  $0.0002928\n🧠 Moni @theinkucat: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  BasedBot",
+  "html": "🆕 <b>Inku the Cat</b> #INKU  (INK)\n<code>0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2</code>\n📊 MCap <b>$290K</b>  |  Liq $40K  |  $0.0002928\n🧠 Moni @theinkucat: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">DexScreener</a>  ·  <a href=\"https://x.com/theinkucat\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 12
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 16,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 29,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 80,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 122,
+    "length": 11
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 135,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 158,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 163,
+    "length": 11,
+    "url": "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 179,
+    "length": 7,
+    "url": "https://x.com/theinkucat"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 191,
+    "length": 4,
+    "url": "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 200,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "https://x.com/theinkucat",
+   "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+  ],
+  "link": "https://t.me/fckmehardplss/10112",
+  "parsed": {
+   "type": "entry",
+   "type_ru": "вход",
+   "first_line": "🆕 Inku the Cat #INKU  (INK)",
+   "project_name": "Inku the Cat",
+   "symbol_tag": "INKU",
+   "chain_label": "INK",
+   "ca_in_post": "0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$290K",
+   "mcap_usd": 290000.0,
+   "entry_mcap_text": null,
+   "entry_mcap_usd": null,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$40K",
+   "liq_usd": 40000.0,
+   "price_text": "$0.0002928",
+   "price_usd": 0.0002928,
+   "moni_account": "@theinkucat",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+   "timeframe": "5m",
+   "candle_ts": 1797855300,
+   "candle_utc": "2026-12-21 12:15:00",
+   "candle_match": "inside",
+   "open": 0.00029657151196714194,
+   "high": 0.000328806154893982,
+   "low": 0.00026820288574520195,
+   "close": 0.000328806154893982,
+   "volume_usd": 8781.200365217946,
+   "mcap_calc_close": 328806.15,
+   "mcap_calc_low": 268202.89,
+   "mcap_calc_high": 328806.15,
+   "mcap_post": 290000.0,
+   "mcap_dev_pct": 13.38,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.0002928,
+   "price_dev_pct": 12.3,
+   "implied_supply_from_post": 990437158,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10140,
+  "date_utc": "2026-12-21T17:42:53Z",
+  "date_kyiv": "2026-12-21 19:42:53",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 5,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "📉 DUMP -55% from peak  Inku the Cat #INKU (INK)\n0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\n📊 MCap $250K  (entry $288K, -13.4%)\n📈 Peak MCap $558K\n🧠 Moni @theinkucat: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  BasedBot",
+  "html": "📉 <b>DUMP -55% from peak</b>  <b>Inku the Cat</b> #INKU (INK)\n<code>0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2</code>\n📊 MCap <b>$250K</b>  (entry $288K, -13.4%)\n📈 Peak MCap $558K\n🧠 Moni @theinkucat: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">DexScreener</a>  ·  <a href=\"https://x.com/theinkucat\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 19
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 24,
+    "length": 12
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 37,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 49,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 100,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 156,
+    "length": 11
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 169,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 192,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 197,
+    "length": 11,
+    "url": "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 213,
+    "length": 7,
+    "url": "https://x.com/theinkucat"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 225,
+    "length": 4,
+    "url": "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 234,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "https://x.com/theinkucat",
+   "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+  ],
+  "link": "https://t.me/fckmehardplss/10140",
+  "parsed": {
+   "type": "dump",
+   "type_ru": "дамп",
+   "first_line": "📉 DUMP -55% from peak  Inku the Cat #INKU (INK)",
+   "project_name": "Inku the Cat",
+   "symbol_tag": "INKU",
+   "chain_label": "INK",
+   "ca_in_post": "0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": -55.0,
+   "pct_from_entry": -13.4,
+   "mcap_text": "$250K",
+   "mcap_usd": 250000.0,
+   "entry_mcap_text": "$288K",
+   "entry_mcap_usd": 288000.0,
+   "peak_mcap_text": "$558K",
+   "peak_mcap_usd": 558000.0,
+   "liq_text": null,
+   "liq_usd": null,
+   "price_text": null,
+   "price_usd": null,
+   "moni_account": "@theinkucat",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+   "timeframe": "5m",
+   "candle_ts": 1797874800,
+   "candle_utc": "2026-12-21 17:40:00",
+   "candle_match": "inside",
+   "open": 0.00033633072159394993,
+   "high": 0.000356980911692527,
+   "low": 0.000252400969791571,
+   "close": 0.00027137245784933795,
+   "volume_usd": 13919.04295971846,
+   "mcap_calc_close": 271372.46,
+   "mcap_calc_low": 252400.97,
+   "mcap_calc_high": 356980.91,
+   "mcap_post": 250000.0,
+   "mcap_dev_pct": 8.55,
+   "post_mcap_within_candle_range": false,
+   "price_post": null,
+   "price_dev_pct": null,
+   "implied_supply_from_post": null,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10158,
+  "date_utc": "2026-12-21T22:22:33Z",
+  "date_kyiv": "2026-12-22 00:22:33",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 6,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x2  Inku the Cat #INKU  (INK)\n0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\n📊 MCap $584K  (entry $288K, now x2.03)\n💧 Liq $58K  |  $0.000594\n🧠 Moni @theinkucat: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  BasedBot",
+  "html": "🚀 <b>x2</b>  <b>Inku the Cat</b> #INKU  (INK)\n<code>0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2</code>\n📊 MCap <b>$584K</b>  (entry $288K, now x2.03)\n💧 Liq $58K  |  $0.000594\n🧠 Moni @theinkucat: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">DexScreener</a>  ·  <a href=\"https://x.com/theinkucat\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 12
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 20,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 33,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 84,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 150,
+    "length": 11
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 163,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 186,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 191,
+    "length": 11,
+    "url": "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 207,
+    "length": 7,
+    "url": "https://x.com/theinkucat"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 219,
+    "length": 4,
+    "url": "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 228,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "https://x.com/theinkucat",
+   "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+  ],
+  "link": "https://t.me/fckmehardplss/10158",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x2  Inku the Cat #INKU  (INK)",
+   "project_name": "Inku the Cat",
+   "symbol_tag": "INKU",
+   "chain_label": "INK",
+   "ca_in_post": "0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "multiplier_level": "x2",
+   "multiplier_now": 2.03,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$584K",
+   "mcap_usd": 584000.0,
+   "entry_mcap_text": "$288K",
+   "entry_mcap_usd": 288000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$58K",
+   "liq_usd": 58000.0,
+   "price_text": "$0.000594",
+   "price_usd": 0.000594,
+   "moni_account": "@theinkucat",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+   "timeframe": "5m",
+   "candle_ts": 1797891600,
+   "candle_utc": "2026-12-21 22:20:00",
+   "candle_match": "inside",
+   "open": 0.000577124044476764,
+   "high": 0.000658224093393478,
+   "low": 0.00053426833059871,
+   "close": 0.0006582149562285689,
+   "volume_usd": 4900.999426233652,
+   "mcap_calc_close": 658214.96,
+   "mcap_calc_low": 534268.33,
+   "mcap_calc_high": 658224.09,
+   "mcap_post": 584000.0,
+   "mcap_dev_pct": 12.71,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.000594,
+   "price_dev_pct": 10.81,
+   "implied_supply_from_post": 983164983,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10161,
+  "date_utc": "2026-12-21T22:57:06Z",
+  "date_kyiv": "2026-12-22 00:57:06",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 4,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "📉 DUMP -50% from peak  Inku the Cat #INKU (INK)\n0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\n📊 MCap $425K  (entry $288K, +47.6%)\n📈 Peak MCap $850K\n🧠 Moni @theinkucat: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  BasedBot",
+  "html": "📉 <b>DUMP -50% from peak</b>  <b>Inku the Cat</b> #INKU (INK)\n<code>0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2</code>\n📊 MCap <b>$425K</b>  (entry $288K, +47.6%)\n📈 Peak MCap $850K\n🧠 Moni @theinkucat: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">DexScreener</a>  ·  <a href=\"https://x.com/theinkucat\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 19
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 24,
+    "length": 12
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 37,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 49,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 100,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 156,
+    "length": 11
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 169,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 192,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 197,
+    "length": 11,
+    "url": "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 213,
+    "length": 7,
+    "url": "https://x.com/theinkucat"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 225,
+    "length": 4,
+    "url": "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 234,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "https://x.com/theinkucat",
+   "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+  ],
+  "link": "https://t.me/fckmehardplss/10161",
+  "parsed": {
+   "type": "dump",
+   "type_ru": "дамп",
+   "first_line": "📉 DUMP -50% from peak  Inku the Cat #INKU (INK)",
+   "project_name": "Inku the Cat",
+   "symbol_tag": "INKU",
+   "chain_label": "INK",
+   "ca_in_post": "0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": -50.0,
+   "pct_from_entry": 47.6,
+   "mcap_text": "$425K",
+   "mcap_usd": 425000.0,
+   "entry_mcap_text": "$288K",
+   "entry_mcap_usd": 288000.0,
+   "peak_mcap_text": "$850K",
+   "peak_mcap_usd": 850000.0,
+   "liq_text": null,
+   "liq_usd": null,
+   "price_text": null,
+   "price_usd": null,
+   "moni_account": "@theinkucat",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+   "timeframe": "5m",
+   "candle_ts": 1797893700,
+   "candle_utc": "2026-12-21 22:55:00",
+   "candle_match": "inside",
+   "open": 0.000504605524798506,
+   "high": 0.000506084324206579,
+   "low": 0.00037814255057853495,
+   "close": 0.000400245033066184,
+   "volume_usd": 7332.542145656618,
+   "mcap_calc_close": 400245.03,
+   "mcap_calc_low": 378142.55,
+   "mcap_calc_high": 506084.32,
+   "mcap_post": 425000.0,
+   "mcap_dev_pct": -5.82,
+   "post_mcap_within_candle_range": true,
+   "price_post": null,
+   "price_dev_pct": null,
+   "implied_supply_from_post": null,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10239,
+  "date_utc": "2026-12-22T16:33:55Z",
+  "date_kyiv": "2026-12-22 18:33:55",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 4,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x4  Inku the Cat #INKU  (INK)\n0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\n📊 MCap $1.16M  (entry $287K, now x4.05)\n💧 Liq $82K  |  $0.001187\n🧠 Moni @theinkucat: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  BasedBot",
+  "html": "🚀 <b>x4</b>  <b>Inku the Cat</b> #INKU  (INK)\n<code>0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2</code>\n📊 MCap <b>$1.16M</b>  (entry $287K, now x4.05)\n💧 Liq $82K  |  $0.001187\n🧠 Moni @theinkucat: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">DexScreener</a>  ·  <a href=\"https://x.com/theinkucat\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 12
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 20,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 33,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 84,
+    "length": 6
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 151,
+    "length": 11
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 164,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 187,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 192,
+    "length": 11,
+    "url": "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 208,
+    "length": 7,
+    "url": "https://x.com/theinkucat"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 220,
+    "length": 4,
+    "url": "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 229,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "https://x.com/theinkucat",
+   "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+  ],
+  "link": "https://t.me/fckmehardplss/10239",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x4  Inku the Cat #INKU  (INK)",
+   "project_name": "Inku the Cat",
+   "symbol_tag": "INKU",
+   "chain_label": "INK",
+   "ca_in_post": "0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "multiplier_level": "x4",
+   "multiplier_now": 4.05,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$1.16M",
+   "mcap_usd": 1160000.0,
+   "entry_mcap_text": "$287K",
+   "entry_mcap_usd": 287000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$82K",
+   "liq_usd": 82000.0,
+   "price_text": "$0.001187",
+   "price_usd": 0.001187,
+   "moni_account": "@theinkucat",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+   "timeframe": "5m",
+   "candle_ts": 1797957000,
+   "candle_utc": "2026-12-22 16:30:00",
+   "candle_match": "inside",
+   "open": 0.0009343361150147618,
+   "high": 0.00118821820467175,
+   "low": 0.0009343361150147618,
+   "close": 0.00118821820467175,
+   "volume_usd": 4547.944582570552,
+   "mcap_calc_close": 1188218.2,
+   "mcap_calc_low": 934336.12,
+   "mcap_calc_high": 1188218.2,
+   "mcap_post": 1160000.0,
+   "mcap_dev_pct": 2.43,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.001187,
+   "price_dev_pct": 0.1,
+   "implied_supply_from_post": 977253580,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10385,
+  "date_utc": "2026-12-24T08:46:56Z",
+  "date_kyiv": "2026-12-24 10:46:56",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 4,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "📉 DUMP -53% from peak  Inku the Cat #INKU (INK)\n0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\n📊 MCap $902K  (entry $285K, +216.4%)\n📈 Peak MCap $1.91M\n🧠 Moni @theinkucat: 18 (Stealth) · смартов: 2\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  BasedBot",
+  "html": "📉 <b>DUMP -53% from peak</b>  <b>Inku the Cat</b> #INKU (INK)\n<code>0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2</code>\n📊 MCap <b>$902K</b>  (entry $285K, +216.4%)\n📈 Peak MCap $1.91M\n🧠 Moni @theinkucat: <b>18</b> (Stealth) · смартов: <b>2</b>\n🔗 <a href=\"https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">DexScreener</a>  ·  <a href=\"https://x.com/theinkucat\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 19
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 24,
+    "length": 12
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 37,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 49,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 100,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 158,
+    "length": 11
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 171,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 195,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 200,
+    "length": 11,
+    "url": "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 216,
+    "length": 7,
+    "url": "https://x.com/theinkucat"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 228,
+    "length": 4,
+    "url": "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 237,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "https://x.com/theinkucat",
+   "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+  ],
+  "link": "https://t.me/fckmehardplss/10385",
+  "parsed": {
+   "type": "dump",
+   "type_ru": "дамп",
+   "first_line": "📉 DUMP -53% from peak  Inku the Cat #INKU (INK)",
+   "project_name": "Inku the Cat",
+   "symbol_tag": "INKU",
+   "chain_label": "INK",
+   "ca_in_post": "0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": -53.0,
+   "pct_from_entry": 216.4,
+   "mcap_text": "$902K",
+   "mcap_usd": 902000.0,
+   "entry_mcap_text": "$285K",
+   "entry_mcap_usd": 285000.0,
+   "peak_mcap_text": "$1.91M",
+   "peak_mcap_usd": 1910000.0,
+   "liq_text": null,
+   "liq_usd": null,
+   "price_text": null,
+   "price_usd": null,
+   "moni_account": "@theinkucat",
+   "moni_score": 18,
+   "moni_level": "Stealth",
+   "smarts": 2
+  },
+  "gt_check": {
+   "pool": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+   "timeframe": "5m",
+   "candle_ts": 1798101900,
+   "candle_utc": "2026-12-24 08:45:00",
+   "candle_match": "inside",
+   "open": 0.00109288298676011,
+   "high": 0.0010934780946903998,
+   "low": 0.0009229009947465409,
+   "close": 0.00105816303000099,
+   "volume_usd": 10922.377170284331,
+   "mcap_calc_close": 1058163.03,
+   "mcap_calc_low": 922900.99,
+   "mcap_calc_high": 1093478.09,
+   "mcap_post": 902000.0,
+   "mcap_dev_pct": 17.31,
+   "post_mcap_within_candle_range": false,
+   "price_post": null,
+   "price_dev_pct": null,
+   "implied_supply_from_post": null,
+   "over_15pct": true
+  }
+ },
+ {
+  "message_id": 10396,
+  "date_utc": "2026-12-24T10:27:04Z",
+  "date_kyiv": "2026-12-24 12:27:04",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 4,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x8  Inku the Cat #INKU  (INK)\n0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\n📊 MCap $2.29M  (entry $285K, now x8.02)\n💧 Liq $120K  |  $0.002349\n🧠 Moni @theinkucat: 18 (Stealth) · смартов: 2\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  BasedBot",
+  "html": "🚀 <b>x8</b>  <b>Inku the Cat</b> #INKU  (INK)\n<code>0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2</code>\n📊 MCap <b>$2.29M</b>  (entry $285K, now x8.02)\n💧 Liq $120K  |  $0.002349\n🧠 Moni @theinkucat: <b>18</b> (Stealth) · смартов: <b>2</b>\n🔗 <a href=\"https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">DexScreener</a>  ·  <a href=\"https://x.com/theinkucat\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 12
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 20,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 33,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 84,
+    "length": 6
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 152,
+    "length": 11
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 165,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 189,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 194,
+    "length": 11,
+    "url": "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 210,
+    "length": 7,
+    "url": "https://x.com/theinkucat"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 222,
+    "length": 4,
+    "url": "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 231,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "https://x.com/theinkucat",
+   "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+  ],
+  "link": "https://t.me/fckmehardplss/10396",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x8  Inku the Cat #INKU  (INK)",
+   "project_name": "Inku the Cat",
+   "symbol_tag": "INKU",
+   "chain_label": "INK",
+   "ca_in_post": "0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "multiplier_level": "x8",
+   "multiplier_now": 8.02,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$2.29M",
+   "mcap_usd": 2290000.0,
+   "entry_mcap_text": "$285K",
+   "entry_mcap_usd": 285000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$120K",
+   "liq_usd": 120000.0,
+   "price_text": "$0.002349",
+   "price_usd": 0.002349,
+   "moni_account": "@theinkucat",
+   "moni_score": 18,
+   "moni_level": "Stealth",
+   "smarts": 2
+  },
+  "gt_check": {
+   "pool": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+   "timeframe": "5m",
+   "candle_ts": 1798107900,
+   "candle_utc": "2026-12-24 10:25:00",
+   "candle_match": "inside",
+   "open": 0.00219101364793892,
+   "high": 0.00249480867441171,
+   "low": 0.00219101364793892,
+   "close": 0.0024034453071538997,
+   "volume_usd": 11724.218167197901,
+   "mcap_calc_close": 2403445.31,
+   "mcap_calc_low": 2191013.65,
+   "mcap_calc_high": 2494808.67,
+   "mcap_post": 2290000.0,
+   "mcap_dev_pct": 4.95,
+   "post_mcap_within_candle_range": true,
+   "price_post": 0.002349,
+   "price_dev_pct": 2.32,
+   "implied_supply_from_post": 974882929,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10490,
+  "date_utc": "2026-12-25T12:54:56Z",
+  "date_kyiv": "2026-12-25 14:54:56",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 2,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x16  Inku the Cat #INKU  (INK)\n0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\n📊 MCap $4.56M  (entry $285K, now x16.02)\n💧 Liq $172K  |  $0.004692\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  BasedBot",
+  "html": "🚀 <b>x16</b>  <b>Inku the Cat</b> #INKU  (INK)\n<code>0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2</code>\n📊 MCap <b>$4.56M</b>  (entry $285K, now x16.02)\n💧 Liq $172K  |  $0.004692\n🔗 <a href=\"https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">DexScreener</a>  ·  <a href=\"https://x.com/theinkucat\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 3
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 8,
+    "length": 12
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 21,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 34,
+    "length": 42
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 85,
+    "length": 6
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 149,
+    "length": 11,
+    "url": "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 165,
+    "length": 7,
+    "url": "https://x.com/theinkucat"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 177,
+    "length": 4,
+    "url": "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 186,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "https://x.com/theinkucat",
+   "https://fomo.family/tokens/ink/0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2?r=DiMetelnuy&source=share_link",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2"
+  ],
+  "link": "https://t.me/fckmehardplss/10490",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x16  Inku the Cat #INKU  (INK)",
+   "project_name": "Inku the Cat",
+   "symbol_tag": "INKU",
+   "chain_label": "INK",
+   "ca_in_post": "0x48041f42f403dBB5deF3Da39F03f444fdF89C3B2",
+   "multiplier_level": "x16",
+   "multiplier_now": 16.02,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$4.56M",
+   "mcap_usd": 4560000.0,
+   "entry_mcap_text": "$285K",
+   "entry_mcap_usd": 285000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$172K",
+   "liq_usd": 172000.0,
+   "price_text": "$0.004692",
+   "price_usd": 0.004692,
+   "moni_account": null,
+   "moni_score": null,
+   "moni_level": null,
+   "smarts": null
+  },
+  "gt_check": {
+   "pool": "0x677d2a3036c46a2693ac0c564b2d4777d70aec8b42a2543590c38b5c1a5a423b",
+   "timeframe": "5m",
+   "candle_ts": 1798203000,
+   "candle_utc": "2026-12-25 12:50:00",
+   "candle_match": "inside",
+   "open": 0.0046548389489285795,
+   "high": 0.00469420545432414,
+   "low": 0.004645277812298579,
+   "close": 0.0046505653804126395,
+   "volume_usd": 3048.075080757807,
+   "mcap_calc_close": 4650565.38,
+   "mcap_calc_low": 4645277.81,
+   "mcap_calc_high": 4694205.45,
+   "mcap_post": 4560000.0,
+   "mcap_dev_pct": 1.99,
+   "post_mcap_within_candle_range": false,
+   "price_post": 0.004692,
+   "price_dev_pct": -0.88,
+   "implied_supply_from_post": 971867008,
+   "over_15pct": false
+  }
+ }
+]
