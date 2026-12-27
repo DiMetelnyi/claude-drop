@@ -1,0 +1,717 @@
+[
+ {
+  "message_id": 10095,
+  "date_utc": "2026-12-21T05:47:52Z",
+  "date_kyiv": "2026-12-21 07:47:52",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 5,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🆕 Litterbook #LITT  (Solana)\n6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\n📊 MCap $26K  |  Liq $9K  |  $2.65e-05\n🧠 Moni @LitterBookApp: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🆕 <b>Litterbook</b> #LITT  (Solana)\n<code>6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump</code>\n📊 MCap <b>$26K</b>  |  Liq $9K  |  $2.65e-05\n🧠 Moni @LitterBookApp: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">DexScreener</a>  ·  <a href=\"https://x.com/LitterBookApp\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 10
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 14,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 30,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 83,
+    "length": 4
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 122,
+    "length": 14
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 138,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 161,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 166,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 182,
+    "length": 7,
+    "url": "https://x.com/LitterBookApp"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 194,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 203,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 212,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "https://x.com/LitterBookApp",
+   "https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10095",
+  "parsed": {
+   "type": "entry",
+   "type_ru": "вход",
+   "first_line": "🆕 Litterbook #LITT  (Solana)",
+   "project_name": "Litterbook",
+   "symbol_tag": "LITT",
+   "chain_label": "Solana",
+   "ca_in_post": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$26K",
+   "mcap_usd": 26000.0,
+   "entry_mcap_text": null,
+   "entry_mcap_usd": null,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$9K",
+   "liq_usd": 9000.0,
+   "price_text": "$2.65e-05",
+   "price_usd": 2.65e-05,
+   "moni_account": "@LitterBookApp",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+   "timeframe": "5m",
+   "candle_ts": 1797831900,
+   "candle_utc": "2026-12-21 05:45:00",
+   "candle_match": "inside",
+   "open": 2.534213239335585e-05,
+   "high": 2.7768541892663597e-05,
+   "low": 2.4461718410068422e-05,
+   "close": 2.5919051193446557e-05,
+   "volume_usd": 2590.8712036922075,
+   "mcap_calc_close": 24863.13,
+   "mcap_calc_low": 23465.17,
+   "mcap_calc_high": 26637.27,
+   "mcap_post": 26000.0,
+   "mcap_dev_pct": -4.37,
+   "post_mcap_within_candle_range": true,
+   "price_post": 2.65e-05,
+   "price_dev_pct": -2.19,
+   "implied_supply_from_post": 981132075,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10097,
+  "date_utc": "2026-12-21T05:54:48Z",
+  "date_kyiv": "2026-12-21 07:54:48",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 6,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "📉 DUMP -52% from peak  Litterbook #LITT (Solana)\n6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\n📊 MCap $13K  (entry $26K, -51.5%)\n📈 Peak MCap $26K\n🧠 Moni @LitterBookApp: 0 (Stealth) · смартов: 0\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "📉 <b>DUMP -52% from peak</b>  <b>Litterbook</b> #LITT (Solana)\n<code>6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump</code>\n📊 MCap <b>$13K</b>  (entry $26K, -51.5%)\n📈 Peak MCap $26K\n🧠 Moni @LitterBookApp: <b>0</b> (Stealth) · смартов: <b>0</b>\n🔗 <a href=\"https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">DexScreener</a>  ·  <a href=\"https://x.com/LitterBookApp\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 19
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 24,
+    "length": 10
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 35,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 50,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 103,
+    "length": 4
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 156,
+    "length": 14
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 172,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 195,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 200,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 216,
+    "length": 7,
+    "url": "https://x.com/LitterBookApp"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 228,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 237,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 246,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "https://x.com/LitterBookApp",
+   "https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10097",
+  "parsed": {
+   "type": "dump",
+   "type_ru": "дамп",
+   "first_line": "📉 DUMP -52% from peak  Litterbook #LITT (Solana)",
+   "project_name": "Litterbook",
+   "symbol_tag": "LITT",
+   "chain_label": "Solana",
+   "ca_in_post": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "multiplier_level": null,
+   "multiplier_now": null,
+   "dump_pct_from_peak": -52.0,
+   "pct_from_entry": -51.5,
+   "mcap_text": "$13K",
+   "mcap_usd": 13000.0,
+   "entry_mcap_text": "$26K",
+   "entry_mcap_usd": 26000.0,
+   "peak_mcap_text": "$26K",
+   "peak_mcap_usd": 26000.0,
+   "liq_text": null,
+   "liq_usd": null,
+   "price_text": null,
+   "price_usd": null,
+   "moni_account": "@LitterBookApp",
+   "moni_score": 0,
+   "moni_level": "Stealth",
+   "smarts": 0
+  },
+  "gt_check": {
+   "pool": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+   "timeframe": "5m",
+   "candle_ts": 1797832200,
+   "candle_utc": "2026-12-21 05:50:00",
+   "candle_match": "inside",
+   "open": 2.5919051193446557e-05,
+   "high": 2.730505200878228e-05,
+   "low": 1.2369334134640024e-05,
+   "close": 1.2613142949226623e-05,
+   "volume_usd": 2436.9237574899157,
+   "mcap_calc_close": 12099.29,
+   "mcap_calc_low": 11865.42,
+   "mcap_calc_high": 26192.67,
+   "mcap_post": 13000.0,
+   "mcap_dev_pct": -6.93,
+   "post_mcap_within_candle_range": true,
+   "price_post": null,
+   "price_dev_pct": null,
+   "implied_supply_from_post": null,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10365,
+  "date_utc": "2026-12-24T02:56:07Z",
+  "date_kyiv": "2026-12-24 04:56:07",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 3,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x2  Litterbook #LITT  (Solana)\n6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\n📊 MCap $55K  (entry $26K, now x2.06)\n💧 Liq $14K  |  $5.463e-05\n🧠 Moni @LitterBookApp: 9 (Stealth) · смартов: 1\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x2</b>  <b>Litterbook</b> #LITT  (Solana)\n<code>6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump</code>\n📊 MCap <b>$55K</b>  (entry $26K, now x2.06)\n💧 Liq $14K  |  $5.463e-05\n🧠 Moni @LitterBookApp: <b>9</b> (Stealth) · смартов: <b>1</b>\n🔗 <a href=\"https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">DexScreener</a>  ·  <a href=\"https://x.com/LitterBookApp\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 10
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 18,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 34,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 87,
+    "length": 4
+   },
+   {
+    "type": "MessageEntityMention",
+    "offset": 152,
+    "length": 14
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 168,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 191,
+    "length": 1
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 196,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 212,
+    "length": 7,
+    "url": "https://x.com/LitterBookApp"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 224,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 233,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 242,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "https://x.com/LitterBookApp",
+   "https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10365",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x2  Litterbook #LITT  (Solana)",
+   "project_name": "Litterbook",
+   "symbol_tag": "LITT",
+   "chain_label": "Solana",
+   "ca_in_post": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "multiplier_level": "x2",
+   "multiplier_now": 2.06,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$55K",
+   "mcap_usd": 55000.0,
+   "entry_mcap_text": "$26K",
+   "entry_mcap_usd": 26000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$14K",
+   "liq_usd": 14000.0,
+   "price_text": "$5.463e-05",
+   "price_usd": 5.463e-05,
+   "moni_account": "@LitterBookApp",
+   "moni_score": 9,
+   "moni_level": "Stealth",
+   "smarts": 1
+  },
+  "gt_check": {
+   "pool": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+   "timeframe": "5m",
+   "candle_ts": 1798080900,
+   "candle_utc": "2026-12-24 02:55:00",
+   "candle_match": "inside",
+   "open": 5.361681577812527e-05,
+   "high": 5.415147451870296e-05,
+   "low": 5.308075687693471e-05,
+   "close": 5.308075687693471e-05,
+   "volume_usd": 85.64241259239736,
+   "mcap_calc_close": 50918.29,
+   "mcap_calc_low": 50918.29,
+   "mcap_calc_high": 51945.39,
+   "mcap_post": 55000.0,
+   "mcap_dev_pct": -7.42,
+   "post_mcap_within_candle_range": false,
+   "price_post": 5.463e-05,
+   "price_dev_pct": -2.84,
+   "implied_supply_from_post": 1006772835,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10468,
+  "date_utc": "2026-12-25T08:05:49Z",
+  "date_kyiv": "2026-12-25 10:05:49",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 5,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x4  Litterbook #LITT  (Solana)\n6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\n📊 MCap $107K  (entry $26K, now x4.03)\n💧 Liq $21K  |  $0.0001068\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x4</b>  <b>Litterbook</b> #LITT  (Solana)\n<code>6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump</code>\n📊 MCap <b>$107K</b>  (entry $26K, now x4.03)\n💧 Liq $21K  |  $0.0001068\n🔗 <a href=\"https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">DexScreener</a>  ·  <a href=\"https://x.com/LitterBookApp\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 10
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 18,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 34,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 87,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 148,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 164,
+    "length": 7,
+    "url": "https://x.com/LitterBookApp"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 176,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 185,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 194,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "https://x.com/LitterBookApp",
+   "https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10468",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x4  Litterbook #LITT  (Solana)",
+   "project_name": "Litterbook",
+   "symbol_tag": "LITT",
+   "chain_label": "Solana",
+   "ca_in_post": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "multiplier_level": "x4",
+   "multiplier_now": 4.03,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$107K",
+   "mcap_usd": 107000.0,
+   "entry_mcap_text": "$26K",
+   "entry_mcap_usd": 26000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$21K",
+   "liq_usd": 21000.0,
+   "price_text": "$0.0001068",
+   "price_usd": 0.0001068,
+   "moni_account": null,
+   "moni_score": null,
+   "moni_level": null,
+   "smarts": null
+  },
+  "gt_check": {
+   "pool": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+   "timeframe": "5m",
+   "candle_ts": 1798185900,
+   "candle_utc": "2026-12-25 08:05:00",
+   "candle_match": "inside",
+   "open": 0.00010258819658029909,
+   "high": 0.00010597115243230423,
+   "low": 0.00010258819658029909,
+   "close": 0.00010597115243230423,
+   "volume_usd": 226.5833867494714,
+   "mcap_calc_close": 101653.97,
+   "mcap_calc_low": 98408.83,
+   "mcap_calc_high": 101653.97,
+   "mcap_post": 107000.0,
+   "mcap_dev_pct": -5.0,
+   "post_mcap_within_candle_range": false,
+   "price_post": 0.0001068,
+   "price_dev_pct": -0.78,
+   "implied_supply_from_post": 1001872659,
+   "over_15pct": false
+  }
+ },
+ {
+  "message_id": 10624,
+  "date_utc": "2026-12-27T04:55:02Z",
+  "date_kyiv": "2026-12-27 06:55:02",
+  "edit_date_utc": null,
+  "edit_date_kyiv": null,
+  "reply_to": null,
+  "views": 3,
+  "forwards": 0,
+  "post_author": null,
+  "via_bot_id": null,
+  "grouped_id": null,
+  "media": null,
+  "matched_by": [
+   "ca_in_text",
+   "ca_in_url",
+   "hashtag"
+  ],
+  "text": "🚀 x8  Litterbook #LITT  (Solana)\n6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\n📊 MCap $212K  (entry $26K, now x8.00)\n💧 Liq $29K  |  $0.000212\n👥 2 our smarts\n🔗 DexScreener  ·  Twitter  ·  fomo  ·  gmgn  ·  BasedBot",
+  "html": "🚀 <b>x8</b>  <b>Litterbook</b> #LITT  (Solana)\n<code>6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump</code>\n📊 MCap <b>$212K</b>  (entry $26K, now x8.00)\n💧 Liq $29K  |  $0.000212\n👥 2 our smarts\n🔗 <a href=\"https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">DexScreener</a>  ·  <a href=\"https://x.com/LitterBookApp\">Twitter</a>  ·  <a href=\"https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&amp;source=share_link\">fomo</a>  ·  <a href=\"https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">gmgn</a>  ·  <a href=\"https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump\">BasedBot</a>",
+  "entities": [
+   {
+    "type": "MessageEntityBold",
+    "offset": 3,
+    "length": 2
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 7,
+    "length": 10
+   },
+   {
+    "type": "MessageEntityHashtag",
+    "offset": 18,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityCode",
+    "offset": 34,
+    "length": 44
+   },
+   {
+    "type": "MessageEntityBold",
+    "offset": 87,
+    "length": 5
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 163,
+    "length": 11,
+    "url": "https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 179,
+    "length": 7,
+    "url": "https://x.com/LitterBookApp"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 191,
+    "length": 4,
+    "url": "https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&source=share_link"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 200,
+    "length": 4,
+    "url": "https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   },
+   {
+    "type": "MessageEntityTextUrl",
+    "offset": 209,
+    "length": 8,
+    "url": "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+   }
+  ],
+  "urls": [
+   "https://dexscreener.com/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "https://x.com/LitterBookApp",
+   "https://fomo.family/tokens/solana/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump?r=DiMetelnuy&source=share_link",
+   "https://gmgn.ai/sol/token/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "https://t.me/based_eth_bot?start=r_DiMetelnuy_b_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump"
+  ],
+  "link": "https://t.me/fckmehardplss/10624",
+  "parsed": {
+   "type": "multiplier",
+   "type_ru": "апдейт множителя",
+   "first_line": "🚀 x8  Litterbook #LITT  (Solana)",
+   "project_name": "Litterbook",
+   "symbol_tag": "LITT",
+   "chain_label": "Solana",
+   "ca_in_post": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "multiplier_level": "x8",
+   "multiplier_now": 8.0,
+   "dump_pct_from_peak": null,
+   "pct_from_entry": null,
+   "mcap_text": "$212K",
+   "mcap_usd": 212000.0,
+   "entry_mcap_text": "$26K",
+   "entry_mcap_usd": 26000.0,
+   "peak_mcap_text": null,
+   "peak_mcap_usd": null,
+   "liq_text": "$29K",
+   "liq_usd": 29000.0,
+   "price_text": "$0.000212",
+   "price_usd": 0.000212,
+   "moni_account": null,
+   "moni_score": null,
+   "moni_level": null,
+   "smarts": null
+  },
+  "gt_check": {
+   "pool": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+   "timeframe": "5m",
+   "candle_ts": 1798347300,
+   "candle_utc": "2026-12-27 04:55:00",
+   "candle_match": "inside",
+   "open": 0.0002107636801322674,
+   "high": 0.0002166495978786834,
+   "low": 0.0002107636801322674,
+   "close": 0.00021468188989846653,
+   "volume_usd": 820.700174895295,
+   "mcap_calc_close": 205935.92,
+   "mcap_calc_low": 202177.33,
+   "mcap_calc_high": 207823.46,
+   "mcap_post": 212000.0,
+   "mcap_dev_pct": -2.86,
+   "post_mcap_within_candle_range": false,
+   "price_post": 0.000212,
+   "price_dev_pct": 1.27,
+   "implied_supply_from_post": 1000000000,
+   "over_15pct": false
+  }
+ }
+]

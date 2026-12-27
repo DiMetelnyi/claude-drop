@@ -1,0 +1,443 @@
+{
+ "main_pool": {
+  "address": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+  "name": "LITT / SOL",
+  "dex": "pumpswap",
+  "base_token": "solana_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+  "quote_token": "solana_So11111111111111111111111111111111111111112",
+  "pool_created_at": "2026-12-21T05:45:57Z",
+  "reserve_in_usd": 33611.1293,
+  "base_token_price_usd": "0.0002776882874",
+  "quote_token_price_usd": "60.521300372824167344011911557661114870003572495",
+  "fdv_usd": "266375.484641543",
+  "market_cap_usd": null,
+  "volume_usd_h24": "28219.0491542444",
+  "dexscreener_labels": null
+ },
+ "first_post_pool_from_tracker": {
+  "address": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+  "found_in_gt_pools": true,
+  "same_as_main": true,
+  "same_as_max_reserve_among_pros_base_pools": true,
+  "tracker_log": "2026-12-21 05:47:52 UTC «Перша ціна LITT (Solana): $2.65e-05  liq=$9475  пул=HXnpgob9jA...»; pair_address в price_tracker_state.json тот же, смен пула в журнале нет"
+ },
+ "migration": {
+  "migrated": true,
+  "migrated_at_utc": "2026-12-21T05:45:57Z",
+  "migrated_at_kyiv": "2026-12-21 07:45:57",
+  "from_pool": {
+   "address": "GgB9pfB33mdv18nBVr9hhNnrEezc2U5nZHzKuvLcHQqK",
+   "name": "LITT / SOL",
+   "dex": "pump-fun",
+   "base_token": "solana_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "quote_token": "solana_So11111111111111111111111111111111111111112",
+   "pool_created_at": "2026-12-21T01:59:58Z",
+   "reserve_in_usd": 0.0,
+   "base_token_price_usd": "0.00002428922721",
+   "quote_token_price_usd": "59.1236262104",
+   "fdv_usd": "23299.7031993091",
+   "market_cap_usd": null,
+   "volume_usd_h24": "0.0"
+  },
+  "to_pool_address": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+  "curve_last_candle_1m_utc": null,
+  "main_pool_first_candle_1m_utc": null,
+  "migrated_between_first_post_and_now": false,
+  "main_pool_created_before_first_post": true,
+  "bonding_curve_pools_in_gt": [
+   {
+    "address": "GgB9pfB33mdv18nBVr9hhNnrEezc2U5nZHzKuvLcHQqK",
+    "name": "LITT / SOL",
+    "dex": "pump-fun",
+    "base_token": "solana_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+    "quote_token": "solana_So11111111111111111111111111111111111111112",
+    "pool_created_at": "2026-12-21T01:59:58Z",
+    "reserve_in_usd": 0.0,
+    "base_token_price_usd": "0.00002428922721",
+    "quote_token_price_usd": "59.1236262104",
+    "fdv_usd": "23299.7031993091",
+    "market_cap_usd": null,
+    "volume_usd_h24": "0.0"
+   }
+  ],
+  "note": "Кривая pump.fun -> PumpSwap. Время миграции = pool_created_at пула PumpSwap, совпадает с launchpad_details.completed_at (GeckoTerminal) и pairCreatedAt (DexScreener). Миграция прошла за 1 мин 55 с до первого поста, весь колл шёл в пуле PumpSwap. Минутные свечи не выгружались (от карточки больше 3 суток), поэтому поля *_1m_utc = null."
+ },
+ "pools": [
+  {
+   "address": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+   "name": "LITT / SOL",
+   "dex": "pumpswap",
+   "base_token": "solana_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "quote_token": "solana_So11111111111111111111111111111111111111112",
+   "pool_created_at": "2026-12-21T05:45:57Z",
+   "reserve_in_usd": 33611.1293,
+   "base_token_price_usd": "0.0002776882874",
+   "quote_token_price_usd": "60.521300372824167344011911557661114870003572495",
+   "fdv_usd": "266375.484641543",
+   "market_cap_usd": null,
+   "volume_usd_h24": "28219.0491542444"
+  },
+  {
+   "address": "Az7oXYzd3zdsvffPmPhSXTL9WHoJj3hw5ELr9YjusQQK",
+   "name": "LITT / SOL",
+   "dex": "raydium",
+   "base_token": "solana_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "quote_token": "solana_So11111111111111111111111111111111111111112",
+   "pool_created_at": "2026-12-23T20:52:10Z",
+   "reserve_in_usd": 4512.8303,
+   "base_token_price_usd": "0.0002800440867",
+   "quote_token_price_usd": "60.521300372824167344011911557661114870003572495",
+   "fdv_usd": "268635.310528084",
+   "market_cap_usd": null,
+   "volume_usd_h24": "5141.6916083769"
+  },
+  {
+   "address": "GgB9pfB33mdv18nBVr9hhNnrEezc2U5nZHzKuvLcHQqK",
+   "name": "LITT / SOL",
+   "dex": "pump-fun",
+   "base_token": "solana_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "quote_token": "solana_So11111111111111111111111111111111111111112",
+   "pool_created_at": "2026-12-21T01:59:58Z",
+   "reserve_in_usd": 0.0,
+   "base_token_price_usd": "0.00002428922721",
+   "quote_token_price_usd": "59.1236262104",
+   "fdv_usd": "23299.7031993091",
+   "market_cap_usd": null,
+   "volume_usd_h24": "0.0"
+  }
+ ],
+ "fetched_at_utc": "2026-12-27T13:06:53Z",
+ "response": {
+  "data": [
+   {
+    "id": "solana_HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0002776882874",
+     "base_token_price_native_currency": "0.00000457756132846787",
+     "quote_token_price_usd": "60.521300372824167344011911557661114870003572495",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000004577561328",
+     "quote_token_price_base_token": "218456.931156989",
+     "address": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+     "name": "LITT / SOL",
+     "pool_created_at": "2026-12-21T05:45:57Z",
+     "token_price_usd": "0.0002776882874",
+     "fdv_usd": "266375.484641543",
+     "market_cap_usd": null,
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "5.407",
+      "m30": "6.769",
+      "h1": "6.93",
+      "h6": "24.86",
+      "h24": "113.58"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 1,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      },
+      "m15": {
+       "buys": 12,
+       "sells": 5,
+       "buyers": 5,
+       "sellers": 5,
+       "unique_traders": 10
+      },
+      "m30": {
+       "buys": 13,
+       "sells": 5,
+       "buyers": 5,
+       "sellers": 5,
+       "unique_traders": 10
+      },
+      "h1": {
+       "buys": 17,
+       "sells": 5,
+       "buyers": 6,
+       "sellers": 5,
+       "unique_traders": 11
+      },
+      "h6": {
+       "buys": 66,
+       "sells": 49,
+       "buyers": 31,
+       "sellers": 36,
+       "unique_traders": 60
+      },
+      "h24": {
+       "buys": 659,
+       "sells": 297,
+       "buyers": 159,
+       "sellers": 129,
+       "unique_traders": 200
+      }
+     },
+     "volume_usd": {
+      "m5": "30.7383168494",
+      "m15": "811.9000578781",
+      "m30": "820.6255283351",
+      "h1": "836.3251528083",
+      "h6": "5915.1103149668",
+      "h24": "28219.0491542444"
+     },
+     "reserve_in_usd": "33611.1293"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "pumpswap",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_Az7oXYzd3zdsvffPmPhSXTL9WHoJj3hw5ELr9YjusQQK",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.0002800440867",
+     "base_token_price_native_currency": "0.00000457756132846787",
+     "quote_token_price_usd": "60.521300372824167344011911557661114870003572495",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.000004577561328",
+     "quote_token_price_base_token": "218456.931156989",
+     "address": "Az7oXYzd3zdsvffPmPhSXTL9WHoJj3hw5ELr9YjusQQK",
+     "name": "LITT / SOL",
+     "pool_created_at": "2026-12-23T20:52:10Z",
+     "token_price_usd": "0.0002800440867",
+     "fdv_usd": "268635.310528084",
+     "market_cap_usd": null,
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "5.352",
+      "m30": "6.769",
+      "h1": "7.35",
+      "h6": "24.86",
+      "h24": "112.78"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 1,
+       "sells": 0,
+       "buyers": 1,
+       "sellers": 0,
+       "unique_traders": 1
+      },
+      "m15": {
+       "buys": 13,
+       "sells": 2,
+       "buyers": 7,
+       "sellers": 2,
+       "unique_traders": 9
+      },
+      "m30": {
+       "buys": 14,
+       "sells": 2,
+       "buyers": 7,
+       "sellers": 2,
+       "unique_traders": 9
+      },
+      "h1": {
+       "buys": 17,
+       "sells": 2,
+       "buyers": 7,
+       "sellers": 2,
+       "unique_traders": 9
+      },
+      "h6": {
+       "buys": 48,
+       "sells": 25,
+       "buyers": 27,
+       "sellers": 24,
+       "unique_traders": 47
+      },
+      "h24": {
+       "buys": 436,
+       "sells": 180,
+       "buyers": 110,
+       "sellers": 89,
+       "unique_traders": 151
+      }
+     },
+     "volume_usd": {
+      "m5": "4.0202139227",
+      "m15": "81.3850028792",
+      "m30": "82.521702905",
+      "h1": "84.5749384225",
+      "h6": "821.6734696071",
+      "h24": "5141.6916083769"
+     },
+     "reserve_in_usd": "4512.8303"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "raydium",
+       "type": "dex"
+      }
+     }
+    }
+   },
+   {
+    "id": "solana_GgB9pfB33mdv18nBVr9hhNnrEezc2U5nZHzKuvLcHQqK",
+    "type": "pool",
+    "attributes": {
+     "base_token_price_usd": "0.00002428922721",
+     "base_token_price_native_currency": "0.000000403298922857374",
+     "quote_token_price_usd": "59.1236262104",
+     "quote_token_price_native_currency": "1.0",
+     "base_token_price_quote_token": "0.0000004032989229",
+     "quote_token_price_base_token": "2479550.38638585",
+     "address": "GgB9pfB33mdv18nBVr9hhNnrEezc2U5nZHzKuvLcHQqK",
+     "name": "LITT / SOL",
+     "pool_created_at": "2026-12-21T01:59:58Z",
+     "token_price_usd": "0.00002428922721",
+     "fdv_usd": "23299.7031993091",
+     "market_cap_usd": null,
+     "price_change_percentage": {
+      "m5": "0",
+      "m15": "0",
+      "m30": "0",
+      "h1": "0",
+      "h6": "0",
+      "h24": "0"
+     },
+     "transactions": {
+      "m5": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m15": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "m30": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h1": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h6": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      },
+      "h24": {
+       "buys": 0,
+       "sells": 0,
+       "buyers": 0,
+       "sellers": 0,
+       "unique_traders": 0
+      }
+     },
+     "volume_usd": {
+      "m5": "0.0",
+      "m15": "0.0",
+      "m30": "0.0",
+      "h1": "0.0",
+      "h6": "0.0",
+      "h24": "0.0"
+     },
+     "reserve_in_usd": "0.0"
+    },
+    "relationships": {
+     "base_token": {
+      "data": {
+       "id": "solana_6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+       "type": "token"
+      }
+     },
+     "quote_token": {
+      "data": {
+       "id": "solana_So11111111111111111111111111111111111111112",
+       "type": "token"
+      }
+     },
+     "dex": {
+      "data": {
+       "id": "pump-fun",
+       "type": "dex"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "dexscreener_pairs": {
+  "fetched_at_utc": "2026-12-27T13:06:57Z",
+  "pairs": [
+   {
+    "pairAddress": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
+    "dexId": "pumpswap",
+    "labels": null,
+    "pair": "LITT/SOL",
+    "base_is_token": true,
+    "liquidity_usd": 33730.05,
+    "pairCreatedAt_utc": "2026-12-21 05:45:57",
+    "priceUsd": "0.0002795",
+    "marketCap": 279152,
+    "fdv": 279152
+   },
+   {
+    "pairAddress": "Az7oXYzd3zdsvffPmPhSXTL9WHoJj3hw5ELr9YjusQQK",
+    "dexId": "raydium",
+    "labels": [
+     "CPMM"
+    ],
+    "pair": "LITT/SOL",
+    "base_is_token": true,
+    "liquidity_usd": 4534.06,
+    "pairCreatedAt_utc": "2026-12-23 20:52:10",
+    "priceUsd": "0.0002794",
+    "marketCap": 268079,
+    "fdv": 268079
+   }
+  ]
+ },
+ "note": "pools: страница 1 /tokens/<CA>/pools (3 пулов, второй страницы нет); основной пул — пул трекера сигналов (он же с максимумом reserve_in_usd); ключ same_as_max_reserve_among_pros_base_pools сохранён как в образце, речь о пулах LITT; dexscreener_pairs — сверка по api.dexscreener.com/latest/dex/tokens/<CA>"
+}
